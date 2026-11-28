@@ -9608,7 +9608,7 @@
     {
       "id": "battle_special_10315_1_2",
       "desc": "",
-      "dlg": "Wydaje wyrok!"
+      "dlg": "Wyrok!"
     },
     {
       "id": "battle_special_10315_2_1",
@@ -9818,32 +9818,32 @@
     {
       "id": "battle_special_10617_1",
       "desc": "",
-      "dlg": "Thus spake the Obsidian God."
+      "dlg": "Tak rzekło Obsydianowe Bóstwo."
     },
     {
       "id": "battle_special_10617_2",
       "desc": "",
-      "dlg": "You'll witness in silence, won't you?"
+      "dlg": "Proszę, doświadcz tego w ciszy."
     },
     {
       "id": "battle_s2_10717_1_1",
       "desc": "",
-      "dlg": "Twick! Winkle..."
+      "dlg": "Migu! Błysku..."
     },
     {
       "id": "battle_s2_10717_1_2",
       "desc": "",
-      "dlg": "Tw... winkle!"
+      "dlg": "Bł... ysk!"
     },
     {
       "id": "battle_s3_10717_1_1",
       "desc": "",
-      "dlg": "*cackle*"
+      "dlg": "*chichot*"
     },
     {
       "id": "battle_s3_10717_1_2",
       "desc": "",
-      "dlg": "Laugh...!"
+      "dlg": "Śmiech...!"
     },
     {
       "id": "battle_s3_10717_1_3",
@@ -9853,200 +9853,250 @@
     {
       "id": "battle_special_10717_1",
       "desc": "",
-      "dlg": "Sweet... No, nooo?! Bloody rubbish...!"
+      "dlg": "Słodziutki... Nie, nieeee?! Cholerne obrzydlistwo...!"
     },
     {
       "id": "battle_special_10717_2",
       "desc": "",
-      "dlg": "\"Single-stitched, is it?!\" \"You used a three-needle coverstitch, didn't ya?!\" \"Sewn-through construction's too cold, isn't it?!\" AAAAAARGH...!"
+      "dlg": "\"Jednoszwowy, co?!\" \"Użyłeś trój-iglanego szwu francuzkiego, co nie?!\" \"Konstrukcja przeszycia jest zbyt chłodna, czyż nie?!\" AAAAAARGH...!"
     },
     {
       "id": "battle_special_10717_3",
       "desc": "",
-      "dlg": "In the name... of the King...!"
+      "dlg": "W imię... Króla...!"
     },
     {
       "id": "battle_s2_10617_2_1",
       "desc": "",
-      "dlg": "Reverberate."
+      "dlg": "Wybrzmij."
     },
     {
       "id": "battle_s3_10617_1_1",
       "desc": "",
-      "dlg": "\"Those with ears to hear...\""
+      "dlg": "\"Dla tych co słyszą...\""
     },
     {
       "id": "battle_s3_10617_1_2",
       "desc": "",
-      "dlg": "\"... yet care not to listen.\""
+      "dlg": "\"... lecz nie słuchają.\""
     },
     {
       "id": "battle_s3_10617_2_1",
       "desc": "",
-      "dlg": "\"I shalt be your blanket and cleansing water.\""
+      "dlg": "\"Będe kocem oraz czystą wodą.\""
     },
     {
       "id": "battle_special_11116_1",
       "desc": "",
-      "dlg": "All familiar faces. Then our stratagem... I shouldn't have to spell it out."
+      "dlg": "Same znajome twarze. W takim razie... chyba nie muszę tłumaczyć naszej strategii."
     },
     {
       "id": "battle_special_11216_4",
       "desc": "",
-      "dlg": "We aren't sister Offices for nothing. Well... I'll be counting on you, as always."
+      "dlg": "Nie bez powodu nazywają nas Siostrzanymi Biurami. Cóż... Będe na was liczyć."
     },
     {
       "id": "battle_special_11116_2",
       "desc": "",
-      "dlg": "Then we'd do well to finish before it does."
+      "dlg": "A ta walka zakończy się, zanim zajdzie."
     },
     {
       "id": "battle_special_11116_3_1",
       "desc": "",
-      "dlg": "Assume wedge formation!"
+      "dlg": "Przyjąć pozycję Przebijającą!"
     },
     {
       "id": "battle_special_11116_3_2",
       "desc": "",
-      "dlg": "Spark!"
+      "dlg": "Blask!"
     },
     {
       "id": "battle_special_11116_4",
       "desc": "",
-      "dlg": "Entry route secured. All units, engage for collision!"
+      "dlg": "Droga wejścia zabezpieczona. Wszystkie jednostki, przygotować się na czołowe starcie!"
     },
     {
       "id": "battle_special_11116_5",
       "desc": "",
-      "dlg": "The least I can do is bear responsibility."
+      "dlg": "Powinnam wziąć na siebię część odpowiedzialności."
     },
     {
       "id": "battle_s3_11017_1",
       "desc": "",
-      "dlg": "A maelstrom of spears!"
+      "dlg": "Tornado włóczni!"
     },
     {
       "id": "battle_special_11017_1_3",
       "desc": "",
-      "dlg": "Linked strike!"
+      "dlg": "Złączona napaść!"
     },
     {
       "id": "battle_special_11017_2",
       "desc": "",
-      "dlg": "Sheesh, stop telling me what to do!"
+      "dlg": "Cholera, przestań mi mówić co mam robić!"
     },
     {
       "id": "battle_special_11017_3_9",
       "desc": "",
-      "dlg": "Skewered!"
+      "dlg": "Podwojone..!"
     },
     {
       "id": "battle_special_11017_4",
       "desc": "",
-      "dlg": "Jolt and sweep!"
+      "dlg": "Wstrząścięci i zmieceni z nóg!"
     },
     {
       "id": "battle_special_11017_5_9",
       "desc": "",
-      "dlg": "Fine, you wanna have a go at it, yeah?"
+      "dlg": "Dobra, chciałaś tego spróbować, co nie?"
     },
     {
       "id": "battle_special_11017_6",
       "desc": "",
-      "dlg": "... Can't you just stick to one?"
+      "dlg": "... A nie możesz wybrać sobie jednego powiedzonka?"
     },
     {
       "id": "battle_special_11017_7",
       "desc": "",
-      "dlg": "... I'm not gonna care—I really won't."
+      "dlg": "... Nie pozwole, żeby mnie to rozproszyło."
     },
     {
       "id": "battle_special_11017_9",
       "desc": "",
-      "dlg": "Lemme clear the way!"
+      "dlg": "Daj mi wyciąć drogę!"
     },
     {
       "id": "battle_special_11017_10",
       "desc": "",
-      "dlg": "Flank breached!"
+      "dlg": "Flanka przebita!"
     },
     {
       "id": "battle_special_11017_11",
       "desc": "",
-      "dlg": "Heh. I like the sound of that!"
+      "dlg": "Ha. Dobra, podoba mi się!"
     },
     {
       "id": "battle_s3_10316_1",
       "desc": "",
-      "dlg": "A maelstrom of spears!"
+      "dlg": "Tornado włóczni!"
     },
     {
       "id": "battle_special_10316_1",
       "desc": "",
-      "dlg": "I shall see thee skewered!"
+      "dlg": "Przebije ich!"
     },
     {
       "id": "battle_special_10316_2_3",
       "desc": "",
-      "dlg": "Prithee, now watch my back!"
+      "dlg": "Proszę uprzejmie, abyś pilnował moich tyłów!"
     },
     {
       "id": "battle_special_10316_3",
       "desc": "",
-      "dlg": "And skewered again!"
+      "dlg": "Przebicie!"
     },
     {
       "id": "battle_special_10316_4_6",
       "desc": "",
-      "dlg": "Skewer and jolt!"
+      "dlg": "Przebici i wstrząśnięci!"
     },
     {
       "id": "battle_special_10316_5",
       "desc": "",
-      "dlg": "I shall plant the wedge!"
+      "dlg": "Wbije się w nich!"
     },
     {
       "id": "battle_special_10316_6_4",
       "desc": "",
-      "dlg": "Sure-kill! Sure-strike! Sure-aim!"
+      "dlg": "Pewna zguba! Pewny cios! Pewny cel!"
     },
     {
       "id": "battle_special_10316_8",
       "desc": "",
-      "dlg": "... Even the head hath been crushed beyond salvaging this time..."
+      "dlg": "... Tym razem głowa jest nie do odratowania..."
     },
     {
       "id": "battle_special_10316_9",
       "desc": "",
-      "dlg": "I shall clear the way forth!"
+      "dlg": "Oczyszcze drogę w przód!"
     },
     {
       "id": "battle_special_10316_10",
       "desc": "",
-      "dlg": "Flank breached!"
+      "dlg": "Flanka przebita!"
     },
     {
       "id": "battle_special_10316_11",
       "desc": "",
-      "dlg": "Wedge, ejection!"
+      "dlg": "Przebijacz, wystrzał!"
     },
     {
       "id": "battle_special_10216_6_link_1",
-      "dlg": "Reactive ejection."
+      "dlg": "Wystrzał reaktywny."
     },
     {
       "id": "battle_special_10216_6_link_2",
-      "dlg": "Sectioning every target into pieces."
+      "dlg": "Rozpoczynam sekcjowanie wszystkich obranych celów."
     },
     {
       "id": "85SV-065_1",
       "desc": "오티스 - 5인 합동기",
-      "dlg": "A swift, sure thrust to stab you through."
+      "dlg": "Prędkie, celne przebicie na wylot."
     },
     {
       "id": "battle_s3_11116",
       "desc": "",
-      "dlg": "Punctured. Now, writhe and jolt."
+      "dlg": "Zostałeś przebity. A teraz, trzęś się i wij."
+    ,
+    {
+      "id": "battle_s3_10117_1_1",
+      "desc": "통제자 이상 3번 스킬",
+      "dlg": "<size=150%>T</size>O<size=150%>C</size>O<size=150%>L</size>EŻY<size=150%>P</size>OD<size=150%>P</size>RACĄ<size=150%>O</size>RGINALNEGO<size=150%>G</size>RZECHU."
+    },
+    {
+      "id": "battle_s3_10117_1_3",
+      "desc": "통제자 이상 3번 스킬",
+      "dlg": "Pracuj dokładnie bez chwili wytchnienia."
+    },
+    {
+      "id": "battle_special_11217_1_1",
+      "desc": "타래둥지 그레고르 2-2 1타",
+      "dlg": "Kręć wrotkiem..."
+    },
+    {
+      "id": "battle_special_11217_1_2",
+      "desc": "타래둥지 그레고르 2-2 3타",
+      "dlg": "... i zwiąż ich."
+    },
+    {
+      "id": "battle_special_11217_2",
+      "desc": "타래둥지 그레고르 붉은 실",
+      "dlg": "Tęsknota."
+    },
+    {
+      "id": "battle_special_11217_3",
+      "desc": "타래둥지 그레고르 노란 실",
+      "dlg": "Potrzeba."
+    },
+    {
+      "id": "battle_special_11217_4",
+      "desc": "타래둥지 그레고르 푸른 실",
+      "dlg": "Komfort."
+    },
+    {
+      "id": "battle_s3_11217_1",
+      "desc": "타래둥지 그레고르 푸른 실",
+      "dlg": "Niech się plączą... tak otrzymuje się najpiękniejszy blask."
+    },
+    {
+      "id": "battle_special_11016_18_a",
+      "desc": "르루주 그레고르 강화",
+      "dlg": "Jeśli nic nie trwa wiecznie, to czemu mamy nie robić co chcemy?"
+    },
+    {
+      "id": "battle_special_11016_18_b",
+      "desc": "르루주 그레고르 강화",
+      "dlg": "Los. Bez przerwy zaciskający się supeł kolorów."
     }
   ]
 }
