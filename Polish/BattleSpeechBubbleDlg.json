@@ -7758,12 +7758,11 @@
       "desc": "",
       "dlg": "Egzekucja ukończona."
     },
-	  {
+	{
       "id": "battle_special_10314_7",
       "desc": "",
       "dlg": "Tożto zguba dawno przewidziana."
-    }
-    ,
+    },
 	{
 		"id": "battle_select_10814_1",
 		"desc": "Viewed in Battle ####### House of Spiders Middle Apperentice Ishmael #######",
@@ -8194,7 +8193,7 @@
         "id": "battle_special_10115_17",
         "desc": "",
         "dlg": "Ah… Don Quixote. <i><color=#50acff>*biip*</color></i> Tak, jeśli spiszesz się dobrze podczas tej bitwy… Bez wątpienia zasłużysz na moją pochwałę."
-    },
+  },
   {
     "id": "battle_select_10514_1",
     "desc": "########### Hornet E.G.O Meursault ###########",
@@ -8285,7 +8284,6 @@
     "desc": "",
     "dlg": "Hm, rezerwowa amunicja została odzyskana."
   },
-
   {
     "id": "battle_select_10414_1",
     "desc": "########## Faint Aroma & Solitude E.G.O Ryoshu ##########",
@@ -10047,7 +10045,7 @@
       "id": "battle_s3_11116",
       "desc": "",
       "dlg": "Zostałeś przebity. A teraz, trzęś się i wij."
-    ,
+	},
     {
       "id": "battle_s3_10117_1_1",
       "desc": "통제자 이상 3번 스킬",
