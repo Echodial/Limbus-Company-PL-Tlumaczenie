@@ -6137,7 +6137,6 @@
       "desc": "",
       "dlg": "...zgaszony jak świeczka na wietrze."
     },
-
     {
       "id": "battle_select_10512_1",
       "desc": "############ Thumb Meursault Start ############",
@@ -7383,11 +7382,11 @@
 		"desc": "Death",
 		"dlg": "Gah?! Aah... Czy... to... mój koniec?"
 	},
-  {
+    {
 		"id": "battle_s3_10313_1_4",
 		"desc": "",
 		"dlg": "Aaaaah...! Zburze cię!!"
-  },
+    },
 	{
 		"id": "battle_select_10714_1",
 		"desc": "Viewed in Battle ###### Heishou You Adept Heathcliff ######",
@@ -7507,8 +7506,7 @@
         "id": "battle_special_10413_1-02",
         "desc": "",
         "dlg": "Powietrzny Wir(回風)!"
-	},      
-	  
+	},       
     {
       "id": "battle_special_10413_1-03",
       "desc": "",
@@ -7524,14 +7522,12 @@
         "desc": "",
         "dlg": "Nie ma opcji, na mojej warcie nie umrzesz!"
 	},
-
-  {
+    {
 
 
         "desc": "##### SEASON 7 - CANTO 9 ######"
-  },
-
-  {
+    },
+    {
         "id": "battle_select_11114_1",
         "desc": "Viewed in Battle ######## LCA Udjat Vanguard Outis ########",
         "dlg": "Nie ma potrzeby, już znalazłam dziure w naszej formacji. Obok Oka Horusa… takie błędy nigdy nie przejdą niezauważone."
@@ -7686,8 +7682,6 @@
         "desc": "",
         "dlg": "Taka była Wola Nakazu… Niczego nie żałuje."
   }, 
-
-
   {
       "id": "battle_select_10314_1",
       "desc": "Viewed in Battle ######## Index EGO Don Quixote ########",
@@ -8058,7 +8052,6 @@
       "desc": "",
       "dlg": "... A razem z nim zawsze kroczy Pełnia."
     },
-	
 	{
 		"id": "battle_select_10115_1",
 		"desc": "############# House of Spiders Index Nuresfather Yi Sang #################",
@@ -8267,7 +8260,7 @@
   {
     "id": "battle_special_10514_6-3",
     "desc": "",
-    "dlg": "Łuska Okopowa."
+    "dlg": "Tranzycja."
   },
   {
     "id": "battle_special_10514_6-4",
@@ -8424,7 +8417,6 @@
     "desc": "",
     "dlg": "Auto-ładowanie, aktywacja."
   },
-
     {
       "id": "battle_select_10215_1",
       "desc": "########## The Ring Apprentice Faust #############",
@@ -8592,7 +8584,6 @@
       "desc": "",
       "dlg": "Skoro jesteś już na swoim miejscu… Proszę, obserwuj uważnie resztę wystawy…!"
     },
-
     {
       "id": "battle_select_10515_1",
       "desc": "####### The Ring Fauvist Student Meursault #######",
@@ -8647,9 +8638,7 @@
       "id": "battle_special_10515_4",
       "desc": "",
       "dlg": "Inspirujące. Dziękuje."
-    },
-    
-    
+    },  
     {
         "id": "battle_select_10915_1",
         "desc": "####### The Ring Fauvist Docent Rodion #######",
@@ -8735,7 +8724,6 @@
       "desc": "",
       "dlg": "Okej~ To wszystko co miałam do powiedzenia ."
     },
-
     {
       "id": "battle_select_10715_1",
       "desc": "############ Ricardo The Middle Big Brother Heathcliff ##############",
@@ -8931,7 +8919,6 @@
       "desc": "이스터 - 거던(히든) - 렌 조우 시",
       "dlg": "... Obcy, a jednak poniekąt znajomy. Ale jak? Nasze nici nigdy nie były ze sobą zaplątane."
     },
-
     {
       "id": "battle_select_10415_1",
       "desc": "Viewed in Battle",
@@ -8962,7 +8949,6 @@
       "desc": "Death",
       "dlg": "Nawet po śmierci... Nie zostanie odcięta..."
     },
-
     {
       "id": "battle_s3_10415_1",
       "desc": "",
@@ -9037,7 +9023,7 @@
       "id": "battle_special_10415_11",
       "desc": "",
       "dlg": "To, co zostało aby trzymać w sobie tą wściekłość... jest wyłącznie cierpiącym supłem nienawiści."
-    }  ,
+    },
     {
       "id": "battle_s3_11115_1_1",
       "desc": "",
