@@ -1259,7 +1259,7 @@
         {
           "level": 1,
           "name": "Zszywanie",
-          "desc": "Przy uderzeniu tą Umiejętnością: ulecz HP równe 10% zadanych Obrażeń (maks 10)\n[WhenUse] Skosztuj do 40 [BloodDinner] i zyskaj 1 [BloodScissorPersonalityFirst] za każde 8 [BloodDinner] ta jednostka skosztowała\n- Jeżeli ta jednostka nie skosztowała [BloodDinner], zyskaj +2 Ilości <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style>",
+          "desc": "Przy uderzeniu tą Umiejętnością: ulecz PŻ równe 10% zadanych Obrażeń (maks 10)\n[WhenUse] Skosztuj do 40 [BloodDinner] i zyskaj 1 [BloodScissorPersonalityFirst] za każde 8 [BloodDinner] ta jednostka skosztowała\n- Jeżeli ta jednostka nie skosztowała [BloodDinner], zyskaj +2 Ilości <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -1280,7 +1280,7 @@
         {
           "level": 2,
           "name": "Zszywanie",
-          "desc": "Przy uderzeniu tą Umiejętnością: ulecz HP równe 10% zadanych Obrażeń (maks 10)\n[WhenUse] Skosztuj do 40 [BloodDinner] i zyskaj 1 [BloodScissorPersonalityFirst] za każde 8 [BloodDinner] ta jednostka skosztowała\n- Jeżeli ta jednostka nie skosztowała [BloodDinner], zyskaj +2 Ilości <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color>\n<style=\"highlight\">[WhenUse] Jeżeli cel posiada 6+ <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color>, +1 Mocy Monet</style>",
+          "desc": "Przy uderzeniu tą Umiejętnością: ulecz PŻ równe 10% zadanych Obrażeń (maks 10)\n[WhenUse] Skosztuj do 40 [BloodDinner] i zyskaj 1 [BloodScissorPersonalityFirst] za każde 8 [BloodDinner] ta jednostka skosztowała\n- Jeżeli ta jednostka nie skosztowała [BloodDinner], zyskaj +2 Ilości <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color>\n<style=\"highlight\">[WhenUse] Jeżeli cel posiada 6+ <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color>, +1 Mocy Monet</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -1307,7 +1307,7 @@
         {
           "level": 4,
           "name": "Zszywanie",
-          "desc": "Przy uderzeniu tą Umiejętnością: ulecz HP równe 10% zadanych Obrażeń (maks 10)\n[WhenUse] Skosztuj do 40 [BloodDinner] i zyskaj 1 [BloodScissorPersonalityFirst] za każde 8 [BloodDinner] ta jednostka skosztowała\n- Jeżeli ta jednostka nie skosztowała [BloodDinner], zyskaj +2 Ilości <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color>\n[WhenUse] <style=\"highlight\">+1 Mocy Monet za każde 6 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color> na celu (maks 2)</style>",
+          "desc": "Przy uderzeniu tą Umiejętnością: ulecz PŻ równe 10% zadanych Obrażeń (maks 10)\n[WhenUse] Skosztuj do 40 [BloodDinner] i zyskaj 1 [BloodScissorPersonalityFirst] za każde 8 [BloodDinner] ta jednostka skosztowała\n- Jeżeli ta jednostka nie skosztowała [BloodDinner], zyskaj +2 Ilości <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color>\n[WhenUse] <style=\"highlight\">+1 Mocy Monet za każde 6 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color> na celu (maks 2)</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -1339,7 +1339,7 @@
         {
           "level": 1,
           "name": "Rozcięcie",
-          "desc": "Przy uderzeniu tą Umiejętnością: ulecz HP równe 10% zadanych Obrażeń (maks 20)\n[WhenUse] Skosztuj do 60 [BloodDinner] i zyskaj 1 [BloodScissorPersonalityFirst] za każde 6 [BloodDinner] ta jednostka skosztowała\n- Jeżeli ta jednostka nie skosztowała [BloodDinner], zyskaj 5 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style>",
+          "desc": "Przy uderzeniu tą Umiejętnością: ulecz PŻ równe 10% zadanych Obrażeń (maks 20)\n[WhenUse] Skosztuj do 60 [BloodDinner] i zyskaj 1 [BloodScissorPersonalityFirst] za każde 6 [BloodDinner] ta jednostka skosztowała\n- Jeżeli ta jednostka nie skosztowała [BloodDinner], zyskaj 5 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -1373,7 +1373,7 @@
         {
           "level": 2,
           "name": "Rozcięcie",
-          "desc": "Przy uderzeniu tą Umiejętnością: ulecz HP równe 10% zadanych Obrażeń (maks 20)\n[WhenUse] Skosztuj do 60 [BloodDinner] i zyskaj 1 [BloodScissorPersonalityFirst] za każde 6 [BloodDinner] ta jednostka skosztowała\n- Jeżeli ta jednostka nie skosztowała [BloodDinner], zyskaj 5 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color>\n<style=\"highlight\">[WhenUse] Jeżeli cel posiada 6+ <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color>, +1 Mocy Monet</style>",
+          "desc": "Przy uderzeniu tą Umiejętnością: ulecz PŻ równe 10% zadanych Obrażeń (maks 20)\n[WhenUse] Skosztuj do 60 [BloodDinner] i zyskaj 1 [BloodScissorPersonalityFirst] za każde 6 [BloodDinner] ta jednostka skosztowała\n- Jeżeli ta jednostka nie skosztowała [BloodDinner], zyskaj 5 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color>\n<style=\"highlight\">[WhenUse] Jeżeli cel posiada 6+ <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color>, +1 Mocy Monet</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -1407,7 +1407,7 @@
         {
           "level": 4,
           "name": "Rozcięcie",
-          "desc": "Przy uderzeniu tą Umiejętnością: ulecz HP równe 10% zadanych Obrażeń (maks 20)\n[WhenUse] Skosztuj do 60 [BloodDinner] i zyskaj 1 [BloodScissorPersonalityFirst] za każde 6 [BloodDinner] ta jednostka skosztowała\n- Jeżeli ta jednostka nie skosztowała [BloodDinner], zyskaj 5 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color>\n[WhenUse] Jeżeli cel posiada 6+ <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color>, +1 Mocy Monet<style=\"highlight\"></style>",
+          "desc": "Przy uderzeniu tą Umiejętnością: ulecz PŻ równe 10% zadanych Obrażeń (maks 20)\n[WhenUse] Skosztuj do 60 [BloodDinner] i zyskaj 1 [BloodScissorPersonalityFirst] za każde 6 [BloodDinner] ta jednostka skosztowała\n- Jeżeli ta jednostka nie skosztowała [BloodDinner], zyskaj 5 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color>\n[WhenUse] Jeżeli cel posiada 6+ <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color>, +1 Mocy Monet<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -1446,7 +1446,7 @@
         {
           "level": 3,
           "name": "Przygotuję Ci Nową Suknię!",
-          "desc": "Przy uderzeniu tą Umiejętnością: ulecz HP równe 30% zadanych Obrażeń (maks 20)\n[BeforeAttack] Mając 10+ [BloodScissorPersonalityFirst], Waga Ataku +1\n[WhenUse] Jeżeli cel posiada 5+ <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color>, +1 Mocy Monet\n[WhenUse] Moc Starcia +1 za każde 6 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color> na celu (maks 2)\n[EndSkill] Zużyj 15 [BloodScissorPersonalityFirst] za każdą Wagę Ataku zyskaną\n[EndSkill] Jeżeli cel jest zabity, zwiększ [BloodDinner] o 10. Odnów połowę[BloodScissorPersonalityFirst] zużytą przez tą Umiejętność (raz na turę)<style=\"highlight\"></style>",
+          "desc": "Przy uderzeniu tą Umiejętnością: ulecz PŻ równe 30% zadanych Obrażeń (maks 20)\n[BeforeAttack] Mając 10+ [BloodScissorPersonalityFirst], Waga Ataku +1\n[WhenUse] Jeżeli cel posiada 5+ <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color>, +1 Mocy Monet\n[WhenUse] Moc Starcia +1 za każde 6 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color> na celu (maks 2)\n[EndSkill] Zużyj 15 [BloodScissorPersonalityFirst] za każdą Wagę Ataku zyskaną\n[EndSkill] Jeżeli cel jest zabity, zwiększ [BloodDinner] o 10. Odnów połowę[BloodScissorPersonalityFirst] zużytą przez tą Umiejętność (raz na turę)<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -1481,7 +1481,7 @@
         {
           "level": 4,
           "name": "Przygotuję Ci Nową Suknię!",
-          "desc": "Przy uderzeniu tą Umiejętnością: ulecz HP równe 30% zadanych Obrażeń (maks 20)\n[BeforeAttack] Mając 10+ [BloodScissorPersonalityFirst], Waga Ataku +1\n<style=\"highlight\">- Mając 20+ [BloodScissorPersonalityFirst], zastąp powyższy efekt z Wagą Ataku +2</style>\n[WhenUse] Jeżeli cel posiada 5+ <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color>, +1 Mocy Monet\n[WhenUse] Moc Starcia +1 za każde 6 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color> na celu (maks 2)\n[EndSkill] Skosztuj <style=\"highlight\">10</style> [BloodScissorPersonalityFirst] za każdą Wagę Ataku zyskaną\n[EndSkill] Jeżeli cel jest zabity, zwiększ [BloodDinner] o <style=\"highlight\">20</style>. Odnów połowę[BloodScissorPersonalityFirst] zużytą przez tą Umiejętność (raz na turę)\n<style=\"highlight\">- Jeżeli cel to [LineCuttingPersonality], dodatkowo zwiększ [BloodDinner] o 20 lub więcej i zyskaj 5 [BloodScissorPersonalityFirst] (raz na turę)</style>",
+          "desc": "Przy uderzeniu tą Umiejętnością: ulecz PŻ równe 30% zadanych Obrażeń (maks 20)\n[BeforeAttack] Mając 10+ [BloodScissorPersonalityFirst], Waga Ataku +1\n<style=\"highlight\">- Mając 20+ [BloodScissorPersonalityFirst], zastąp powyższy efekt z Wagą Ataku +2</style>\n[WhenUse] Jeżeli cel posiada 5+ <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color>, +1 Mocy Monet\n[WhenUse] Moc Starcia +1 za każde 6 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color> na celu (maks 2)\n[EndSkill] Skosztuj <style=\"highlight\">10</style> [BloodScissorPersonalityFirst] za każdą Wagę Ataku zyskaną\n[EndSkill] Jeżeli cel jest zabity, zwiększ [BloodDinner] o <style=\"highlight\">20</style>. Odnów połowę[BloodScissorPersonalityFirst] zużytą przez tą Umiejętność (raz na turę)\n<style=\"highlight\">- Jeżeli cel to [LineCuttingPersonality], dodatkowo zwiększ [BloodDinner] o 20 lub więcej i zyskaj 5 [BloodScissorPersonalityFirst] (raz na turę)</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -2371,7 +2371,7 @@
         {
           "level": 1,
           "name": "Opanowanie",
-          "desc": "Gdy ta jednostka obrywa gdy posiada Tarczę, Nałóż 3 [Sinking] na agresora (3 razy na turę)\n[WhenUse] za każde [Protection] na sobie, Zyskaj Tarczę równą 5% maks HP tej jednostki (maks 15%; raz na turę)<style=\"highlight\"></style>",
+          "desc": "Gdy ta jednostka obrywa gdy posiada Tarczę, Nałóż 3 [Sinking] na agresora (3 razy na turę)\n[WhenUse] za każde [Protection] na sobie, Zyskaj Tarczę równą 5% maks PŻ tej jednostki (maks 15%; raz na turę)<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -2385,7 +2385,7 @@
         {
           "level": 4,
           "name": "Opanowanie",
-          "desc": "Gdy ta jednostka obrywa gdy posiada Tarczę, Nałóż 3 [Sinking] na agresora (3 razy na turę)\n<style=\"highlight\">[WhenUse] Jeśli ta jednostka posiada [TheUdjatOutis], Zyskaj 1 [Protection] (raz na turę)</style>\n[WhenUse] za każde [Protection] na sobie, Zyskaj Tarczę równą 5% maks HP tej jednostki (maks 15%; raz na turę)",
+          "desc": "Gdy ta jednostka obrywa gdy posiada Tarczę, Nałóż 3 [Sinking] na agresora (3 razy na turę)\n<style=\"highlight\">[WhenUse] Jeśli ta jednostka posiada [TheUdjatOutis], Zyskaj 1 [Protection] (raz na turę)</style>\n[WhenUse] za każde [Protection] na sobie, Zyskaj Tarczę równą 5% maks PŻ tej jednostki (maks 15%; raz na turę)",
           "coinlist": [
             {
               "coindescs": [
@@ -2586,7 +2586,7 @@
                   "desc": "[OnSucceedAttack] Nałóż 1 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Jeśli ta jednostka posiada [ReinforcedTattooSpiderOutis], Zadaj obrażenia od Udeżenia równe ([Combustion] na celu + <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color> na celu)% finalnych obrażeń tej Monety (maks 20%)</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Jeśli ta jednostka posiada [ReinforcedTattooSpiderOutis], Zadaj obrażenia od Udeżenia równe ([Combustion] na celu + <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color> na celu)% Finalnych obrażeń tej Monety (maks 20%)</style>"
                 }
               ]
             }
@@ -2623,7 +2623,7 @@
                   "desc": "[OnSucceedAttack] Nałóż 1 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Jeśli ta jednostka posiada [ReinforcedTattooSpiderOutis], Zadaj obrażenia od Udeżenia równe ([Combustion] na celu + <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color> na celu)% finalnych obrażeń tej Monety (maks 20%)<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Jeśli ta jednostka posiada [ReinforcedTattooSpiderOutis], Zadaj obrażenia od Udeżenia równe ([Combustion] na celu + <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color> na celu)% Finalnych obrażeń tej Monety (maks 20%)<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -3003,10 +3003,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Zadaj obrażenia od Przebicia równe ([Combustion] na celu + <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color> na celu)% finalnych obrażeń tej Monety (maks 25%)"
+                  "desc": "[OnSucceedAttack] Zadaj obrażenia od Przebicia równe ([Combustion] na celu + <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color> na celu)% Finalnych obrażeń tej Monety (maks 25%)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Zadaj obrażenia od Udeżenia równe ([Combustion] na celu + <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color> na celu)% finalnych obrażeń tej Monety (maks 25%)"
+                  "desc": "[OnSucceedAttack] Zadaj obrażenia od Udeżenia równe ([Combustion] na celu + <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color> na celu)% Finalnych obrażeń tej Monety (maks 25%)"
                 }
               ]
             }
@@ -3046,7 +3046,7 @@
                   "desc": "[OnSucceedAttack] Nałóż 4 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Zadaj obrażenia od Cięcia równe (([Combustion] na celu + <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color> na celu) x 2)% finalnych obrażeń tej Monety (maks 50%)</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Zadaj obrażenia od Cięcia równe (([Combustion] na celu + <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color> na celu) x 2)% Finalnych obrażeń tej Monety (maks 50%)</style>"
                 }
               ]
             },
@@ -3059,7 +3059,7 @@
                   "desc": "[OnSucceedAttack] Nałóż +2 Ilości <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Zadaj obrażenia od Cięcia równe (([Combustion] na celu + <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color> na celu) x 2)% finalnych obrażeń tej Monety (maks 50%)</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Zadaj obrażenia od Cięcia równe (([Combustion] na celu + <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color> na celu) x 2)% Finalnych obrażeń tej Monety (maks 50%)</style>"
                 }
               ]
             },
@@ -3069,10 +3069,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Zadaj obrażenia od Przebicia równe ([Combustion] na celu + <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color> na celu)% finalnych obrażeń tej Monety (maks 25%)"
+                  "desc": "[OnSucceedAttack] Zadaj obrażenia od Przebicia równe ([Combustion] na celu + <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color> na celu)% Finalnych obrażeń tej Monety (maks 25%)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Zadaj obrażenia od Udeżenia równe ([Combustion] na celu + <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color> na celu)% finalnych obrażeń tej Monety (maks 25%)"
+                  "desc": "[OnSucceedAttack] Zadaj obrażenia od Udeżenia równe ([Combustion] na celu + <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color> na celu)% Finalnych obrażeń tej Monety (maks 25%)"
                 }
               ]
             }
@@ -3133,7 +3133,7 @@
         {
           "level": 3,
           "name": "Czas na Unboxing!",
-          "desc": "Zewnętrzne efekty nie mogą wywołać powtórnego użycia tej Umiejętności\n<style=\"highlight\">[WhenUse] Jeśli ta jednostka posiada [ReinforcedTattooSpiderOutis], zadaj obrażenia od Cięcia równe (25% finalnych obrażeń każdej Monety) przy Trafieniu Monety</style>\n[EndSkill] Zdejmij jedną pieczęć z Miecza",
+          "desc": "Zewnętrzne efekty nie mogą wywołać powtórnego użycia tej Umiejętności\n<style=\"highlight\">[WhenUse] Jeśli ta jednostka posiada [ReinforcedTattooSpiderOutis], zadaj obrażenia od Cięcia równe (25% Finalnych obrażeń każdej Monety) przy Trafieniu Monety</style>\n[EndSkill] Zdejmij jedną pieczęć z Miecza",
           "coinlist": [
             {
               "coindescs": [
@@ -3202,7 +3202,475 @@
                   "desc": "[OnSucceedAttack] Nałóż 3 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color> oraz +2 Ilości <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Zadaj obrażenia od Udeżenia równe (100% finalnych obrażeń tej Monety)"
+                  "desc": "[OnSucceedAttack] Zadaj obrażenia od Udeżenia równe (100% Finalnych obrażeń tej Monety)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1111601,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Prędkie Dźgnięcia",
+          "desc": "[WhenUse] Zyskaj +2 Ilości [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Zyskaj 2 [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 2 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[CriticalOnSucceedAttack] Nałóż +1 Ilości [Vibration]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Prędkie Dźgnięcia",
+          "desc": "<style=\"highlight\">[WhenUse] Przy 6+ (Nasilenie [Breath] na sobie + Nasilenie [Vibration] na celu), +1 Mocy Monety</style>\n[WhenUse] Zyskaj +2 Ilości [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Zyskaj 2 [Breath]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 2 [Vibration]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[CriticalOnSucceedAttack] Nałóż +1 Ilości [Vibration]<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Prędkie Dźgnięcia",
+          "desc": "[WhenUse] Przy 6+ (Nasilenie [Breath] na sobie + Nasilenie [Vibration] na celu), +1 Mocy Monety\n<style=\"highlight\">[WhenUse] Przy 3 [WedgeOffice], +1 Mocy Finalnej</style>\n[WhenUse] Zyskaj +2 Ilości [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Zyskaj 2 [Breath]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 2 [Vibration]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[CriticalOnSucceedAttack] Nałóż +1 Ilości [Vibration]<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1111602,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Błyszcząca Włócznia",
+          "desc": "[StartBattle] Nałóż 1 [PenetrateDamageUp] na wszystkie Sprzymierzone Jednostki należące do \"Biura Drzazgi[TabExplain]\", włącznie z tą jednostką (raz na turę)\n[WhenUse] Jeśli drugą Umiejętnością w tym samym Żetonie Umiejętności jest \"Prędkie Dźgnięcia\", [Discard] tą Umiejętność\n[WhenUse] Zyskaj +2 Ilości [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Zyskaj 3 [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 2 [Vibration] oraz +1 Ilości [Vibration]"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Aktywuj [VibrationExplosion]; następnie, obniż Ilość [Vibration] na celu o 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Błyszcząca Włócznia",
+          "desc": "[StartBattle] Nałóż 1 [PenetrateDamageUp] na wszystkie Sprzymierzone Jednostki należące do \"Biura Drzazgi[TabExplain]\", włącznie z tą jednostką (raz na turę)\n[WhenUse] Jeśli drugą Umiejętnością w tym samym Żetonie Umiejętności jest \"Prędkie Dźgnięcia\", [Discard] tą Umiejętność\n<style=\"highlight\">[WhenUse] Przy 6+ (Nasilenie [Breath] na sobie + Nasilenie [Vibration] na celu), +1 Mocy Monety</style>\n<style=\"highlight\">[WhenUse] +1 Mocy Finalnej za każde [WedgeOffice] na sobie (maks 3)</style>\n[WhenUse] Zyskaj +2 Ilości [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Zyskaj 3 [Breath]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 2 [Vibration] oraz +1 Ilości [Vibration]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Aktywuj [VibrationExplosion]; następnie, obniż Ilość [Vibration] na celu o 1<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Błyszcząca Włócznia",
+          "desc": "[StartBattle] Nałóż 1 [PenetrateDamageUp] na wszystkie Sprzymierzone Jednostki należące do \"Biura Drzazgi[TabExplain]\", włącznie z tą jednostką (raz na turę)\n[WhenUse] Jeśli drugą Umiejętnością w tym samym Żetonie Umiejętności jest \"Prędkie Dźgnięcia\", [Discard] tą Umiejętność\n<style=\"highlight\">[WhenUse] +1 Mocy Monety za każde 6 (Nasilenie [Breath] na sobie + Nasilenie [Vibration] na celu) (maks 2)</style>\n[WhenUse] +1 Mocy Finalnej za każde [WedgeOffice] na sobie (maks 3)\n[WhenUse] Zyskaj +<style=\"highlight\">3</style> Ilości [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Zyskaj 3 [Breath]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 2 [Vibration] oraz +1 Ilości [Vibration]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Aktywuj [VibrationExplosion]; następnie, obniż Ilość [Vibration] na celu o 1<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1111603,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Na Wylot",
+          "desc": "[WhenUse] +1 Mocy Finalnej za każde 4 (Nasilenie [Breath] na sobie + Nasilenie [Vibration] na celu) (maks 3)\n[WhenUse] Zyskaj 2 [Breath]\n[WhenUse] Zyskaj +3 Ilości [Breath]\n\n[ComboSkill]: Przedstawiciel Biura Brzasku Gregor\n- [WhenUse] Zyskaj 1 [ComboWedgeDawn] (raz na Umiejętność)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "Jeśli [Vibration] na celu jest <sprite name=\"Switch_Vibration\"><color=#9f6a3a><u><link=\"Switch_Vibration\">Dostrojone</link></u></color><style=\"highlight\"></style> <sprite name=\"FusionVibration\"><color=#9f6a3a><u><link=\"FusionVibration\">Splecione</link></u></color>, ta Moneta zadaje +50% obrażeń"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Jeśli [Vibration] na celu nie jest <sprite name=\"Switch_Vibration\"><color=#9f6a3a><u><link=\"Switch_Vibration\">Dostrojone</link></u></color><style=\"highlight\"></style>, [Switch_Vibration] na [VibrationCollapse]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 2 [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +2 Ilości [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion]; następnie, obniż Ilość [Vibration] na celu o 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Zadaj obrażenia od Przebicia równe 100% Finalnych obrażeń tej Monety"
+                },
+                {
+                  "desc": "[ComboSkill]: Przedstawiciel Biura Brzasku Gregor\n- Zadaj +30% obrażeń\n- [OnSucceedAttack] Nałóż +2 Ilości [Vibration]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Na Wylot",
+          "desc": "<style=\"highlight\">[WhenUse] Zadaj +(Nasilenie [Vibration] x Ilości [Vibration] na celu)% obrażeń (maks 100%)</style>\n<style=\"highlight\">[WhenUse] Zadaj +(Nasilenie [Breath] x Ilości [Breath] na sobie)% obrażeń przy Krytycznym Uderzeniu (maks 100%)</style>\n[WhenUse] +1 Mocy Finalnej za każde 4 (Nasilenie [Breath] na sobie + Nasilenie [Vibration] na celu) (maks <style=\"highlight\">5</style>)\n<style=\"highlight\">[WhenUse] Przy 3 [WedgeOffice], +6 Mocy Starcia</style>\n[WhenUse] Zyskaj 2 [Breath]\n[WhenUse] Zyskaj +3 Ilości [Breath]\n\n[ComboSkill]: Przedstawiciel Biura Brzasku Gregor\n- [WhenUse] Zyskaj 1 [ComboWedgeDawn] (raz na Umiejętność)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "Jeśli [Vibration] na celu jest <sprite name=\"Switch_Vibration\"><color=#9f6a3a><u><link=\"Switch_Vibration\">Dostrojone</link></u></color><style=\"highlight\"></style> <sprite name=\"FusionVibration\"><color=#9f6a3a><u><link=\"FusionVibration\">Splecione</link></u></color>, ta Moneta zadaje +50% obrażeń<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Jeśli [Vibration] na celu nie jest <sprite name=\"Switch_Vibration\"><color=#9f6a3a><u><link=\"Switch_Vibration\">Dostrojone</link></u></color><style=\"highlight\"></style>, [Switch_Vibration] na [VibrationCollapse]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 2 [Vibration]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +2 Ilości [Vibration]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Nałóż 2 [PenetrateTakeDamageUp] (raz na turę)</style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion]; następnie, obniż Ilość [Vibration] na celu o 1<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Zadaj obrażenia od Przebicia równe 100% Finalnych obrażeń tej Monety"
+                },
+                {
+                  "desc": "[ComboSkill]: Przedstawiciel Biura Brzasku Gregor\n- Zadaj +30% obrażeń\n- [OnSucceedAttack] Nałóż +2 Ilości [Vibration]<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1111604,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Złap Oddech",
+          "desc": "[StartBattle] Zyskaj 1 [SupportProtect] (2 razy na turę)\n[OnSucceedEvade] \n- Zyskaj 2 [Breath] (3 razy na turę)\n- Zyskaj 2 [Agility] na początku następnej tury (raz na turę)",
+          "coinlist": [
+            {}
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Złap Oddech",
+          "desc": "[StartBattle] Zyskaj 1 [SupportProtect] (2 razy na turę)\n<style=\"highlight\">[WhenUse] +1 Mocy Monety za 3 Nasilenia [Breath] na sobie (maks 2)</style>\n[OnSucceedEvade] \n- Zyskaj 2 [Breath] (3 razy na turę)\n- Zyskaj 2 [Agility] na początku następnej tury (raz na turę)",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1111605,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Przybrać Formacje Drzazgi",
+          "desc": "[CantDuel]\n[WhenUse] Przy 8+ Nasilenie [Breath], +1 Mocy Monety\n[WhenUse] Jeśli cel posiada 8+ Nasilenie [Vibration], +1 Mocy Finalnej\n[WhenUse] Zyskaj +3 Ilości [Breath]\n[EndSkill]\n- Zużyj 25 [ComboWedge] na sobie\n- Nałóż 1 [PenetrateResultUp] na początku następnej tury to other allied \"Biura Drzazgi[TabExplain]\"\n- Zyskaj 1 [ComboWedgeDawn]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +3 Ilości [Vibration]"
+                },
+                {
+                  "desc": "[ComboSkill]: Fachowiec Biura Drzazgi Don Kichote\n- Zadaj +30% obrażeń\n- Przy uderzeniu ostatnią Monetą, Aktywuj [VibrationExplosion]; następnie, obniż Ilość [Vibration] na celu o 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 2 [Vibration]"
+                },
+                {
+                  "desc": "[ComboSkill]: Fachowiec Biura Drzazgi Sinclair\n- Zadaj +30% obrażeń\n- Przy uderzeniu ostatnią Monetą, Aktywuj [VibrationExplosion]; następnie, obniż Ilość [Vibration] na celu o 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Zadaj +30% obrażeń przy Krytycznym Uderzeniu"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 2 [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion]; następnie, obniż Ilość [Vibration] na celu o 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1111606,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "... Wszystkie jednostki, przygotować się na czołowe starcie.",
+          "desc": "[WhenUse] +1 Mocy Monety za każde 8 Nasilenie [Breath] na sobie (maks 2)\n[WhenUse] +1 Mocy Finalnej za każde 8 Nasilenie [Vibration] na celu (maks 2)\n[WhenUse]\n- Zyskaj +3 Ilości [Breath]\n- Zyskaj Wagę Ataku równą ilości nie-zimmobilizowanych Sojuszników należących do \"Biura Drzazgi[TabExplain]\" (maks 2)\n[WhenUse] Zadaj +60% obrażeń za każdą nie używaną Wagę Ataku \n[EndSkill]\n- Zużyj całe [ComboWedgeDawn] na sobie",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +3 Ilości [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [FusionVibration] w [VibrationCollapse]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Zadaj obrażenia od Przebicia równe 15% Finalnych obrażeń tej Monety"
+                },
+                {
+                  "desc": "[ComboSkill]: Fachowiec Biura Brzasku Faust\n- Zadaj +20% obrażeń\n- [OnSucceedAttack] Nałóż 3 [Combustion]\n- [OnSucceedAttack] [Switch_Vibration] na [VibrationIgnition]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Zadaj obrażenia od Przebicia równe 15% Finalnych obrażeń tej Monety"
+                },
+                {
+                  "desc": "[ComboSkill]: Fachowiec Biura Drzazgi Don Kichote\n- Zadaj +20% obrażeń przy Krytycznym Uderzeniu\n- [OnSucceedAttack] Nałóż 2 [Vibration]"
+                },
+                {
+                  "desc": "[ComboSkill]: Fachowiec Biura Drzazgi Sinclair\n- Zadaj +20% obrażeń przy Krytycznym Uderzeniu\n- [OnSucceedAttack] Aktywuj [VibrationExplosion]; następnie, obniż Ilość [Vibration] na celu o 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 2 [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion]; następnie, obniż Ilość [Vibration] na celu o 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Zadaj obrażenia od Przebicia równe 15% Finalnych obrażeń tej Monety"
+                },
+                {
+                  "desc": "[ComboSkill]: Przedstawiciel Biura Brzasku Gregor\n- Zadaj +20% obrażeń\n- [OnSucceedAttack] Nałóż 2 [Combustion]\n- [OnSucceedAttack] Aktywuj [VibrationExplosion]; następnie, obniż Ilość [Vibration] na celu o 1\n- [OnSucceedAttack] Aktywuj [Combustion]; następnie, obniż Ilość [Combustion] na celu o 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1111608,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Wbicie Drzazg w Świetle Brzasku",
+          "desc": "[WhenUse] +1 Mocy Monety za każde 8 Nasilenie [Breath] na sobie (maks 2)\n[WhenUse] +1 Mocy Finalnej za każde 8 Nasilenie [Vibration] na celu (maks 2)\n[WhenUse]\n- Zyskaj +3 Ilości [Breath]\n- Zyskaj Wagę Ataku równą ilości nie-zimmobilizowanych Sojuszników należących do \"Biura Drzazgi[TabExplain]\" (maks 2)\n[WhenUse] Zadaj +60% obrażeń za każdą nie używaną Wagę Ataku \n[WinDuel] [FusionVibration] w [VibrationCollapse]\n[EndSkill]\n- Zużyj całe [ComboWedgeDawn] na sobie",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +3 Ilości [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Zadaj obrażenia od Przebicia równe 20% Finalnych obrażeń tej Monety"
+                },
+                {
+                  "desc": "[ComboSkill]: Fachowiec Biura Brzasku Faust\n- Zadaj +20% obrażeń\n- [OnSucceedAttack] Nałóż 3 [Combustion]\n- [OnSucceedAttack] [Switch_Vibration] na [VibrationIgnition]"
+                },
+                {
+                  "desc": "[ComboSkill]: Przedstawiciel Biura Brzasku Gregor\n- Zadaj +20% obrażeń\n- [OnSucceedAttack] Nałóż 2 [Combustion]\n- [OnSucceedAttack] Aktywuj [VibrationExplosion]; następnie, obniż Ilość [Vibration] na celu o 1\n- [OnSucceedAttack] Aktywuj [Combustion]; następnie, obniż Ilość [Combustion] na celu o 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Zadaj obrażenia od Przebicia równe 20% Finalnych obrażeń tej Monety"
+                },
+                {
+                  "desc": "[ComboSkill]: Fachowiec Biura Drzazgi Don Kichote\n- Zadaj +20% obrażeń przy Krytycznym Uderzeniu\n- [OnSucceedAttack] Nałóż 2 [Vibration]"
+                },
+                {
+                  "desc": "[ComboSkill]: Fachowiec Biura Drzazgi Sinclair\n- Zadaj +20% obrażeń przy Krytycznym Uderzeniu\n- [OnSucceedAttack] Aktywuj [VibrationExplosion]; następnie, obniż Ilość [Vibration] na celu o 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Zadaj +100% obrażeń przy Krytycznym Uderzeniu"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 2 [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion]; następnie, obniż Ilość [Vibration] na celu o 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Zadaj obrażenia od Przebicia równe 20% Finalnych obrażeń tej Monety"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1111607,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Cofnij się.",
+          "desc": "[DuelCounter]\nUmiejętność używana ekskluzywnie przez [SupportProtect]\n[WhenUse] +1 Mocy Starcia za każde 20% brakującego PŻ na sobie (maks 4)\n[WhenUse]\n- Ta jednostka oraz sojusznik na którym została użyta [SupportProtect] zyskuje 5 PP\n- Zyskaj Tarczę równą 15% PŻ (raz na turę)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Zyskaj 2 [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Zyskaj 2 [Breath]"
                 }
               ]
             }
