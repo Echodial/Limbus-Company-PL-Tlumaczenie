@@ -3481,7 +3481,7 @@
         {
           "level": 3,
           "name": "Przybrać Formacje Drzazgi",
-          "desc": "[CantDuel]\n[WhenUse] Przy 8+ Nasilenie [Breath], +1 Mocy Monety\n[WhenUse] Jeśli cel posiada 8+ Nasilenie [Vibration], +1 Mocy Finalnej\n[WhenUse] Zyskaj +3 Ilości [Breath]\n[EndSkill]\n- Zużyj 25 [ComboWedge] na sobie\n- Nałóż 1 [PenetrateResultUp] na początku następnej tury to other allied \"Biura Drzazgi[TabExplain]\"\n- Zyskaj 1 [ComboWedgeDawn]",
+          "desc": "[CantDuel]\n[WhenUse] Przy 8+ Nasilenie [Breath], +1 Mocy Monety\n[WhenUse] Jeśli cel posiada 8+ Nasilenie [Vibration], +1 Mocy Finalnej\n[WhenUse] Zyskaj +3 Ilości [Breath]\n[EndSkill]\n- Zużyj 25 [ComboWedge] na sobie\n- Nałóż 1 [PenetrateResultUp] na początku następnej tury na wszystkie Sprzymierzone Jednostki należące do \"Biura Drzazgi[TabExplain\"\n- Zyskaj 1 [ComboWedgeDawn]",
           "coinlist": [
             {
               "coindescs": [
