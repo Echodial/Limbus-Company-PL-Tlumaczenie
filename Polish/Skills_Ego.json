@@ -265,7 +265,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[EndSkill] Ulecz czterech Sojuszników z najmniejszą ilością SP o 8 SP"
+                  "desc": "[EndSkill] Ulecz czterech Sojuszników z najmniejszą ilością PP o 8 PP"
                 }
               ]
             }
@@ -280,7 +280,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[EndSkill] Ulecz czterech Sojuszników z najmniejszą ilością SP o 10 SP"
+                  "desc": "[EndSkill] Ulecz czterech Sojuszników z najmniejszą ilością PP o 10 PP"
                 }
               ]
             }
@@ -295,7 +295,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[EndSkill] Ulecz czterech Sojuszników z najmniejszą ilością SP o 12 SP"
+                  "desc": "[EndSkill] Ulecz czterech Sojuszników z najmniejszą ilością PP o 12 PP"
                 }
               ]
             }
@@ -315,10 +315,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "[EndSkill] Ulecz wszystkich Sojuszników na Polu o 10 SP"
+                  "desc": "[EndSkill] Ulecz wszystkich Sojuszników na Polu o 10 PP"
                 },
                 {
-                  "desc": "[EndSkill] Ulecz wszystkich Sojuszników na Polu o 10% ich Maks HP"
+                  "desc": "[EndSkill] Ulecz wszystkich Sojuszników na Polu o 10% ich Maks PŻ"
                 }
               ]
             }
@@ -333,10 +333,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "[EndSkill] Ulecz wszystkich Sojuszników na Polu o 15 SP"
+                  "desc": "[EndSkill] Ulecz wszystkich Sojuszników na Polu o 15 PP"
                 },
                 {
-                  "desc": "[EndSkill] Ulecz wszystkich Sojuszników na Polu o 15% ich Maks HP"
+                  "desc": "[EndSkill] Ulecz wszystkich Sojuszników na Polu o 15% ich Maks PŻ"
                 }
               ]
             }
@@ -351,13 +351,13 @@
             {
               "coindescs": [
                 {
-                  "desc": "[EndSkill] Ulecz wszystkich Sojuszników na Polu o 15 SP"
+                  "desc": "[EndSkill] Ulecz wszystkich Sojuszników na Polu o 15 PP"
                 },
                 {
-                  "desc": "[EndSkill] Ulecz wszystkich Sojuszników na Polu o 15% ich Maks HP"
+                  "desc": "[EndSkill] Ulecz wszystkich Sojuszników na Polu o 15% ich Maks PŻ"
                 },
                 {
-                  "desc": "[EndSkillHead] Ulecz wszystkich Sojuszników na Polu o 10 SP"
+                  "desc": "[EndSkillHead] Ulecz wszystkich Sojuszników na Polu o 10 PP"
                 }
               ]
             }
@@ -377,7 +377,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Zadaj 10 Obrażeń SP"
+                  "desc": "[OnSucceedAttack] Zadaj 10 Obrażeń PP"
                 },
                 {
                   "desc": "[OnSucceedAttack] Nałóż 1 [Reduction] na początku następnej tury"
@@ -395,7 +395,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Zadaj 20 Obrażeń SP"
+                  "desc": "[OnSucceedAttack] Zadaj 20 Obrażeń PP"
                 },
                 {
                   "desc": "[OnSucceedAttack] Nałóż 2 <sprite name=\"Reduction\"><color=#e30000><u><link=\"Reduction\">Mniejszej Mocy Ataku</link></u></color> na początku następnej tury"
@@ -413,10 +413,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Zadaj 20 Obrażeń SP"
+                  "desc": "[OnSucceedAttack] Zadaj 20 Obrażeń PP"
                 },
                 {
-                  "desc": "[OnSucceedAttackTail] Zadaj 10 Obrażeń SP"
+                  "desc": "[OnSucceedAttackTail] Zadaj 10 Obrażeń PP"
                 },
                 {
                   "desc": "[OnSucceedAttack] Nałóż 2 <sprite name=\"Reduction\"><color=#e30000><u><link=\"Reduction\">Mniejszej Mocy Ataku</link></u></color> na początku następnej tury"
@@ -575,7 +575,7 @@
         {
           "level": 1,
           "name": "La Sangre de Sancho",
-          "abName": "Don Quixote",
+          "abName": "Don Kichote",
           "desc": "",
           "coinlist": [
             {
@@ -590,7 +590,7 @@
         {
           "level": 3,
           "name": "La Sangre de Sancho",
-          "abName": "Don Quixote",
+          "abName": "Don Kichote",
           "desc": "",
           "coinlist": [
             {
@@ -599,7 +599,7 @@
                   "desc": "[OnSucceedAttack] Nałóż 6 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color>"
                 },
                 {
-                  "desc": "[OnSucceedAttackHead] Ulecz HP równe 50% zadanych Obrażeń"
+                  "desc": "[OnSucceedAttackHead] Ulecz PŻ równe 50% zadanych Obrażeń"
                 }
               ]
             }
@@ -608,7 +608,7 @@
         {
           "level": 4,
           "name": "La Sangre de Sancho",
-          "abName": "Don Quixote",
+          "abName": "Don Kichote",
           "desc": "",
           "coinlist": [
             {
@@ -617,7 +617,7 @@
                   "desc": "[OnSucceedAttack] Nałóż 8 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Ulecz HP równe 50% zadanych Obrażeń"
+                  "desc": "[OnSucceedAttack] Ulecz PŻ równe 50% zadanych Obrażeń"
                 }
               ]
             }
@@ -640,7 +640,7 @@
                   "desc": "[OnSucceedAttackHead] Aktywuj [VibrationExplosion]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Zadaj 15 Obrażeń SP"
+                  "desc": "[OnSucceedAttack] Zadaj 15 Obrażeń PP"
                 }
               ]
             }
@@ -658,7 +658,7 @@
                   "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Zadaj 25 Obrażeń SP"
+                  "desc": "[OnSucceedAttack] Zadaj 25 Obrażeń PP"
                 },
                 {
                   "desc": "Jeśli Cel jest Zachwiany, cierpi na Niskie Morale lub Panikuje, Zadaj 30% zadanych Obrażeń jako dodatkowe Obrażenia"
@@ -679,7 +679,7 @@
                   "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Zadaj 25 Obrażeń SP"
+                  "desc": "[OnSucceedAttack] Zadaj 25 Obrażeń PP"
                 },
                 {
                   "desc": "Jeśli Cel jest Zachwiany, cierpi na Niskie Morale lub Panikuje, Zadaj 30% zadanych Obrażeń jako dodatkowe Obrażenia"
@@ -1080,7 +1080,7 @@
           "level": 1,
           "name": "Prawomocność",
           "abName": "Skryba Niebiańskiego Kata",
-          "desc": "[EndSkill] Ulecz 2 sojuszników z najniższym HP o 15% ich Maks HP",
+          "desc": "[EndSkill] Ulecz 2 sojuszników z najniższym PŻ o 15% ich Maks PŻ",
           "coinlist": [
             {
               "coindescs": [
@@ -1095,7 +1095,7 @@
           "level": 3,
           "name": "Prawomocność",
           "abName": "Skryba Niebiańskiego Kata",
-          "desc": "[EndSkill] Ulecz 2 sojuszników z najniższym HP o 30% ich Maks HP; Przyznaj im 2 <sprite name=\"Protection\"><color=#ffc700><u><link=\"Protection\">Ochrony</link></u></color> na początku następnej tury",
+          "desc": "[EndSkill] Ulecz 2 sojuszników z najniższym PŻ o 30% ich Maks PŻ; Przyznaj im 2 <sprite name=\"Protection\"><color=#ffc700><u><link=\"Protection\">Ochrony</link></u></color> na początku następnej tury",
           "coinlist": [
             {
               "coindescs": [
@@ -1115,7 +1115,7 @@
           "level": 1,
           "name": "Prawomocność",
           "abName": "Skryba Niebiańskiego Kata",
-          "desc": "[CantIdentify]Losowe Cele\n[EndSkill] Przyznaj dwóm sojusznikom z najmniejszą ilością HP 1 [Vulnerable] oraz 2 [AttackDmgUp] na początku następnej tury",
+          "desc": "[CantIdentify]Losowe Cele\n[EndSkill] Przyznaj dwóm sojusznikom z najmniejszą ilością PŻ 1 [Vulnerable] oraz 2 [AttackDmgUp] na początku następnej tury",
           "coinlist": [
             {
               "coindescs": [
@@ -1130,7 +1130,7 @@
           "level": 3,
           "name": "Prawomocność",
           "abName": "Skryba Niebiańskiego Kata",
-          "desc": "[CantIdentify]Losowe Cele\n[EndSkill] Przyznaj dwóm sojusznikom z najmniejszą ilością HP 2 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Kruchości</link></u></color> oraz 3 [AttackDmgUp] na początku następnej tury",
+          "desc": "[CantIdentify]Losowe Cele\n[EndSkill] Przyznaj dwóm sojusznikom z najmniejszą ilością PŻ 2 <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Kruchości</link></u></color> oraz 3 [AttackDmgUp] na początku następnej tury",
           "coinlist": [
             {
               "coindescs": [
@@ -1165,7 +1165,7 @@
           "level": 3,
           "name": "Kraina Iluzji",
           "abName": "Hong Lu",
-          "desc": "[EndSkill] Ulecz 15 SP",
+          "desc": "[EndSkill] Ulecz 15 PP",
           "coinlist": [
             {
               "coindescs": [
@@ -1180,7 +1180,7 @@
           "level": 4,
           "name": "Kraina Iluzji",
           "abName": "Hong Lu",
-          "desc": "[EndSkill] Ulecz 15 SP",
+          "desc": "[EndSkill] Ulecz 15 PP",
           "coinlist": [
             {
               "coindescs": [
@@ -1188,7 +1188,7 @@
                   "desc": "[OnSucceedAttack] Nałóż 5 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Zrozpaczenia</link></u></color>"
                 },
                 {
-                  "desc": "[EndSkill] Na początku następnej tury: Przyznaj wszystkim sojusznikom -2 <sprite name=\"MentalSystemResultDecrease_Typo\"><color=#e30000><u><link=\"MentalSystemResultDecrease_Typo\">Efektywności Straty SP</link></u></color>; dodatkowo, Wszyscy sojusznicy tracą o 2 mniej SP przy użyciu E.G.O"
+                  "desc": "[EndSkill] Na początku następnej tury: Przyznaj wszystkim sojusznikom -2 <sprite name=\"MentalSystemResultDecrease_Typo\"><color=#e30000><u><link=\"MentalSystemResultDecrease_Typo\">Efektywności Straty PP</link></u></color>; dodatkowo, Wszyscy sojusznicy tracą o 2 mniej PP przy użyciu E.G.O"
                 }
               ]
             }
@@ -1749,7 +1749,7 @@
           "level": 1,
           "name": "Gwiazda Płomiennego Rozkwitu",
           "abName": "Ćma Płomiennego Rozkwitu",
-          "desc": "[CantIdentify]\nLosowe Cele\n[WhenUse] Strać HP równe 10% swojego Maks HP",
+          "desc": "[CantIdentify]\nLosowe Cele\n[WhenUse] Strać PŻ równe 10% swojego Maks PŻ",
           "coinlist": [
             {
               "coindescs": [
@@ -1764,7 +1764,7 @@
           "level": 3,
           "name": "Gwiazda Płomiennego Rozkwitu",
           "abName": "Ćma Płomiennego Rozkwitu",
-          "desc": "[CantIdentify]\nLosowe Cele\n[WhenUse] Strać HP równe 10% swojego Maks HP",
+          "desc": "[CantIdentify]\nLosowe Cele\n[WhenUse] Strać PŻ równe 10% swojego Maks PŻ",
           "coinlist": [
             {
               "coindescs": [
@@ -1782,7 +1782,7 @@
           "level": 4,
           "name": "Gwiazda Płomiennego Rozkwitu",
           "abName": "Ćma Płomiennego Rozkwitu",
-          "desc": "[CantIdentify]\nLosowe Cele\n[WhenUse] Strać HP równe 10% swojego Maks HP",
+          "desc": "[CantIdentify]\nLosowe Cele\n[WhenUse] Strać PŻ równe 10% swojego Maks PŻ",
           "coinlist": [
             {
               "coindescs": [
@@ -1805,7 +1805,7 @@
           "level": 1,
           "name": "Rzut Kośćmi Losu",
           "abName": "Rodion",
-          "desc": "Jeśli wartość HP celu wynosi więcej niż 50% ich Maks HP, Zadaj +10% Obrażeń",
+          "desc": "Jeśli wartość PŻ celu wynosi więcej niż 50% ich Maks PŻ, Zadaj +10% Obrażeń",
           "coinlist": [
             {
               "coindescs": [
@@ -1820,7 +1820,7 @@
           "level": 3,
           "name": "Rzut Kośćmi Losu",
           "abName": "Rodion",
-          "desc": "Jeśli wartość HP celu wynosi więcej niż 50% ich Maks HP, Zadaj +30% Obrażeń",
+          "desc": "Jeśli wartość PŻ celu wynosi więcej niż 50% ich Maks PŻ, Zadaj +30% Obrażeń",
           "coinlist": [
             {
               "coindescs": [
@@ -1835,7 +1835,7 @@
           "level": 4,
           "name": "Rzut Kośćmi Losu",
           "abName": "Rodion",
-          "desc": "Jeśli wartość HP celu wynosi więcej niż 50% ich Maks HP, Zadaj +30% Obrażeń",
+          "desc": "Jeśli wartość PŻ celu wynosi więcej niż 50% ich Maks PŻ, Zadaj +30% Obrażeń",
           "coinlist": [
             {
               "coindescs": [
@@ -1843,10 +1843,10 @@
                   "desc": "[OnSucceedAttack] Nałóż 4 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Zyskaj +2 <sprite name=\"MentalSystemResultIncrease_Typo\"><color=#e30000><u><link=\"MentalSystemResultIncrease_Typo\">Efektywności Zysku SP</link></u></color> na początku następnej tury"
+                  "desc": "[OnSucceedAttack] Zyskaj +2 <sprite name=\"MentalSystemResultIncrease_Typo\"><color=#e30000><u><link=\"MentalSystemResultIncrease_Typo\">Efektywności Zysku PP</link></u></color> na początku następnej tury"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Zyskaj -2 <sprite name=\"MentalSystemResultDecrease_Typo\"><color=#e30000><u><link=\"MentalSystemResultDecrease_Typo\">Efektywności Straty SP</link></u></color> na początku następnej tury"
+                  "desc": "[OnSucceedAttack] Zyskaj -2 <sprite name=\"MentalSystemResultDecrease_Typo\"><color=#e30000><u><link=\"MentalSystemResultDecrease_Typo\">Efektywności Straty PP</link></u></color> na początku następnej tury"
                 }
               ]
             }
@@ -1937,7 +1937,7 @@
           "level": 1,
           "name": "Oszronione Przebicie",
           "abName": "Baba Jaga",
-          "desc": "Jeśli wartość HP celu wynosi więcej niż 50% ich Maks HP, Zadaj +10% Obrażeń",
+          "desc": "Jeśli wartość PŻ celu wynosi więcej niż 50% ich Maks PŻ, Zadaj +10% Obrażeń",
           "coinlist": [
             {
               "coindescs": [
@@ -1955,7 +1955,7 @@
           "level": 3,
           "name": "Oszronione Przebicie",
           "abName": "Baba Jaga",
-          "desc": "Jeśli wartość HP celu wynosi więcej niż 50% ich Maks HP, Zadaj +30% Obrażeń",
+          "desc": "Jeśli wartość PŻ celu wynosi więcej niż 50% ich Maks PŻ, Zadaj +30% Obrażeń",
           "coinlist": [
             {
               "coindescs": [
@@ -1973,7 +1973,7 @@
           "level": 4,
           "name": "Oszronione Przebicie",
           "abName": "Baba Jaga",
-          "desc": "Jeśli wartość HP celu wynosi więcej niż 50% ich Maks HP, Zadaj +30% Obrażeń",
+          "desc": "Jeśli wartość PŻ celu wynosi więcej niż 50% ich Maks PŻ, Zadaj +30% Obrażeń",
           "coinlist": [
             {
               "coindescs": [
@@ -1996,7 +1996,7 @@
           "level": 1,
           "name": "Oszronione Przebicie",
           "abName": "Baba Jaga",
-          "desc": "[CantIdentify]\nBierze na Cel jednostkę z najwyższą wartością HP\nJeśli wartość HP celu wynosi więcej niż 50% ich Maks HP, +10% Obrażeń",
+          "desc": "[CantIdentify]\nBierze na Cel jednostkę z najwyższą wartością PŻ\nJeśli wartość PŻ celu wynosi więcej niż 50% ich Maks PŻ, +10% Obrażeń",
           "coinlist": [
             {
               "coindescs": [
@@ -2014,7 +2014,7 @@
           "level": 3,
           "name": "Oszronione Przebicie",
           "abName": "Baba Jaga",
-          "desc": "[CantIdentify]\nBierze na Cel jednostkę z najwyższą wartością HP\nJeśli wartość HP celu wynosi więcej niż 50% ich Maks HP, +30% Obrażeń",
+          "desc": "[CantIdentify]\nBierze na Cel jednostkę z najwyższą wartością PŻ\nJeśli wartość PŻ celu wynosi więcej niż 50% ich Maks PŻ, +30% Obrażeń",
           "coinlist": [
             {
               "coindescs": [
@@ -2032,7 +2032,7 @@
           "level": 4,
           "name": "Oszronione Przebicie",
           "abName": "Baba Jaga",
-          "desc": "[CantIdentify]\nBierze na Cel jednostkę z najwyższą wartością HP\nJeśli wartość HP celu wynosi więcej niż 50% ich Maks HP, +30% Obrażeń",
+          "desc": "[CantIdentify]\nBierze na Cel jednostkę z najwyższą wartością PŻ\nJeśli wartość PŻ celu wynosi więcej niż 50% ich Maks PŻ, +30% Obrażeń",
           "coinlist": [
             {
               "coindescs": [
@@ -2063,7 +2063,7 @@
                   "desc": "[OnSucceedAttackHead] Nałóż 6 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Pęknięcia</link></u></color>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Lose 10 SP"
+                  "desc": "[OnSucceedAttack] Lose 10 PP"
                 }
               ]
             }
@@ -2081,10 +2081,10 @@
                   "desc": "[OnSucceedAttackHead] Nałóż 12 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Pęknięcia</link></u></color>"
                 },
                 {
-                  "desc": "[OnSucceedAttackHead] Lose 10 SP"
+                  "desc": "[OnSucceedAttackHead] Lose 10 PP"
                 },
                 {
-                  "desc": "[OnSucceedAttackTail] Ulecz 10 SP"
+                  "desc": "[OnSucceedAttackTail] Ulecz 10 PP"
                 }
               ]
             }
@@ -2102,11 +2102,11 @@
                   "desc": "[OnSucceedAttackHead] Nałóż 12 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Pęknięcia</link></u></color>"
                 },
                 {
-                  "desc": "[OnSucceedAttackHead] Lose 10 SP. <style=\"highlight\">Zyskaj 1 <sprite name=\"Enhancement\"><color=#ffc700><u><link=\"Enhancement\">Większą Mocy Ataku</link></u></color> na początku następnej tury</style>"
+                  "desc": "[OnSucceedAttackHead] Lose 10 PP. <style=\"highlight\">Zyskaj 1 <sprite name=\"Enhancement\"><color=#ffc700><u><link=\"Enhancement\">Większą Mocy Ataku</link></u></color> na początku następnej tury</style>"
                 },
                 {},
                 {
-                  "desc": "[OnSucceedAttackTail] Zyskaj 10 SP. <style=\"highlight\">Zyskaj 1 <sprite name=\"Protection\"><color=#ffc700><u><link=\"Protection\">Ochronę</link></u></color> na początku następnej tury</style>"
+                  "desc": "[OnSucceedAttackTail] Zyskaj 10 PP. <style=\"highlight\">Zyskaj 1 <sprite name=\"Protection\"><color=#ffc700><u><link=\"Protection\">Ochronę</link></u></color> na początku następnej tury</style>"
                 },
                 {}
               ]
@@ -2122,12 +2122,12 @@
           "level": 1,
           "name": "Nadchodzący Dzień",
           "abName": "Kalendarz Zagłady",
-          "desc": "Jeśli wartość HP celu wynosi mniej niż 25% ich Maks HP, Zadaj +10% Obrażeń",
+          "desc": "Jeśli wartość PŻ celu wynosi mniej niż 25% ich Maks PŻ, Zadaj +10% Obrażeń",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[EnemyKill] Ulecz wszystkich Sojuszników na Polu o 10% ich Maks HP"
+                  "desc": "[EnemyKill] Ulecz wszystkich Sojuszników na Polu o 10% ich Maks PŻ"
                 }
               ]
             }
@@ -2137,7 +2137,7 @@
           "level": 3,
           "name": "Nadchodzący Dzień",
           "abName": "Kalendarz Zagłady",
-          "desc": "Jeśli wartość HP celu wynosi mniej niż 25% ich Maks HP, Zadaj +20% Obrażeń",
+          "desc": "Jeśli wartość PŻ celu wynosi mniej niż 25% ich Maks PŻ, Zadaj +20% Obrażeń",
           "coinlist": [
             {
               "coindescs": [
@@ -2145,7 +2145,7 @@
                   "desc": "[EnemyKill] Zyskaj 1 <sprite name=\"Enhancement\"><color=#ffc700><u><link=\"Enhancement\">Większą Mocy Ataku</link></u></color> na początku następnej tury"
                 },
                 {
-                  "desc": "[EnemyKill] Ulecz wszystkich Sojuszników na Polu o 15% ich Maks HP"
+                  "desc": "[EnemyKill] Ulecz wszystkich Sojuszników na Polu o 15% ich Maks PŻ"
                 }
               ]
             }
@@ -2155,7 +2155,7 @@
           "level": 4,
           "name": "Nadchodzący Dzień",
           "abName": "Kalendarz Zagłady",
-          "desc": "Jeśli wartość HP celu wynosi mniej niż 25% ich Maks HP, +40% Obrażeń",
+          "desc": "Jeśli wartość PŻ celu wynosi mniej niż 25% ich Maks PŻ, +40% Obrażeń",
           "coinlist": [
             {
               "coindescs": [
@@ -2163,7 +2163,7 @@
                   "desc": "[EnemyKill] Zyskaj 1 <sprite name=\"Enhancement\"><color=#ffc700><u><link=\"Enhancement\">Większą Mocy Ataku</link></u></color> na początku następnej tury"
                 },
                 {
-                  "desc": "[EnemyKill] Ulecz wszystkich Sojuszników na Polu o 15% ich Maks HP"
+                  "desc": "[EnemyKill] Ulecz wszystkich Sojuszników na Polu o 15% ich Maks PŻ"
                 }
               ]
             }
@@ -2178,7 +2178,7 @@
           "level": 1,
           "name": "Nadchodzący Dzień",
           "abName": "Kalendarz Zagłady",
-          "desc": "[CantIdentify]\nLosowe Cele\nJeśli wartość HP celu wynosi mniej niż 25% ich Maks HP, zadaj +15% Obrażeń",
+          "desc": "[CantIdentify]\nLosowe Cele\nJeśli wartość PŻ celu wynosi mniej niż 25% ich Maks PŻ, zadaj +15% Obrażeń",
           "coinlist": [
             {
               "coindescs": [
@@ -2193,7 +2193,7 @@
           "level": 3,
           "name": "Nadchodzący Dzień",
           "abName": "Kalendarz Zagłady",
-          "desc": "[CantIdentify]\nLosowe Cele\nJeśli wartość HP celu wynosi mniej niż 25% ich Maks HP, zadaj +25% Obrażeń",
+          "desc": "[CantIdentify]\nLosowe Cele\nJeśli wartość PŻ celu wynosi mniej niż 25% ich Maks PŻ, zadaj +25% Obrażeń",
           "coinlist": [
             {
               "coindescs": [
@@ -2211,7 +2211,7 @@
           "level": 4,
           "name": "Nadchodzący Dzień",
           "abName": "Kalendarz Zagłady",
-          "desc": "[CantIdentify]\nLosowe Cele\nJeśli wartość HP celu wynosi mniej niż 25% ich Maks HP, zadaj +50% Obrażeń",
+          "desc": "[CantIdentify]\nLosowe Cele\nJeśli wartość PŻ celu wynosi mniej niż 25% ich Maks PŻ, zadaj +50% Obrażeń",
           "coinlist": [
             {
               "coindescs": [
@@ -2234,7 +2234,7 @@
           "level": 1,
           "name": "To Páthos Máthos",
           "abName": "Outis",
-          "desc": "Jeśli wartość HP celu wynosi mniej niż 50% ich Maks HP, zadaj +10% Obrażeń",
+          "desc": "Jeśli wartość PŻ celu wynosi mniej niż 50% ich Maks PŻ, zadaj +10% Obrażeń",
           "coinlist": [
             {
               "coindescs": [
@@ -2249,7 +2249,7 @@
           "level": 3,
           "name": "To Páthos Máthos",
           "abName": "Outis",
-          "desc": "Jeśli wartość HP celu wynosi mniej niż 50% ich Maks HP, zadaj +30% Obrażeń",
+          "desc": "Jeśli wartość PŻ celu wynosi mniej niż 50% ich Maks PŻ, zadaj +30% Obrażeń",
           "coinlist": [
             {
               "coindescs": [
@@ -2264,7 +2264,7 @@
           "level": 4,
           "name": "To Páthos Máthos",
           "abName": "Outis",
-          "desc": "Jeśli wartość HP celu wynosi mniej niż 50% ich Maks HP, zadaj +30% Obrażeń",
+          "desc": "Jeśli wartość PŻ celu wynosi mniej niż 50% ich Maks PŻ, zadaj +30% Obrażeń",
           "coinlist": [
             {
               "coindescs": [
@@ -2375,7 +2375,7 @@
           "level": 1,
           "name": "Ya Śūnyatā Tad Rūpam",
           "abName": "Ma Forma Się Opróżnia",
-          "desc": "[EndSkill] Ulecz 12 SP",
+          "desc": "[EndSkill] Ulecz 12 PP",
           "coinlist": [
             {
               "coindescs": [
@@ -2390,7 +2390,7 @@
           "level": 3,
           "name": "Ya Śūnyatā Tad Rūpam",
           "abName": "Ma Forma Się Opróżnia",
-          "desc": "[EndSkill] Ulecz 18 SP\n[EndSkill] Przyznaj dwóm losowym Sojusznikom 1 <sprite name=\"Enhancement\"><color=#ffc700><u><link=\"Enhancement\">Większą Mocy Ataku</link></u></color>",
+          "desc": "[EndSkill] Ulecz 18 PP\n[EndSkill] Przyznaj dwóm losowym Sojusznikom 1 <sprite name=\"Enhancement\"><color=#ffc700><u><link=\"Enhancement\">Większą Mocy Ataku</link></u></color>",
           "coinlist": [
             {
               "coindescs": [
@@ -2672,7 +2672,7 @@
           "level": 1,
           "name": "Latarnia",
           "abName": "Wróżkowa Latarnia",
-          "desc": "[CantIdentify]\nBierze na Cel jednostkę z najwyższym HP",
+          "desc": "[CantIdentify]\nBierze na Cel jednostkę z najwyższym PŻ",
           "coinlist": [
             {
               "coindescs": [
@@ -2690,7 +2690,7 @@
           "level": 3,
           "name": "Latarnia",
           "abName": "Wróżkowa Latarnia",
-          "desc": "[CantIdentify]\nBierze na Cel jednostkę z najwyższym HP",
+          "desc": "[CantIdentify]\nBierze na Cel jednostkę z najwyższym PŻ",
           "coinlist": [
             {
               "coindescs": [
@@ -2990,7 +2990,7 @@
           "level": 1,
           "name": "Wieczna Zupa",
           "abName": "Bazupaliszek",
-          "desc": "[CantIdentify]\nBierze na Cel jednostkę z najwyższą wartością HP\n\n[BeforeAttack] Podnieś Obrażenia równomiernie z aktualnymi zasobami Żądzy (Maksymalnie o +25%)\nNastępnie, Zużyj zasoby Żądzy równe (Rezonans Żądzy) by podnieść Obrażenia o dodatkowe 5% za każdy zużyty zasób",
+          "desc": "[CantIdentify]\nBierze na Cel jednostkę z najwyższą wartością PŻ\n\n[BeforeAttack] Podnieś Obrażenia równomiernie z aktualnymi zasobami Żądzy (Maksymalnie o +25%)\nNastępnie, Zużyj zasoby Żądzy równe (Rezonans Żądzy) by podnieść Obrażenia o dodatkowe 5% za każdy zużyty zasób",
           "coinlist": [
             {
               "coindescs": [
@@ -3005,7 +3005,7 @@
           "level": 3,
           "name": "Wieczna Zupa",
           "abName": "Bazupaliszek",
-          "desc": "[CantIdentify]\nBierze na Cel jednostkę z najwyższą wartością HP\n\n[BeforeAttack] Podnieś Obrażenia równomiernie z aktualnymi zasobami Żądzy (Maksymalnie o +50%)\nNastępnie, Zużyj zasoby Żądzy równe (Rezonans Żądzy) by podnieść Obrażenia o dodatkowe 10% za każdy zużyty zasób",
+          "desc": "[CantIdentify]\nBierze na Cel jednostkę z najwyższą wartością PŻ\n\n[BeforeAttack] Podnieś Obrażenia równomiernie z aktualnymi zasobami Żądzy (Maksymalnie o +50%)\nNastępnie, Zużyj zasoby Żądzy równe (Rezonans Żądzy) by podnieść Obrażenia o dodatkowe 10% za każdy zużyty zasób",
           "coinlist": [
             {
               "coindescs": [
@@ -3025,12 +3025,12 @@
           "level": 1,
           "name": "Wieczna Zupa",
           "abName": "Bazupaliszek",
-          "desc": "[CantIdentify]\nBierze na Cel jednostkę z najniższą wartością HP\nJeśli ta jednostka jest Sojusznikiem, ta umiejętność zadaje im 0 Obrażeń",
+          "desc": "[CantIdentify]\nBierze na Cel jednostkę z najniższą wartością PŻ\nJeśli ta jednostka jest Sojusznikiem, ta umiejętność zadaje im 0 Obrażeń",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttackHead] Jeśli celem jest Sojusznik, ulecz ich o 5% Maks HP jednostki używającej tej umiejętności"
+                  "desc": "[OnSucceedAttackHead] Jeśli celem jest Sojusznik, ulecz ich o 5% Maks PŻ jednostki używającej tej umiejętności"
                 },
                 {
                   "desc": "[OnSucceedAttackTail] Nałóż 7 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Podpalenia</link></u></color>; Jeśli celem jest Sojusznik, Nałóż 2 <sprite name=\"Agility\"><color=#ffc700><u><link=\"Agility\">Pośpiechu</link></u></color> na początku następnej tury"
@@ -3043,12 +3043,12 @@
           "level": 3,
           "name": "Wieczna Zupa",
           "abName": "Bazupaliszek",
-          "desc": "[CantIdentify]\nBierze na Cel jednostkę z najniższą wartością HP\nJeśli ta jednostka jest Sojusznikiem, ta umiejętność zadaje im 0 Obrażeń",
+          "desc": "[CantIdentify]\nBierze na Cel jednostkę z najniższą wartością PŻ\nJeśli ta jednostka jest Sojusznikiem, ta umiejętność zadaje im 0 Obrażeń",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttackHead] Jeśli celem jest Sojusznik, ulecz ich o 10% Maks HP jednostki używającej tej umiejętności"
+                  "desc": "[OnSucceedAttackHead] Jeśli celem jest Sojusznik, ulecz ich o 10% Maks PŻ jednostki używającej tej umiejętności"
                 },
                 {
                   "desc": "[OnSucceedAttackTail] Nałóż 7 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Podpalenia</link></u></color>; Jeśli celem jest Sojusznik, Nałóż 2 <sprite name=\"Agility\"><color=#ffc700><u><link=\"Agility\">Pośpiechu</link></u></color> oraz 1 [ZyskajSinStockAdder] na początku następnej tury"
@@ -3066,7 +3066,7 @@
           "level": 1,
           "name": "Wieczna Zupa",
           "abName": "Bazupaliszek",
-          "desc": "[CantIdentify]\nBierze na Cel jednostkę z najniższą wartością HP\n\n[BeforeAttack] Zużyj 3 losowe zasoby E.G.O aby podnieść Obrażenia o 10%",
+          "desc": "[CantIdentify]\nBierze na Cel jednostkę z najniższą wartością PŻ\n\n[BeforeAttack] Zużyj 3 losowe zasoby E.G.O aby podnieść Obrażenia o 10%",
           "coinlist": [
             {
               "coindescs": [
@@ -3081,7 +3081,7 @@
           "level": 3,
           "name": "Wieczna Zupa",
           "abName": "Bazupaliszek",
-          "desc": "[CantIdentify]\nBierze na Cel jednostkę z najniższą wartością HP\n\n[BeforeAttack] Zużyj 3 losowe zasoby E.G.O aby podnieść Obrażenia o 20%",
+          "desc": "[CantIdentify]\nBierze na Cel jednostkę z najniższą wartością PŻ\n\n[BeforeAttack] Zużyj 3 losowe zasoby E.G.O aby podnieść Obrażenia o 20%",
           "coinlist": [
             {
               "coindescs": [
@@ -3096,7 +3096,7 @@
           "level": 4,
           "name": "Wieczna Zupa",
           "abName": "Bazupaliszek",
-          "desc": "[CantIdentify]\nBierze na Cel jednostkę z najniższą wartością HP\n\n[BeforeAttack] Zużyj 3 losowe zasoby E.G.O aby podnieść Obrażenia o 30%",
+          "desc": "[CantIdentify]\nBierze na Cel jednostkę z najniższą wartością PŻ\n\n[BeforeAttack] Zużyj 3 losowe zasoby E.G.O aby podnieść Obrażenia o 30%",
           "coinlist": [
             {
               "coindescs": [
@@ -3272,7 +3272,7 @@
           "level": 1,
           "name": "Wymiarowe Szatkowanie",
           "abName": "Zagubiony Pasażer",
-          "desc": "[CantIdentify]\nBierze na Cel jednostkę z najwyższą wartością HP\n\n[BeforeAttack] Zyskaj 2 <sprite name=\"Agility\"><color=#ffc700><u><link=\"Agility\">Pośpiechu</link></u></color> na początku następnej tury\nZużyj 10 Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color> aby Nałóż +1 dodatkowej <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Kruchościi</link></u></color> oraz <sprite name=\"DimensionRift\"><color=#e30000><u><link=\"DimensionRift\">Wyrwy Wymiarowej</link></u></color> On Hit with this Skill",
+          "desc": "[CantIdentify]\nBierze na Cel jednostkę z najwyższą wartością PŻ\n\n[BeforeAttack] Zyskaj 2 <sprite name=\"Agility\"><color=#ffc700><u><link=\"Agility\">Pośpiechu</link></u></color> na początku następnej tury\nZużyj 10 Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color> aby Nałóż +1 dodatkowej <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Kruchościi</link></u></color> oraz <sprite name=\"DimensionRift\"><color=#e30000><u><link=\"DimensionRift\">Wyrwy Wymiarowej</link></u></color> On Hit with this Skill",
           "coinlist": [
             {
               "coindescs": [
@@ -3287,7 +3287,7 @@
           "level": 3,
           "name": "Wymiarowe Szatkowanie",
           "abName": "Zagubiony Pasażer",
-          "desc": "[CantIdentify]\nBierze na Cel jednostkę z najwyższą wartością HP\n\n[BeforeAttack] Zyskaj <style=\"highlight\">3</style> 2 <sprite name=\"Agility\"><color=#ffc700><u><link=\"Agility\">Pośpiechu</link></u></color> na początku następnej tury\nZużyj 10 Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color> aby Nałóż <style=\"highlight\">+2</style> dodatkowej <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Kruchościi</link></u></color> oraz <sprite name=\"DimensionRift\"><color=#e30000><u><link=\"DimensionRift\">Wyrwy Wymiarowej</link></u></color> On Hit with this Skill",
+          "desc": "[CantIdentify]\nBierze na Cel jednostkę z najwyższą wartością PŻ\n\n[BeforeAttack] Zyskaj <style=\"highlight\">3</style> 2 <sprite name=\"Agility\"><color=#ffc700><u><link=\"Agility\">Pośpiechu</link></u></color> na początku następnej tury\nZużyj 10 Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color> aby Nałóż <style=\"highlight\">+2</style> dodatkowej <sprite name=\"Vulnerable\"><color=#e30000><u><link=\"Vulnerable\">Kruchościi</link></u></color> oraz <sprite name=\"DimensionRift\"><color=#e30000><u><link=\"DimensionRift\">Wyrwy Wymiarowej</link></u></color> On Hit with this Skill",
           "coinlist": [
             {
               "coindescs": [
@@ -3463,7 +3463,7 @@
                   "desc": "[OnSucceedAttack] Nałóż 3 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Podpalenia</link></u></color>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Zadaj 7 Obrażeń SP"
+                  "desc": "[OnSucceedAttack] Zadaj 7 Obrażeń PP"
                 }
               ]
             }
@@ -3481,7 +3481,7 @@
                   "desc": "[OnSucceedAttack] Nałóż 4 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Podpalenia</link></u></color>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Zadaj 15 Obrażeń SP"
+                  "desc": "[OnSucceedAttack] Zadaj 15 Obrażeń PP"
                 }
               ]
             }
@@ -3504,7 +3504,7 @@
                   "desc": "[OnSucceedAttack] Nałóż 3 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Podpalenia</link></u></color>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Zadaj 7 Obrażeń SP"
+                  "desc": "[OnSucceedAttack] Zadaj 7 Obrażeń PP"
                 },
                 {
                   "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion] następnie, Zmniejsz Ilość <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color> na przeciwniku o 2"
@@ -3525,7 +3525,7 @@
                   "desc": "[OnSucceedAttack] Nałóż 5 <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Podpalenia</link></u></color>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Zadaj 15 Obrażeń SP"
+                  "desc": "[OnSucceedAttack] Zadaj 15 Obrażeń PP"
                 },
                 {
                   "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion] następnie, Zmniejsz Ilość <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color> na przeciwniku o 2; jeśli ten [VibrationExplosion] zachwiał cel, Nałóż +2 Ilości <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Podpalenia</link></u></color> na trzy losowe jednostki"
@@ -3608,7 +3608,7 @@
           "level": 1,
           "name": "Słoneczna Mrzawka",
           "abName": "Dryfujący Lis",
-          "desc": "[CantIdentify]\nBierze na Cel jednostkę z najniższą wartością HP\n[BeforeAttack] Zyskaj +5 Ilości <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color>",
+          "desc": "[CantIdentify]\nBierze na Cel jednostkę z najniższą wartością PŻ\n[BeforeAttack] Zyskaj +5 Ilości <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color>",
           "coinlist": [
             {
               "coindescs": [
@@ -3626,7 +3626,7 @@
           "level": 3,
           "name": "Słoneczna Mrzawka",
           "abName": "Dryfujący Lis",
-          "desc": "[CantIdentify]\nBierze na Cel jednostkę z najniższą wartością HP\n[BeforeAttack] Zyskaj +7 Ilości <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color>",
+          "desc": "[CantIdentify]\nBierze na Cel jednostkę z najniższą wartością PŻ\n[BeforeAttack] Zyskaj +7 Ilości <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color>",
           "coinlist": [
             {
               "coindescs": [
@@ -3650,7 +3650,7 @@
           "level": 4,
           "name": "Słoneczna Mrzawka",
           "abName": "Dryfujący Lis",
-          "desc": "[CantIdentify]\nBierze na Cel jednostki z najniższą wartością HP\n[BeforeAttack] Zyskaj +7 Ilości <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color>",
+          "desc": "[CantIdentify]\nBierze na Cel jednostki z najniższą wartością PŻ\n[BeforeAttack] Zyskaj +7 Ilości <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color>",
           "coinlist": [
             {
               "coindescs": [
@@ -3779,7 +3779,7 @@
           "level": 1,
           "name": "AEDD",
           "abName": "Rażąca Stonoga",
-          "desc": "[BeforeAttack] Zyskaj +1 Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color> za każde 10% brakującego HP (Maks 5)\nZyskaj 2 <sprite name=\"Agility\"><color=#ffc700><u><link=\"Agility\">Pośpiechu</link></u></color> na początku następnej tury",
+          "desc": "[BeforeAttack] Zyskaj +1 Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color> za każde 10% brakującego PŻ (Maks 5)\nZyskaj 2 <sprite name=\"Agility\"><color=#ffc700><u><link=\"Agility\">Pośpiechu</link></u></color> na początku następnej tury",
           "coinlist": [
             {
               "coindescs": [
@@ -3794,7 +3794,7 @@
           "level": 3,
           "name": "AEDD",
           "abName": "Rażąca Stonoga",
-          "desc": "[BeforeAttack] Zyskaj +1 Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color> za każde 10% brakującego HP (Maks 7)\nZyskaj 2 <sprite name=\"Agility\"><color=#ffc700><u><link=\"Agility\">Pośpiechu</link></u></color> na początku następnej tury",
+          "desc": "[BeforeAttack] Zyskaj +1 Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color> za każde 10% brakującego PŻ (Maks 7)\nZyskaj 2 <sprite name=\"Agility\"><color=#ffc700><u><link=\"Agility\">Pośpiechu</link></u></color> na początku następnej tury",
           "coinlist": [
             {
               "coindescs": [
@@ -3814,7 +3814,7 @@
           "level": 1,
           "name": "AEDD",
           "abName": "Rażąca Stonoga",
-          "desc": "[CantIdentify]\nLosowe Cele\n[BeforeAttack] Zyskaj +1 Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color> za każde 10% brakującego HP (Maks 5)\nZyskaj 2 <sprite name=\"Agility\"><color=#ffc700><u><link=\"Agility\">Pośpiechu</link></u></color> na początku następnej tury",
+          "desc": "[CantIdentify]\nLosowe Cele\n[BeforeAttack] Zyskaj +1 Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color> za każde 10% brakującego PŻ (Maks 5)\nZyskaj 2 <sprite name=\"Agility\"><color=#ffc700><u><link=\"Agility\">Pośpiechu</link></u></color> na początku następnej tury",
           "coinlist": [
             {
               "coindescs": [
@@ -3822,7 +3822,7 @@
                   "desc": "[OnSucceedAttack] Zużyj całą Ilość <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color> aby zadać dodatkowe obrażenia od Przygnębienia równe (Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color> * 1.5)% zadanych Obrażeń (Maks 30%)"
                 },
                 {
-                  "desc": "[OnSucceedAttackTail] Po tym ataku, strać 10% swojego Maks HP by zyskać +7 Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color>"
+                  "desc": "[OnSucceedAttackTail] Po tym ataku, strać 10% swojego Maks PŻ by zyskać +7 Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color>"
                 }
               ]
             }
@@ -3832,7 +3832,7 @@
           "level": 3,
           "name": "AEDD",
           "abName": "Rażąca Stonoga",
-          "desc": "[CantIdentify]\nLosowe Cele\n[BeforeAttack] Zyskaj +1 Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color> za każde 10% brakującego HP (Maks 7)\nZyskaj 2 <sprite name=\"Agility\"><color=#ffc700><u><link=\"Agility\">Pośpiechu</link></u></color> na początku następnej tury",
+          "desc": "[CantIdentify]\nLosowe Cele\n[BeforeAttack] Zyskaj +1 Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color> za każde 10% brakującego PŻ (Maks 7)\nZyskaj 2 <sprite name=\"Agility\"><color=#ffc700><u><link=\"Agility\">Pośpiechu</link></u></color> na początku następnej tury",
           "coinlist": [
             {
               "coindescs": [
@@ -3840,7 +3840,7 @@
                   "desc": "[OnSucceedAttack] Zużyj całą Ilość <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color> aby zadać dodatkowe obrażenia od Przygnębienia równe (Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color> * 2.5)% zadanych Obrażeń (Maks 50%)"
                 },
                 {
-                  "desc": "[OnSucceedAttackTail] Strać HP równe 10% swojego Maks HP aby zyskać +10 Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color>"
+                  "desc": "[OnSucceedAttackTail] Strać PŻ równe 10% swojego Maks PŻ aby zyskać +10 Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color>"
                 }
               ]
             }
@@ -3850,7 +3850,7 @@
           "level": 4,
           "name": "AEDD",
           "abName": "Rażąca Stonoga",
-          "desc": "[CantIdentify]\nLosowe Cele\n[BeforeAttack] Zyskaj +1 Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color> za każde 10% brakującego HP (Maks 7)\nZyskaj 2 <sprite name=\"Agility\"><color=#ffc700><u><link=\"Agility\">Pośpiechu</link></u></color> na początku następnej tury",
+          "desc": "[CantIdentify]\nLosowe Cele\n[BeforeAttack] Zyskaj +1 Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color> za każde 10% brakującego PŻ (Maks 7)\nZyskaj 2 <sprite name=\"Agility\"><color=#ffc700><u><link=\"Agility\">Pośpiechu</link></u></color> na początku następnej tury",
           "coinlist": [
             {
               "coindescs": [
@@ -3861,7 +3861,7 @@
                   "desc": "[EndSkill] Zużyj całą Ilość <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color>"
                 },
                 {
-                  "desc": "[EndSkillTail] Strać HP równe 10% swojego Maks HP aby zyskać +10 Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color>"
+                  "desc": "[EndSkillTail] Strać PŻ równe 10% swojego Maks PŻ aby zyskać +10 Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color>"
                 }
               ]
             }
@@ -3890,7 +3890,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttackHead] Ulecz 15 SP"
+                  "desc": "[OnSucceedAttackHead] Ulecz 15 PP"
                 }
               ]
             }
@@ -4072,7 +4072,7 @@
                   "desc": "[OnSucceedAttack] Jeśli Cel ma 3+ <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Spętania</link></u></color>, Zadaj +20% więcej Obrażeń"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Jeśli ta umiejętność zachwieje lub pokona Cel, ulecz tą jednostkę oraz sojusznika z najmniejszą ilością HP o 10% ich max HP"
+                  "desc": "[OnSucceedAttack] Jeśli ta umiejętność zachwieje lub pokona Cel, ulecz tą jednostkę oraz sojusznika z najmniejszą ilością PŻ o 10% ich max PŻ"
                 }
               ]
             }
@@ -4090,7 +4090,7 @@
                   "desc": "[OnSucceedAttack] Jeśli Cel ma 3+ <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Spętania</link></u></color>, Zadaj +40% więcej Obrażeń"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Jeśli ta umiejętność zachwieje lub pokona Cel, ulecz tą jednostkę oraz sojusznika z najmniejszą ilością HP o 10% ich max HP"
+                  "desc": "[OnSucceedAttack] Jeśli ta umiejętność zachwieje lub pokona Cel, ulecz tą jednostkę oraz sojusznika z najmniejszą ilością PŻ o 10% ich max PŻ"
                 }
               ]
             }
@@ -4128,7 +4128,7 @@
                   "desc": "[OnSucceedAttack] Jeśli Cel ma 3+ <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Spętania</link></u></color>, Zadaj +30% więcej Obrażeń"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Jeśli ta umiejętność zachwieje lub pokona Cel, ulecz tą jednostkę oraz sojusznika z najmniejszą ilością HP o 10% ich max HP"
+                  "desc": "[OnSucceedAttack] Jeśli ta umiejętność zachwieje lub pokona Cel, ulecz tą jednostkę oraz sojusznika z najmniejszą ilością PŻ o 10% ich max PŻ"
                 }
               ]
             }
@@ -4146,7 +4146,7 @@
                   "desc": "[OnSucceedAttack] Jeśli Cel ma 3+ <sprite name=\"Binding\"><color=#e30000><u><link=\"Binding\">Spętania</link></u></color>, Zadaj +50% więcej Obrażeń"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Jeśli ta umiejętność zachwieje lub pokona Cel, ulecz tą jednostkę oraz sojusznika z najmniejszą ilością HP o 10% ich max HP"
+                  "desc": "[OnSucceedAttack] Jeśli ta umiejętność zachwieje lub pokona Cel, ulecz tą jednostkę oraz sojusznika z najmniejszą ilością PŻ o 10% ich max PŻ"
                 }
               ]
             }
@@ -4169,7 +4169,7 @@
                   "desc": "[OnSucceedAttack] Nałóż 1 [Reduction] na początku następnej tury"
                 },
                 {
-                  "desc": "[EndSkill] Ulecz 12 SP czterem sojusznikom z najmniejszą ilością SP"
+                  "desc": "[EndSkill] Ulecz 12 PP czterem sojusznikom z najmniejszą ilością PP"
                 }
               ]
             }
@@ -4179,7 +4179,7 @@
           "level": 3,
           "name": "Ya Śūnyatā Tad Rūpam",
           "abName": "Ma Forma Się Opróżnia",
-          "desc": "[BeforeAttack] Przy 15+ SP, +1 Wagi Ataku",
+          "desc": "[BeforeAttack] Przy 15+ PP, +1 Wagi Ataku",
           "coinlist": [
             {
               "coindescs": [
@@ -4187,7 +4187,7 @@
                   "desc": "[OnSucceedAttack] Nałóż 2 <sprite name=\"Reduction\"><color=#e30000><u><link=\"Reduction\">Mniejszej Mocy Ataku</link></u></color> na początku następnej tury"
                 },
                 {
-                  "desc": "[EndSkill] Ulecz 17 SP czterem sojusznikom z najmniejszą ilością SP"
+                  "desc": "[EndSkill] Ulecz 17 PP czterem sojusznikom z najmniejszą ilością PP"
                 }
               ]
             }
@@ -4197,7 +4197,7 @@
           "level": 4,
           "name": "Ya Śūnyatā Tad Rūpam",
           "abName": "Ma Forma Się Opróżnia",
-          "desc": "[BeforeAttack] Przy 15+ SP, +2 Wagi Ataku",
+          "desc": "[BeforeAttack] Przy 15+ PP, +2 Wagi Ataku",
           "coinlist": [
             {
               "coindescs": [
@@ -4205,7 +4205,7 @@
                   "desc": "[OnSucceedAttack] Nałóż 2 <sprite name=\"Reduction\"><color=#e30000><u><link=\"Reduction\">Mniejszej Mocy Ataku</link></u></color> na początku następnej tury"
                 },
                 {
-                  "desc": "[EndSkill] Ulecz 25 SP czterem sojusznikom z najmniejszą ilością SP"
+                  "desc": "[EndSkill] Ulecz 25 PP czterem sojusznikom z najmniejszą ilością PP"
                 }
               ]
             }
@@ -4241,7 +4241,7 @@
           "level": 3,
           "name": "Ya Śūnyatā Tad Rūpam",
           "abName": "Ma Forma Się Opróżnia",
-          "desc": "[CantIdentify]\nLosowe Cele\n[BeforeAttack] Przy -15 lub niższym SP, +1 Wagi Ataku",
+          "desc": "[CantIdentify]\nLosowe Cele\n[BeforeAttack] Przy -15 lub niższym PP, +1 Wagi Ataku",
           "coinlist": [
             {
               "coindescs": [
@@ -4255,7 +4255,7 @@
                   "desc": "[OnSucceedAttack] Zyskaj 1 [AttackDmgUp] na początku następnej tury."
                 },
                 {
-                  "desc": "[OnSucceedAttackTail] Ulecz 4 SP na sobie"
+                  "desc": "[OnSucceedAttackTail] Ulecz 4 PP na sobie"
                 }
               ]
             }
@@ -4265,7 +4265,7 @@
           "level": 4,
           "name": "Ya Śūnyatā Tad Rūpam",
           "abName": "Ma Forma Się Opróżnia",
-          "desc": "[CantIdentify]\nLosowe Cele\n[BeforeAttack] Przy -15 lub niższym SP, +2 Wagi Ataku",
+          "desc": "[CantIdentify]\nLosowe Cele\n[BeforeAttack] Przy -15 lub niższym PP, +2 Wagi Ataku",
           "coinlist": [
             {
               "coindescs": [
@@ -4279,7 +4279,7 @@
                   "desc": "[OnSucceedAttack] Zyskaj 1 [AttackDmgUp] na początku następnej tury."
                 },
                 {
-                  "desc": "[OnSucceedAttackTail] Ulecz 4 SP na sobie"
+                  "desc": "[OnSucceedAttackTail] Ulecz 4 PP na sobie"
                 },
                 {
                   "desc": "[OnSucceedAttackTail] Nałóż 1 [Vulnerable]"
