@@ -676,7 +676,7 @@
                 },
                 {
                   "desc": "[OnSucceedAttack] Jeśli przeciwnik ma 10+ [Combustion],\nNałóż 2 [Combustion] na (# ilość najwyższego Rezonansu) przypadkowo wybranych przeciwników\n<style=\"highlight\">- Jeśli ten rezonans był Rezonansem Gniewu,\n  Nałóż również +1 Ilość [Combustion]</style>",
-                  "summary": "[OnSucceedAttack] Nałóż [Combustion] based on Reson."
+                  "summary": "[OnSucceedAttack] Nałóż [Combustion] których wartość jest zależna od wartości Reson."
                 },
                 {
                   "desc": "[OnSucceedAttack] Nałóż 10 [Combustion]<style=\"highlight\"></style>"
@@ -969,7 +969,7 @@
         {
           "level": 4,
           "name": "Kufer Kurierski - Młot Rozkładu",
-          "desc": "+1 Mocy Monety za każde 10 [DevyatDimensionalSackSinclair] na sobie lub za każde 6 [Burst] na przeciwniku (Maks 2)\n[WhenUse] Jeśli przeciwnik ma 15+ [Burst] and 3+ Ilość [Burst], ta umiejętność nie nakłada Ilość [Burst] efektami aktywującymi się przy Udeżeniu; zamiast tego, nakłada ona 2 [DefenseDown] (raz na monetę)<style=\"highlight\"></style>",
+          "desc": "+1 Mocy Monety za każde 10 [DevyatDimensionalSackSinclair] na sobie lub za każde 6 [Burst] na przeciwniku (Maks 2)\n[WhenUse] Jeśli przeciwnik ma 15+ [Burst] oraz 3+ Ilość [Burst], ta umiejętność nie nakłada Ilość [Burst] efektami aktywującymi się przy Udeżeniu; zamiast tego, nakłada ona 2 [DefenseDown] (raz na monetę)<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -2391,12 +2391,12 @@
         {
           "level": 2,
           "name": "La Pulsion",
-          "desc": "[CantChangeTarget]\n[SupportAlly]\n\n<style=\"highlight\">[WhenUse] +1 Mocy Starcia za każde 4 [Laceration] na celu (maks 2)</style>\n[WhenUse] Zyskaj +5 Ilości [ChargeRougeAlly]\n- Jeśli celem jest sojusznik, Zyskaj an additional +5 Ilości [ChargeRougeAlly]",
+          "desc": "[CantChangeTarget]\n[SupportAlly]\n\n<style=\"highlight\">[WhenUse] +1 Mocy Starcia za każde 4 [Laceration] na celu (maks 2)</style>\n[WhenUse] Zyskaj +5 Ilości [ChargeRougeAlly]\n- Jeśli celem jest sojusznik, Zyskaj dodatkowe +5 Ilości [ChargeRougeAlly]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[EndCoin] Jeśli celem jest sojusznik, nałóż następnujące efekty (2 raz na turę):\n- Cel leczy się o 10% PŻ\n  · Jeśli celem jest sojusznik reprezentujący markę  \"Le Rouge\", zużyj 20% ich maks PŻ oraz nałóż 2 [ResultEnhancement]\n- Cel leczy się o 10 PP\n  · Jeśli PP celu jest równe maks, nałóż +4 Ilości [Charge]"
+                  "desc": "[EndCoin] Jeśli celem jest sojusznik, nałóż następnujące efekty (2 raz na turę):\n- Cel leczy się o 10% PŻ\n  · Jeśli celem jest sojusznik reprezentujący markę \"Le Rouge\", zużyj 20% ich maks PŻ oraz nałóż na nich 2 [ResultEnhancement]\n- Cel leczy się o 10 PP\n  · Jeśli PP celu jest równe maks, nałóż +4 Ilości [Charge]"
                 }
               ]
             }
@@ -2405,12 +2405,12 @@
         {
           "level": 4,
           "name": "La Pulsion",
-          "desc": "[CantChangeTarget]\n[SupportAlly]\n\n<style=\"highlight\">[WhenUse] Zyskaj +(Nasilenie [ChargeRougeAlly] na sobie - 1) Atk Weight (maks 2)\n- Prioritize \"Le Rouge\" allies as sub-targets; selected in ascending order of PŻ percentage</style>\n\n[WhenUse] +1 Mocy Starcia za każde 4 [Laceration] na celu (maks 2)\n[WhenUse] Zyskaj +5 Ilości [ChargeRougeAlly]\n- Jeśli celem jest sojusznik, Zyskaj an additional +5 Ilości [ChargeRougeAlly]",
+          "desc": "[CantChangeTarget]\n[SupportAlly]\n\n<style=\"highlight\">[WhenUse] Zyskaj +(Nasilenie [ChargeRougeAlly] na sobie - 1) Wagi Ataku (maks 2)\n- Priorytetyzuje Sojuszników reprezentujący markę \"Le Rouge\" jako cele poboczne; są oni priorytetyzowani w rosnącej kolejności %PŻ</style>\n\n[WhenUse] +1 Mocy Starcia za każde 4 [Laceration] na celu (maks 2)\n[WhenUse] Zyskaj +5 Ilości [ChargeRougeAlly]\n- Jeśli celem jest sojusznik, Zyskaj dodatkowe +5 Ilości [ChargeRougeAlly]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[EndCoin] Jeśli celem jest sojusznik, nałóż następnujące efekty (2 raz na turę):\n- Cel leczy się o <style=\"highlight\">(10 + Nasilenie [ChargeRougeAlly] na sobie)% PŻ (maks 15%)</style>\n  · Jeśli celem jest sojusznik reprezentujący markę  \"Le Rouge\", zużyj 20% ich maks PŻ oraz nałóż 2 [ResultEnhancement]\n- Cel leczy się o <style=\"highlight\">(10 + Nasilenie [ChargeRougeAlly] na sobie) PP (maks 15)</style>\n  · Jeśli PP celu jest równe maks, nałóż +4 Ilości [Charge]"
+                  "desc": "[EndCoin] Jeśli celem jest sojusznik, nałóż następnujące efekty (2 raz na turę):\n- Cel leczy się o <style=\"highlight\">(10 + Nasilenie [ChargeRougeAlly] na sobie)% PŻ (maks 15%)</style>\n  · Jeśli celem jest sojusznik reprezentujący markę \"Le Rouge\", zużyj 20% ich maks PŻ oraz nałóż na nich 2 [ResultEnhancement]\n- Cel leczy się o <style=\"highlight\">(10 + Nasilenie [ChargeRougeAlly] na sobie) PP (maks 15)</style>\n  · Jeśli PP celu jest równe maks, nałóż +4 Ilości [Charge]"
                 }
               ]
             }
@@ -2424,7 +2424,7 @@
         {
           "level": 1,
           "name": "Je vous aide",
-          "desc": "[CantDuel]\nThis Skill does not trigger Defense Skills\n\nWhen in [BuffetSinclair] state, zadaj +50% obrażeń\n[WhenUse] Zyskaj 5 [HungrySinclair]",
+          "desc": "[CantDuel]\nUmiejętność ta nie aktywuje Umiejętności Defensywnych\n\nJeśli ta jednostka wpadła w <sprite name=\"BuffetSinclair\"><color=#9f6a3a><u><link=\"BuffetSinclair\">Nieokiełznanany Szał</link></u></color><style=\"highlight\"></style>, zadaj +50% obrażeń\n[WhenUse] Zyskaj 5 [HungrySinclair]",
           "coinlist": [
             {
               "coindescs": [
@@ -2438,7 +2438,7 @@
         {
           "level": 2,
           "name": "Je vous aide",
-          "desc": "[CantDuel]\nThis Skill does not trigger Defense Skills\n\nWhen in [BuffetSinclair] state, zadaj +50% obrażeń\n<style=\"highlight\">[WhenUse] +1 Mocy Finalnej za każde 4 [Laceration] na celu (maks 4)</style>\n[WhenUse] Zyskaj 5 [HungrySinclair]",
+          "desc": "[CantDuel]\nUmiejętność ta nie aktywuje Umiejętności Defensywnych\n\nJeśli ta jednostka wpadła w <sprite name=\"BuffetSinclair\"><color=#9f6a3a><u><link=\"BuffetSinclair\">Nieokiełznanany Szał</link></u></color><style=\"highlight\"></style>, zadaj +50% obrażeń\n<style=\"highlight\">[WhenUse] +1 Mocy Finalnej za każde 4 [Laceration] na celu (maks 4)</style>\n[WhenUse] Zyskaj 5 [HungrySinclair]",
           "coinlist": [
             {
               "coindescs": [
@@ -2452,7 +2452,7 @@
         {
           "level": 4,
           "name": "Je vous aide",
-          "desc": "[CantDuel]\nThis Skill does not trigger Defense Skills\n\nWhen in [BuffetSinclair] state, zadaj +50% obrażeń\n<style=\"highlight\">Zadaj +5% obrażeń za każde 1% missing PŻ na celu (maks 100%)</style>\n[WhenUse] +1 Mocy Finalnej za każde 4 [Laceration] na celu (maks 4)\n[WhenUse] Zyskaj 5 [HungrySinclair]",
+          "desc": "[CantDuel]\nUmiejętność ta nie aktywuje Umiejętności Defensywnych\n\nJeśli ta jednostka wpadła w <sprite name=\"BuffetSinclair\"><color=#9f6a3a><u><link=\"BuffetSinclair\">Nieokiełznanany Szał</link></u></color><style=\"highlight\"></style>, zadaj +50% obrażeń\n<style=\"highlight\">Zadaj +5% obrażeń za każde 1% brakującego PŻ na celu (maks 100%)</style>\n[WhenUse] +1 Mocy Finalnej za każde 4 [Laceration] na celu (maks 4)\n[WhenUse] Zyskaj 5 [HungrySinclair]",
           "coinlist": [
             {
               "coindescs": [
@@ -2502,7 +2502,7 @@
         {
           "level": 4,
           "name": "Je m'expulse",
-          "desc": "Umiejętność ekskluzywna dla tych, którzy utrzymują brzemie swojej <sprite name=\"TransformSinclair\"><color=#9f6a3a><u><link=\"TransformSinclair\">Szlacheckiej Godności</link></u></color><style=\"highlight\"></style>\n<style=\"highlight\">[WhenUse] If target has 6+ [Laceration], +1 Mocy Monet</style>\n[WhenUse] Zyskaj +3 Ilości [ChargeRougeAlly]",
+          "desc": "Umiejętność ekskluzywna dla tych, którzy utrzymują brzemie swojej <sprite name=\"TransformSinclair\"><color=#9f6a3a><u><link=\"TransformSinclair\">Szlacheckiej Godności</link></u></color><style=\"highlight\"></style>\n<style=\"highlight\">[WhenUse] Jeśli cel posiada 6+ [Laceration], +1 Mocy Monet</style>\n[WhenUse] Zyskaj +3 Ilości [ChargeRougeAlly]",
           "coinlist": [
             {
               "coindescs": [
@@ -2535,12 +2535,12 @@
         {
           "level": 1,
           "name": "L'Appétit",
-          "desc": "[CantChangeTarget]\n[SupportAlly]\n\n[WhenUse] Zyskaj +3 Ilości [ChargeRougeAlly]\n[WhenUse] Jeśli celem jest sojusznik, end Skill after activating Coin 1 effects",
+          "desc": "[CantChangeTarget]\n[SupportAlly]\n\n[WhenUse] Zyskaj +3 Ilości [ChargeRougeAlly]\n[WhenUse] Jeśli celem jest sojusznik, zakończ tą Umiejętność po aktywacji efektów Pierwszej Monety",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[EndCoin] Jeśli celem jest sojusznik, nałóż następnujące efekty:\n- nałóż 1 [BuffetThirst]\n- If target is a [PersonalityCharge], nałóż +4 Ilości [Charge]\n- Jeśli celem jest sojusznik reprezentujący markę  \"Le Rouge\", zużyj 10% ich maks PŻ oraz nałóż 2 [AttackUp]"
+                  "desc": "[EndCoin] Jeśli celem jest sojusznik, nałóż następnujące efekty:\n- nałóż 1 [BuffetThirst]\n- Jeśli cel to [PersonalityCharge], nałóż +4 Ilości [Charge]\n- Jeśli celem jest sojusznik reprezentujący markę \"Le Rouge\", zużyj 10% ich maks PŻ oraz nałóż na nich 2 [AttackUp]"
                 }
               ]
             },
@@ -2556,12 +2556,12 @@
         {
           "level": 2,
           "name": "L'Appétit",
-          "desc": "[CantChangeTarget]\n[SupportAlly]\n\n<style=\"highlight\">[WhenUse] +1 Mocy Starcia za każde 3 Ilości [ChargeRougeAlly] na sobie (maks 3)</style>\n[WhenUse] Zyskaj +3 Ilości [ChargeRougeAlly]\n[WhenUse] Jeśli celem jest sojusznik, end Skill after activating Coin 1 effects",
+          "desc": "[CantChangeTarget]\n[SupportAlly]\n\n<style=\"highlight\">[WhenUse] +1 Mocy Starcia za każde 3 Ilości [ChargeRougeAlly] na sobie (maks 3)</style>\n[WhenUse] Zyskaj +3 Ilości [ChargeRougeAlly]\n[WhenUse] Jeśli celem jest sojusznik, zakończ tą Umiejętność po aktywacji efektów Pierwszej Monety",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[EndCoin] Jeśli celem jest sojusznik, nałóż następnujące efekty:\n- nałóż 1 [BuffetThirst]\n- If target is a [PersonalityCharge], nałóż +4 Ilości [Charge]\n- Jeśli celem jest sojusznik reprezentujący markę  \"Le Rouge\", zużyj 10% ich maks PŻ oraz nałóż 2 [AttackUp]"
+                  "desc": "[EndCoin] Jeśli celem jest sojusznik, nałóż następnujące efekty:\n- nałóż 1 [BuffetThirst]\n- Jeśli cel to [PersonalityCharge], nałóż +4 Ilości [Charge]\n- Jeśli celem jest sojusznik reprezentujący markę \"Le Rouge\", zużyj 10% ich maks PŻ oraz nałóż na nich 2 [AttackUp]"
                 }
               ]
             },
@@ -2577,12 +2577,12 @@
         {
           "level": 4,
           "name": "L'Appétit",
-          "desc": "[CantChangeTarget]\n[SupportAlly]\n\n<style=\"highlight\">[WhenUse] Zyskaj +1 Atk Weight za każde 2 Nasilenie [ChargeRougeAlly] na sobie (maks 2)\n- Prioritize \"Le Rouge\" allies as sub-targets; selected in descending order of PŻ percentage</style>\n\n[WhenUse] +1 Mocy Starcia za każde 3 Ilości [ChargeRougeAlly] na sobie (maks 3)\n[WhenUse] Zyskaj +3 Ilości [ChargeRougeAlly]\n[WhenUse] Jeśli celem jest sojusznik, end Skill after activating Coin 1 effects",
+          "desc": "[CantChangeTarget]\n[SupportAlly]\n\n<style=\"highlight\">[WhenUse] Zyskaj +1 Wagi Ataku za każde 2 Nasilenie [ChargeRougeAlly] na sobie (maks 2)\n- Prioritize Sojusznicy reprezętujący markę \"Le Rouge\" as sub-targets; selected in descending order of PŻ percentage</style>\n\n[WhenUse] +1 Mocy Starcia za każde 3 Ilości [ChargeRougeAlly] na sobie (maks 3)\n[WhenUse] Zyskaj +3 Ilości [ChargeRougeAlly]\n[WhenUse] Jeśli celem jest sojusznik, zakończ tą Umiejętność po aktywacji efektów Pierwszej Monety",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[EndCoin] Jeśli celem jest sojusznik, nałóż następnujące efekty:\n- nałóż <style=\"highlight\">1 [ParryingResultUp] and</style> 1 [BuffetThirst]\n- If target is a [PersonalityCharge], nałóż +4 Ilości [Charge]\n- Jeśli celem jest sojusznik reprezentujący markę  \"Le Rouge\", zużyj 10% ich maks PŻ oraz nałóż 2 [AttackUp]"
+                  "desc": "[EndCoin] Jeśli celem jest sojusznik, nałóż następnujące efekty:\n- nałóż <style=\"highlight\">1 [ParryingResultUp] and</style> 1 [BuffetThirst]\n- Jeśli cel to [PersonalityCharge], nałóż +4 Ilości [Charge]\n- Jeśli celem jest sojusznik reprezentujący markę \"Le Rouge\", zużyj 10% ich maks PŻ oraz nałóż na nich 2 [AttackUp]"
                 }
               ]
             },
@@ -2603,7 +2603,7 @@
         {
           "level": 3,
           "name": "Je m'abjecte",
-          "desc": "Umiejętność ekskluzywna dla tych, którzy utrzymują brzemie swojej <sprite name=\"TransformSinclair\"><color=#9f6a3a><u><link=\"TransformSinclair\">Szlacheckiej Godności</link></u></color><style=\"highlight\"></style>\n[WhenUse] Posiadając 3+ Nasilenia [ChargeRougeAlly], +1 Mocy Monet\n\n[BeforeAttack] zużyj 15% of their maks PŻ on 2 other allies\n- Prioritize \"Le Rouge\" allies; selected in descending order of current PŻ\n- Zadaj +15% obrażeń za każde ally whose PŻ was zużyjd",
+          "desc": "Umiejętność ekskluzywna dla tych, którzy utrzymują brzemie swojej <sprite name=\"TransformSinclair\"><color=#9f6a3a><u><link=\"TransformSinclair\">Szlacheckiej Godności</link></u></color><style=\"highlight\"></style>\n[WhenUse] Posiadając 3+ Nasilenia [ChargeRougeAlly], +1 Mocy Monet\n\n[BeforeAttack] zużyj 15% of their maks PŻ on 2 other allies\n- Priorytetyzuje Sojuszników reprezętujących markę \"Le Rouge\"; są oni wybierani w kolejności relatywnie malejącej do swojego aktualnego %PŻ \n- Zadaj +15% obrażeń za każdego Sojusznika który stracił w ten sposób PŻ",
           "coinlist": [
             {
               "coindescs": [
@@ -2621,7 +2621,7 @@
                   "desc": "[OnSucceedAttack] Nałóż 2 [Laceration]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Nałóż 1 [BoneNailSinclair]\n- When in [BuffetSinclair] state, Nałóż 2 [BoneNailSinclair]"
+                  "desc": "[OnSucceedAttack] Nałóż 1 [BoneNailSinclair]\n- Jeśli ta jednostka wpadła w <sprite name=\"BuffetSinclair\"><color=#9f6a3a><u><link=\"BuffetSinclair\">Nieokiełznanany Szał</link></u></color><style=\"highlight\"></style>, Nałóż 2 [BoneNailSinclair]"
                 }
               ]
             },
@@ -2637,7 +2637,7 @@
         {
           "level": 4,
           "name": "Je m'abjecte",
-          "desc": "Umiejętność ekskluzywna dla tych, którzy utrzymują brzemie swojej <sprite name=\"TransformSinclair\"><color=#9f6a3a><u><link=\"TransformSinclair\">Szlacheckiej Godności</link></u></color><style=\"highlight\"></style>\n<style=\"highlight\">[WhenUse] If target has 6+ [Laceration], +1 Mocy Monet</style>\n[WhenUse] Posiadając 3+ Nasilenia [ChargeRougeAlly], +1 Mocy Monet\n\n[BeforeAttack] zużyj 15% of their maks PŻ on 2 other allies\n- Prioritize \"Le Rouge\" allies; selected in descending order of current PŻ\n- Zadaj +15% obrażeń za każde ally whose PŻ was zużyjd",
+          "desc": "Umiejętność ekskluzywna dla tych, którzy utrzymują brzemie swojej <sprite name=\"TransformSinclair\"><color=#9f6a3a><u><link=\"TransformSinclair\">Szlacheckiej Godności</link></u></color><style=\"highlight\"></style>\n<style=\"highlight\">[WhenUse] Jeśli cel posiada 6+ [Laceration], +1 Mocy Monet</style>\n[WhenUse] Posiadając 3+ Nasilenia [ChargeRougeAlly], +1 Mocy Monet\n\n[BeforeAttack] zużyj 15% of their maks PŻ on 2 other allies\n- Priorytetyzuje Sojuszników reprezętujących markę \"Le Rouge\"; są oni wybierani w kolejności relatywnie malejącej do swojego aktualnego %PŻ \n- Zadaj +15% obrażeń za każdego Sojusznika który stracił w ten sposób PŻ",
           "coinlist": [
             {
               "coindescs": [
@@ -2655,7 +2655,7 @@
                   "desc": "[OnSucceedAttack] Nałóż 2 [Laceration]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Nałóż 1 [BoneNailSinclair]\n- When in [BuffetSinclair] state, Nałóż 2 [BoneNailSinclair]"
+                  "desc": "[OnSucceedAttack] Nałóż 1 [BoneNailSinclair]\n- Jeśli ta jednostka wpadła w <sprite name=\"BuffetSinclair\"><color=#9f6a3a><u><link=\"BuffetSinclair\">Nieokiełznanany Szał</link></u></color><style=\"highlight\"></style>, Nałóż 2 [BoneNailSinclair]"
                 }
               ]
             },
@@ -2676,7 +2676,7 @@
         {
           "level": 3,
           "name": "La Demande",
-          "desc": "[CantDuel]\nUmiejętność ekskluzywna dla tych, którzy utrzymują brzemie swojej <sprite name=\"TransformSinclair\"><color=#9f6a3a><u><link=\"TransformSinclair\">Szlacheckiej Godności</link></u></color><style=\"highlight\"></style>\nThis Skill does not trigger Defense Skills\n\nZadaj +5% obrażeń za każde 3 [Laceration] na celu (maks 30%)",
+          "desc": "[CantDuel]\nUmiejętność ekskluzywna dla tych, którzy utrzymują brzemie swojej <sprite name=\"TransformSinclair\"><color=#9f6a3a><u><link=\"TransformSinclair\">Szlacheckiej Godności</link></u></color><style=\"highlight\"></style>\nUmiejętność ta nie aktywuje Umiejętności Defensywnych\n\nZadaj +5% obrażeń za każde 3 [Laceration] na celu (maks 30%)",
           "coinlist": [
             {
               "coindescs": [
@@ -2691,7 +2691,7 @@
                   "desc": "[OnSucceedAttack] Nałóż 3 [Laceration]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Remove all [BoneNailSinclair] na celu and Nałóż 1 [ScarletTakeDamageUp] next turn (raz na turę)"
+                  "desc": "[OnSucceedAttack] Usuń wszystkie [BoneNailSinclair] na celu oraz nałóż 1 [ScarletTakeDamageUp] na początku następnej tury (raz na turę)"
                 }
               ]
             }
@@ -2700,7 +2700,7 @@
         {
           "level": 4,
           "name": "La Demande",
-          "desc": "[CantDuel]\nUmiejętność ekskluzywna dla tych, którzy utrzymują brzemie swojej <sprite name=\"TransformSinclair\"><color=#9f6a3a><u><link=\"TransformSinclair\">Szlacheckiej Godności</link></u></color><style=\"highlight\"></style>\nThis Skill does not trigger Defense Skills\n\nZadaj +5% obrażeń za każde 3 [Laceration] na celu (maks 30%)\n<style=\"highlight\">[WhenUse] Posiadając 3+ Nasilenia [ChargeRougeAlly], +1 Mocy Monet</style>",
+          "desc": "[CantDuel]\nUmiejętność ekskluzywna dla tych, którzy utrzymują brzemie swojej <sprite name=\"TransformSinclair\"><color=#9f6a3a><u><link=\"TransformSinclair\">Szlacheckiej Godności</link></u></color><style=\"highlight\"></style>\nUmiejętność ta nie aktywuje Umiejętności Defensywnych\n\nZadaj +5% obrażeń za każde 3 [Laceration] na celu (maks 30%)\n<style=\"highlight\">[WhenUse] Posiadając 3+ Nasilenia [ChargeRougeAlly], +1 Mocy Monet</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -2715,7 +2715,7 @@
                   "desc": "[OnSucceedAttack] Nałóż 3 [Laceration]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Remove all [BoneNailSinclair] na celu and Nałóż <style=\"highlight\">2</style> [ScarletTakeDamageUp] next turn (raz na turę)"
+                  "desc": "[OnSucceedAttack] Usuń wszystkie [BoneNailSinclair] na celu oraz nałóż <style=\"highlight\">2</style> [ScarletTakeDamageUp] na początku następnej tury (raz na turę)"
                 }
               ]
             }
@@ -2729,7 +2729,7 @@
         {
           "level": 3,
           "name": "Le Baptême rouge",
-          "desc": "[StartBattle] zużyj 15% of their maks PŻ on 2 other allies oraz nałóż 3 [AttackUp]\n- Selected in descending order of current PŻ among allies that have 50%+ PŻ\n- \"Le Rouge\" allies:\n  · Prioritized regardless of their PŻ as long as they have 2+ PŻ\n  · zużyj 25% PŻ of 15%; additionally nałóż 1 [Enhancement]\n\n[WhenUse] Posiadając 3+ Nasilenia [ChargeRougeAlly], +1 Mocy Monet\n\n[WhenUse] When in [BuffetSinclair] state, convert all Coins to [SuperCoin]s\n- Posiadając 10+ Ilości [ChargeRougeAlly], zużyj up to 10 Ilości [ChargeRougeAlly] to Zyskaj +2 Atk Weight and +1 Mocy Monet",
+          "desc": "[StartBattle] Zużyj 15% maks PŻ na dwóch Sojusznikach oraz nałóż na nich 3 [AttackUp]\n- Wybrani Sojusznicy muszą mieć 50%+ PŻ oraz są priorytetyzowani w kolejności malejącej relatywnie do swojego %PŻ\n- Sojusznicy reprezętujący markę \"Le Rouge\":\n  · Mogą być celami nieznacznie od swojego %PŻ oraz są priorytetyzowani jako cele powyższego efektu tak długo, jak mają 2+ PŻ\n  · Tracą od tego efektu 25% PŻ zamiast 15%; w zamian otrzymują dodatkowo 1 [Enchancement]\n\n[WhenUse] Posiadając 3+ Nasilenia [ChargeRougeAlly], +1 Mocy Monet\n\n[WhenUse] Jeśli ta jednostka wpadła w <sprite name=\"BuffetSinclair\"><color=#9f6a3a><u><link=\"BuffetSinclair\">Nieokiełznanany Szał</link></u></color><style=\"highlight\"></style>, zamień wszystkie Monety w <sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Niezłomne Monety</link></u></color>\n- Posiadając 10+ Ilości [ChargeRougeAlly], zużyj maks 10 Ilości [ChargeRougeAlly] aby zyskać +2 Wagi Ataku oraz +1 Mocy Monet",
           "coinlist": [
             {
               "coindescs": [
@@ -2757,7 +2757,7 @@
         {
           "level": 4,
           "name": "Le Baptême rouge",
-          "desc": "[StartBattle] zużyj 15% of their maks PŻ on 2 other allies oraz nałóż 3 [AttackUp]\n- Selected in descending order of current PŻ among allies that have 50%+ PŻ\n- \"Le Rouge\" allies:\n  · Prioritized regardless of their PŻ as long as they have 2+ PŻ\n  · zużyj 25% PŻ of 15%; additionally nałóż 1 [Enhancement]\n\n<style=\"highlight\">[WhenUse] +1 Mocy Finalnej za każde 4 [Laceration] na celu (maks 2)</style>\n[WhenUse] Posiadając 3+ Nasilenia [ChargeRougeAlly], +1 Mocy Monet\n\n[WhenUse] When in [BuffetSinclair] state, convert all Coins to [SuperCoin]s\n- Posiadając 10+ Ilości [ChargeRougeAlly], zużyj up to 10 Ilości [ChargeRougeAlly] to Zyskaj +2 Atk Weight and +1 Mocy Monet\n<style=\"highlight\">[WhenUse] Zadaj +50% obrażeń za każde excess Atk Weight beyond the # of actual targets (in Focused Encounters, Parts)</style>",
+          "desc": "[StartBattle] Zużyj 15% maks PŻ na dwóch Sojusznikach oraz nałóż na nich 3 [AttackUp]\n- Wybrani Sojusznicy muszą mieć 50%+ PŻ oraz są priorytetyzowani w kolejności malejącej relatywnie do swojego %PŻ\n- Sojusznicy reprezętujący markę \"Le Rouge\":\n  · Mogą być celami nieznacznie od swojego %PŻ oraz są priorytetyzowani jako cele powyższego efektu tak długo, jak mają 2+ PŻ\n  · Tracą od tego efektu 25% PŻ zamiast 15%; w zamian otrzymują dodatkowo 1 [Enchancement]\n\n<style=\"highlight\">[WhenUse] +1 Mocy Finalnej za każde 4 [Laceration] na celu (maks 2)</style>\n[WhenUse] Posiadając 3+ Nasilenia [ChargeRougeAlly], +1 Mocy Monet\n\n[WhenUse] Jeśli ta jednostka wpadła w <sprite name=\"BuffetSinclair\"><color=#9f6a3a><u><link=\"BuffetSinclair\">Nieokiełznanany Szał</link></u></color><style=\"highlight\"></style>, zamień wszystkie Monety w <sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Niezłomne Monety</link></u></color>\n- Posiadając 10+ Ilości [ChargeRougeAlly], zużyj maks 10 Ilości [ChargeRougeAlly] aby zyskać +2 Wagi Ataku oraz +1 Mocy Monet\n<style=\"highlight\">[WhenUse] Zadaj +50% obrażeń za każdą nie użytą Wagę Ataku</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -2799,12 +2799,12 @@
         {
           "level": 3,
           "name": "Le Manque-à-être",
-          "desc": "[CantDuel]\n[CantChangeTarget]\n[SupportAlly]\nExternal effects cannot trigger this Skill to be Reused\n\n[WhenUse] Zyskaj 5 [Binding] next turn",
+          "desc": "[CantDuel]\n[CantChangeTarget]\n[SupportAlly]\nZewnętrzne efekty nie mogą wywołać powtórnego użycia tej Umiejętności\n\n[WhenUse] Zyskaj 5 [Binding] na początku następnej tury",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[EndCoin] Recover target from Stagger"
+                  "desc": "[EndCoin] Przywróć cel z Zachwiania"
                 }
               ]
             }
@@ -2813,15 +2813,15 @@
         {
           "level": 4,
           "name": "Le Manque-à-être",
-          "desc": "[CantDuel]\n[CantChangeTarget]\n[SupportAlly]\nExternal effects cannot trigger this Skill to be Reused",
+          "desc": "[CantDuel]\n[CantChangeTarget]\n[SupportAlly]\nZewnętrzne efekty nie mogą wywołać powtórnego użycia tej Umiejętności",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[EndCoin] Recover target from Stagger"
+                  "desc": "[EndCoin] Przywróć cel z Zachwiania"
                 },
                 {
-                  "desc": "<style=\"highlight\">[EndCoin] Heal target equal to 15% of target's maks PŻ</style>"
+                  "desc": "<style=\"highlight\">[EndCoin] Ulecz cel o 15% jego mask PŻ</style>"
                 }
               ]
             }
@@ -2835,7 +2835,7 @@
         {
           "level": 3,
           "name": "La Voracité",
-          "desc": "Umiejętność ekskluzywna dla tych, którzy utrzymują brzemie swojej <sprite name=\"TransformSinclair\"><color=#9f6a3a><u><link=\"TransformSinclair\">Szlacheckiej Godności</link></u></color><style=\"highlight\"></style>\nTurn Start: Posiadając 150 [HungrySinclair], replace this Skill with \"La Castration\" (raz na turę)\n\n[WhenUse] When in [BuffetSinclair] state, convert all Coins to [SuperCoin]s\n- Posiadając 10+ Ilości [ChargeRougeAlly], zużyj up to 10 Ilości [ChargeRougeAlly] to Zyskaj +2 Atk Weight and +1 Mocy Monet\n\n[BeforeAttack] zużyj 15% of their maks PŻ on 3 other allies\n- Prioritize \"Le Rouge\" allies; selected in descending order of current PŻ\n- Zadaj +10% obrażeń za każde ally whose PŻ was zużyjd",
+          "desc": "Umiejętność ekskluzywna dla tych, którzy utrzymują brzemie swojej <sprite name=\"TransformSinclair\"><color=#9f6a3a><u><link=\"TransformSinclair\">Szlacheckiej Godności</link></u></color><style=\"highlight\"></style>\nNa początku tury: Posiadając 150 [HungrySinclair], zamień tą Umiejętność na \"La Castration\" (raz na turę)\n\n[WhenUse] Jeśli ta jednostka wpadła w <sprite name=\"BuffetSinclair\"><color=#9f6a3a><u><link=\"BuffetSinclair\">Nieokiełznanany Szał</link></u></color><style=\"highlight\"></style>, zamień wszystkie Monety w <sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Niezłomne Monety</link></u></color>\n- Posiadając 10+ Ilości [ChargeRougeAlly], zużyj maks 10 Ilości [ChargeRougeAlly] aby zyskać +2 Wagi Ataku oraz +1 Mocy Monet\n\n[BeforeAttack] zużyj 15% maks PŻ trzech Sojuszników\n- Priorytetyzuje Sojuszników reprezętujących markę \"Le Rouge\"; są oni wybierani w kolejności relatywnie malejącej do swojego aktualnego %PŻ \n- Zadaj +10% obrażeń za każdego Sojusznika który stracił w ten sposób PŻ",
           "coinlist": [
             {
               "coindescs": [
@@ -2867,7 +2867,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Activate [Laceration] na celu once. Target loses 1 Ilości [Laceration]"
+                  "desc": "[OnSucceedAttack] Aktywuj [Laceration] na celu jeden raz; następnie, obniż Ilość [Laceration] o 1"
                 }
               ]
             }
@@ -2876,7 +2876,7 @@
         {
           "level": 4,
           "name": "La Voracité",
-          "desc": "Umiejętność ekskluzywna dla tych, którzy utrzymują brzemie swojej <sprite name=\"TransformSinclair\"><color=#9f6a3a><u><link=\"TransformSinclair\">Szlacheckiej Godności</link></u></color><style=\"highlight\"></style>\nTurn Start: Posiadając 150 [HungrySinclair], replace this Skill with \"La Castration\" (raz na turę)\n\n<style=\"highlight\">[WhenUse] +1 Mocy Finalnej za każde 4 [Laceration] na celu (maks 2)\n[WhenUse] Posiadając 3+ Nasilenia [ChargeRougeAlly], +1 Mocy Monet</style>\n\n[WhenUse] When in [BuffetSinclair] state, convert all Coins to [SuperCoin]s\n- Posiadając 10+ Ilości [ChargeRougeAlly], zużyj up to 10 Ilości [ChargeRougeAlly] to Zyskaj +2 Atk Weight and +1 Mocy Monet\n<style=\"highlight\">[WhenUse] Zadaj +50% obrażeń za każde excess Atk Weight beyond the # of actual targets (in Focused Encounters, Parts)</style>\n\n[BeforeAttack] zużyj 15% of their maks PŻ on 3 other allies\n- Prioritize \"Le Rouge\" allies; selected in descending order of current PŻ\n- Zadaj +10% obrażeń za każde ally whose PŻ was zużyjd",
+          "desc": "Umiejętność ekskluzywna dla tych, którzy utrzymują brzemie swojej <sprite name=\"TransformSinclair\"><color=#9f6a3a><u><link=\"TransformSinclair\">Szlacheckiej Godności</link></u></color><style=\"highlight\"></style>\nNa początku tury: Posiadając 150 [HungrySinclair], zamień tą Umiejętność na \"La Castration\" (raz na turę)\n\n<style=\"highlight\">[WhenUse] +1 Mocy Finalnej za każde 4 [Laceration] na celu (maks 2)\n[WhenUse] Posiadając 3+ Nasilenia [ChargeRougeAlly], +1 Mocy Monet</style>\n\n[WhenUse] Jeśli ta jednostka wpadła w <sprite name=\"BuffetSinclair\"><color=#9f6a3a><u><link=\"BuffetSinclair\">Nieokiełznanany Szał</link></u></color><style=\"highlight\"></style>, zamień wszystkie Monety w <sprite name=\"SuperCoin\"><color=#9f6a3a><u><link=\"SuperCoin\">Niezłomne Monety</link></u></color>\n- Posiadając 10+ Ilości [ChargeRougeAlly], zużyj maks 10 Ilości [ChargeRougeAlly] aby zyskać +2 Wagi Ataku oraz +1 Mocy Monet\n<style=\"highlight\">[WhenUse] Zadaj +50% obrażeń za każdą nie użytą Wagę Ataku</style>\n\n[BeforeAttack] zużyj 15% maks PŻ trzech Sojuszników\n- Priorytetyzuje Sojuszników reprezętujących markę \"Le Rouge\"; są oni wybierani w kolejności relatywnie malejącej do swojego aktualnego %PŻ \n- Zadaj +10% obrażeń za każdego Sojusznika który stracił w ten sposób PŻ",
           "coinlist": [
             {
               "coindescs": [
@@ -2908,7 +2908,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Activate [Laceration] na celu once. Target loses 1 Ilości [Laceration]"
+                  "desc": "[OnSucceedAttack] Aktywuj [Laceration] na celu jeden raz; następnie, obniż Ilość [Laceration] o 1"
                 }
               ]
             }
@@ -2922,7 +2922,7 @@
         {
           "level": 3,
           "name": "La Castration",
-          "desc": "Umiejętność ekskluzywna dla tych, którzy utrzymują brzemie swojej <sprite name=\"TransformSinclair\"><color=#9f6a3a><u><link=\"TransformSinclair\">Szlacheckiej Godności</link></u></color><style=\"highlight\"></style>\n[BeforeUse] Posiadając fewer than 150 [HungrySinclair], replace this Skill with \"La Voracité\"\n\n[StartBattle] zużyj PŻ on all other \"Le Rouge\" allies equal to 50% of their rePPective current PŻ to nałóż 3 [BuffetSinclair] on them\n\n[WhenUse] +1 Mocy Finalnej za każde 4 [Laceration] on the main target (maks 2)\n[WhenUse] Posiadając 3+ Nasilenia [ChargeRougeAlly], +1 Mocy Monet\n[EndSkill] Zaspokój chwilowo cały swój <sprite name=\"HungrySinclair\"><color=#9f6a3a><u><link=\"HungrySinclair\">Nieustanny Głód</link></u></color><style=\"highlight\"></style>",
+          "desc": "Umiejętność ekskluzywna dla tych, którzy utrzymują brzemie swojej <sprite name=\"TransformSinclair\"><color=#9f6a3a><u><link=\"TransformSinclair\">Szlacheckiej Godności</link></u></color><style=\"highlight\"></style>\n[BeforeUse] Posiadając mniej niż 150 [HungrySinclair], zamień tą Umiejętność na \"La Voracité\"\n\n[StartBattle] Zużyj PŻ wszystkich innych Sojuszniów reprezentujących markę \"Le Rouge\" aby nałożyć na nich 3 [BuffetSinclair]\n\n[WhenUse] +1 Mocy Finalnej za każde 4 [Laceration] na głównym celu (maks 2)\n[WhenUse] Posiadając 3+ Nasilenia [ChargeRougeAlly], +1 Mocy Monet\n[EndSkill] Zaspokój chwilowo cały swój <sprite name=\"HungrySinclair\"><color=#9f6a3a><u><link=\"HungrySinclair\">Nieustanny Głód</link></u></color><style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -2969,7 +2969,7 @@
                   "desc": "[OnSucceedAttack] Nałóż 1 [Laceration]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Remove all [BoneNailSinclair] na celu and Nałóż ([BoneNailSinclair] removed) [ScarletTakeDamageUp] next turn (maks 3)"
+                  "desc": "[OnSucceedAttack] Usuń wszystkie [BoneNailSinclair] na celu oraz nałóż (liczba usuniętych [BoneNailSinclair]) [ScarletTakeDamageUp] na początku następnej tury (maks 3)"
                 }
               ]
             },
@@ -2979,7 +2979,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Activate [Laceration] na celu once. Target loses 1 Ilości [Laceration]"
+                  "desc": "[OnSucceedAttack] Aktywuj [Laceration] na celu jeden raz; następnie, obniż Ilość [Laceration] o 1"
                 }
               ]
             }
@@ -2988,7 +2988,7 @@
         {
           "level": 4,
           "name": "La Castration",
-          "desc": "Umiejętność ekskluzywna dla tych, którzy utrzymują brzemie swojej <sprite name=\"TransformSinclair\"><color=#9f6a3a><u><link=\"TransformSinclair\">Szlacheckiej Godności</link></u></color><style=\"highlight\"></style>\n[BeforeUse] Posiadając fewer than 150 [HungrySinclair], replace this Skill with \"La Voracité\"\n\n[StartBattle] zużyj PŻ on all other \"Le Rouge\" allies equal to 50% of their rePPective current PŻ to nałóż 3 [BuffetSinclair] on them\n\n[WhenUse] +1 Mocy Finalnej za każde 4 [Laceration] on the main target (maks 2)\n[WhenUse] Posiadając 3+ Nasilenia [ChargeRougeAlly], +1 Mocy Monet\n<style=\"highlight\">[WhenUse] When in [BuffetSinclair] state, +1 Mocy Monet\n[WhenUse] Zadaj +50% obrażeń za każde excess Atk Weight beyond the # of actual targets (in Focused Encounters, Parts)</style>\n\n[EndSkill] Zaspokój chwilowo cały swój <sprite name=\"HungrySinclair\"><color=#9f6a3a><u><link=\"HungrySinclair\">Nieustanny Głód</link></u></color><style=\"highlight\"></style>",
+          "desc": "Umiejętność ekskluzywna dla tych, którzy utrzymują brzemie swojej <sprite name=\"TransformSinclair\"><color=#9f6a3a><u><link=\"TransformSinclair\">Szlacheckiej Godności</link></u></color><style=\"highlight\"></style>\n[BeforeUse] Posiadając mniej niż 150 [HungrySinclair], zamień tą Umiejętność na \"La Voracité\"\n\n[StartBattle] Zużyj PŻ wszystkich innych Sojuszniów reprezentujących markę \"Le Rouge\" aby nałożyć na nich 3 [BuffetSinclair]\n\n[WhenUse] +1 Mocy Finalnej za każde 4 [Laceration] na głównym celu (maks 2)\n[WhenUse] Posiadając 3+ Nasilenia [ChargeRougeAlly], +1 Mocy Monet\n<style=\"highlight\">[WhenUse] Jeśli ta jednostka wpadła w <sprite name=\"BuffetSinclair\"><color=#9f6a3a><u><link=\"BuffetSinclair\">Nieokiełznanany Szał</link></u></color><style=\"highlight\"></style>, +1 Mocy Monet\n[WhenUse] Zadaj +50% obrażeń za każdą nie użytą Wagę Ataku</style>\n\n[EndSkill] Zaspokój chwilowo cały swój <sprite name=\"HungrySinclair\"><color=#9f6a3a><u><link=\"HungrySinclair\">Nieustanny Głód</link></u></color><style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -3035,7 +3035,7 @@
                   "desc": "[OnSucceedAttack] Nałóż 1 [Laceration]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Remove all [BoneNailSinclair] na celu and Nałóż ([BoneNailSinclair] removed) [ScarletTakeDamageUp] next turn (maks 3)"
+                  "desc": "[OnSucceedAttack] Usuń wszystkie [BoneNailSinclair] na celu oraz nałóż (liczba usuniętych [BoneNailSinclair]) [ScarletTakeDamageUp] na początku następnej tury (maks 3)"
                 }
               ]
             },
@@ -3045,10 +3045,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnStartCoin] zużyj up do 15 Ilości [ChargeRougeAlly] na sobie and zadaj +(Ilości [ChargeRougeAlly] zużyjd x 3)% obrażeń</style>"
+                  "desc": "<style=\"highlight\">[OnStartCoin] Zużyj maks 15 Ilości [ChargeRougeAlly] na sobie oraz zadaj +(Zużyta ilość [ChargeRougeAlly] x 3)% obrażeń</style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Activate [Laceration] na celu once. Target loses 1 Ilości [Laceration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Aktywuj [Laceration] na celu jeden raz; następnie, obniż Ilość [Laceration] o 1<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -3087,7 +3087,7 @@
         {
           "level": 1,
           "name": "La Garde",
-          "desc": "[CanDuelGuard]\nThis Skill counts as <noparse>Assist Defense</noparse> only for the unit that uses the Skill\nWhen the user is hit while using this Skill, Haute Couture::The Crimson God of Le Rouge Sinclair gains 2 [HungrySinclair]\n\n[WhenUse] +1 Mocy Finalnej za każde 4 [Laceration] na celu (maks 3)",
+          "desc": "[CanDuelGuard]\nUmiejętność ta liczy się jako [SupportProtect] wyłącznie dla jednostki, która używa tej Umiejętności\nJeśli użytkownik tej Umiejętności oberwie podczas używania tej Umiejętności, Haute Couture::Karmazynowe Bóstwo Le Rouge Sinclair zyskuje 2 [HungrySinclair]\n\n[WhenUse] +1 Mocy Finalnej za każde 4 [Laceration] na celu (maks 3)",
           "coinlist": [
             {
               "coindescs": [
@@ -3154,7 +3154,7 @@
                   "desc": "[OnSucceedAttack] Nałóż 1 [BoneNailSinclair]"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] When in [BuffetSinclair] state, Nałóż 1 [BoneNailSinclair]</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Jeśli ta jednostka wpadła w <sprite name=\"BuffetSinclair\"><color=#9f6a3a><u><link=\"BuffetSinclair\">Nieokiełznanany Szał</link></u></color><style=\"highlight\"></style>, Nałóż 1 [BoneNailSinclair]</style>"
                 }
               ]
             }
@@ -3168,7 +3168,7 @@
         {
           "level": 1,
           "name": "Starcie Czołowe",
-          "desc": "[WhenUse] Zyskaj 1 [Breath]\n[ComboSkill]: Upon Reson. with <noparse>Wedge Office</noparse> Fixer Don Quixote's Skills, Zyskaj the following effects (raz na turę):\n- [WhenUse] +1 Mocy Starcia\n- [WhenUse] Zyskaj 1 [BattleFieldKnow]\n- [WhenUse] Reuse the final Coin once",
+          "desc": "[WhenUse] Zyskaj 1 [Breath]\n[ComboSkill]: Jeśli Umiejętność ta Rezonuje z Umiejętnościami Fachowca Biura Drzazgi Don Kichote, zyskuje ona następujące efekty (raz na turę):\n- [WhenUse] +1 Mocy Starcia\n- [WhenUse] Zyskaj 1 [BattleFieldKnow]\n- [WhenUse] Użyj finalną Monetę jeszcze raz",
           "coinlist": [
             {
               "coindescs": [
@@ -3192,7 +3192,7 @@
         {
           "level": 2,
           "name": "Starcie Czołowe",
-          "desc": "<style=\"highlight\">[WhenUse] +1 Mocy Finalnej za każde 4 (Nasilenie [Breath] na sobie + Nasilenie [Vibration] na celu) (maks 2)</style>\n[WhenUse] Zyskaj <style=\"highlight\">2</style> [Breath]\n[ComboSkill]: Upon Reson. with <noparse>Wedge Office</noparse> Fixer Don Quixote's Skills, Zyskaj the following effects (raz na turę):\n- [WhenUse] Clash Power +<style=\"highlight\">2</style>\n- [WhenUse] Zyskaj 1 [BattleFieldKnow]\n- [WhenUse] Reuse the final Coin once",
+          "desc": "<style=\"highlight\">[WhenUse] +1 Mocy Finalnej za każde 4 (Nasilenie [Breath] na sobie + Nasilenie [Vibration] na celu) (maks 2)</style>\n[WhenUse] Zyskaj <style=\"highlight\">2</style> [Breath]\n[ComboSkill]: Jeśli Umiejętność ta Rezonuje z Umiejętnościami Fachowca Biura Drzazgi Don Kichote, zyskuje ona następujące efekty (raz na turę):\n- [WhenUse] Clash Power +<style=\"highlight\">2</style>\n- [WhenUse] Zyskaj 1 [BattleFieldKnow]\n- [WhenUse] Użyj finalną Monetę jeszcze raz",
           "coinlist": [
             {
               "coindescs": [
@@ -3216,7 +3216,7 @@
         {
           "level": 4,
           "name": "Starcie Czołowe",
-          "desc": "[WhenUse] +1 Mocy Finalnej za każde 4 (Nasilenie [Breath] na sobie + Nasilenie [Vibration] na celu) (maks <style=\"highlight\">3</style>)\n[WhenUse] Zyskaj 2 [Breath]\n[ComboSkill]: Upon Reson. with <noparse>Wedge Office</noparse> Fixer Don Quixote's Skills, Zyskaj the following effects (raz na turę):\n- [WhenUse] Clash Power +2\n- [WhenUse] Zyskaj 1 [BattleFieldKnow]\n- [WhenUse] Reuse the final Coin once",
+          "desc": "[WhenUse] +1 Mocy Finalnej za każde 4 (Nasilenie [Breath] na sobie + Nasilenie [Vibration] na celu) (maks <style=\"highlight\">3</style>)\n[WhenUse] Zyskaj 2 [Breath]\n[ComboSkill]: Jeśli Umiejętność ta Rezonuje z Umiejętnościami Fachowca Biura Drzazgi Don Kichote, zyskuje ona następujące efekty (raz na turę):\n- [WhenUse] +2 Mocy Starcia\n- [WhenUse] Zyskaj 1 [BattleFieldKnow]\n- [WhenUse] Użyj finalną Monetę jeszcze raz",
           "coinlist": [
             {
               "coindescs": [
@@ -3328,7 +3328,7 @@
         {
           "level": 3,
           "name": "Zamachnięcie Włócznią",
-          "desc": "[WhenUse] Posiadając 6+ (Nasilenie [Breath] na sobie + Nasilenie [Vibration] na celu), +1 Mocy Monet\n[WhenUse] Zyskaj 2 [Breath]\n[ComboSkill]: Upon Reson. with <noparse>Wedge Office</noparse> Fixer Don Quixote's Skills, Zyskaj the following effects (raz na turę):\n- [WhenUse] +1 Mocy Starcia\n- [WhenUse] Zyskaj 1 [BattleFieldKnow]\n- [WhenUse] Zadaj +20% obrażeń",
+          "desc": "[WhenUse] Posiadając 6+ (Nasilenie [Breath] na sobie + Nasilenie [Vibration] na celu), +1 Mocy Monet\n[WhenUse] Zyskaj 2 [Breath]\n[ComboSkill]: Jeśli Umiejętność ta Rezonuje z Umiejętnościami Fachowca Biura Drzazgi Don Kichote, zyskuje ona następujące efekty (raz na turę):\n- [WhenUse] +1 Mocy Starcia\n- [WhenUse] Zyskaj 1 [BattleFieldKnow]\n- [WhenUse] Zadaj +20% obrażeń",
           "coinlist": [
             {},
             {
@@ -3366,7 +3366,7 @@
         {
           "level": 4,
           "name": "Zamachnięcie Włócznią",
-          "desc": "[WhenUse] Posiadając 6+ (Nasilenie [Breath] na sobie + Nasilenie [Vibration] na celu), +1 Mocy Monet\n[WhenUse] Zyskaj 2 [Breath]\n[ComboSkill]: Upon Reson. with <noparse>Wedge Office</noparse> Fixer Don Quixote's Skills, Zyskaj the following effects (raz na turę):\n- [WhenUse] Clash Power +<style=\"highlight\">3</style>\n- [WhenUse] Zyskaj 1 [BattleFieldKnow]\n- [WhenUse] Zadaj +<style=\"highlight\">30</style>% obrażeń",
+          "desc": "[WhenUse] Posiadając 6+ (Nasilenie [Breath] na sobie + Nasilenie [Vibration] na celu), +1 Mocy Monet\n[WhenUse] Zyskaj 2 [Breath]\n[ComboSkill]: Jeśli Umiejętność ta Rezonuje z Umiejętnościami Fachowca Biura Drzazgi Don Kichote, zyskuje ona następujące efekty (raz na turę):\n- [WhenUse] +<style=\"highlight\">3</style> Mocy Starcia\n- [WhenUse] Zyskaj 1 [BattleFieldKnow]\n- [WhenUse] Zadaj +<style=\"highlight\">30</style>% obrażeń",
           "coinlist": [
             {},
             {
@@ -3408,24 +3408,24 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Catch Breath",
-          "desc": "[WhenUse] Posiadając 6+ [Breath] Potency, +1 Mocy Monet\n[OnSucceedEvade] Zyskaj 1 [Breath] (3 raz na turę)\n[OnBattleEnd] If this unit could not Zyskaj [BattleFieldKnow] from Skill effects this turn, Zyskaj 1 [BattleFieldKnow] (raz na turę)",
+          "name": "Złap Oddech",
+          "desc": "[WhenUse] Posiadając 6+ Nasilenia [Breath], +1 Mocy Monet\n[OnSucceedEvade] Zyskaj 1 [Breath] (3 raz na turę)\n[OnBattleEnd] Jeśli ta jednostka nie zyskała jeszcze [BattleFieldKnow] poprzez efekty swoich Umiejętności w ciągu tej tury, Zyskaj 1 [BattleFieldKnow] (raz na turę)",
           "coinlist": [
             {}
           ]
         },
         {
           "level": 3,
-          "name": "Catch Breath",
-          "desc": "<style=\"highlight\">[StartBattle] If target has 4+ [WedgeMarkYellow], activate \"I'll Run You Through Quick & True\" (raz na turę; can activate for Unopposed Attacks)</style>\n[WhenUse] Posiadając 6+ [Breath] Potency, +1 Mocy Monet\n[OnSucceedEvade] Zyskaj <style=\"highlight\">2</style> [Breath] (3 raz na turę)\n[OnBattleEnd] If this unit could not Zyskaj [BattleFieldKnow] from Skill effects this turn, Zyskaj 1 [BattleFieldKnow] (raz na turę)",
+          "name": "Złap Oddech",
+          "desc": "<style=\"highlight\">[StartBattle] Jeśli cel posiada 4+ [WedgeMarkYellow], aktywuj zamiast tej Umiejętności \"Przeszyje Cię Prędko i Celnie\" (raz na turę; może aktywować się jako Bezpośredni Atak)</style>\n[WhenUse] Posiadając 6+ Nasilenia [Breath], +1 Mocy Monet\n[OnSucceedEvade] Zyskaj <style=\"highlight\">2</style> [Breath] (3 raz na turę)\n[OnBattleEnd] Jeśli ta jednostka nie zyskała jeszcze [BattleFieldKnow] poprzez efekty swoich Umiejętności w ciągu tej tury, Zyskaj 1 [BattleFieldKnow] (raz na turę)",
           "coinlist": [
             {}
           ]
         },
         {
           "level": 4,
-          "name": "Catch Breath",
-          "desc": "[StartBattle] If target has 4+ [WedgeMarkYellow], activate \"I'll Run You Through Quick & True\" (raz na turę; can activate for Unopposed Attacks)\n[WhenUse] Posiadając 6+ [Breath] Potency, +1 Mocy Monet\n[OnSucceedEvade] Zyskaj 2 [Breath] (3 raz na turę)\n<style=\"highlight\">[OnSucceedEvade] Zyskaj 1 [Agility] next turn (raz na turę)</style>\n[OnBattleEnd] If this unit could not Zyskaj [BattleFieldKnow] from Skill effects this turn, Zyskaj 1 [BattleFieldKnow] (raz na turę)",
+          "name": "Złap Oddech",
+          "desc": "[StartBattle] Jeśli cel posiada 4+ [WedgeMarkYellow], aktywuj zamiast tej Umiejętności \"Przeszyje Cię Prędko i Celnie\" (raz na turę; może aktywować się jako Bezpośredni Atak)\n[WhenUse] Posiadając 6+ Nasilenia [Breath], +1 Mocy Monet\n[OnSucceedEvade] Zyskaj 2 [Breath] (3 raz na turę)\n<style=\"highlight\">[OnSucceedEvade] Zyskaj 1 [Agility] na początku następnej tury (raz na turę)</style>\n[OnBattleEnd] Jeśli ta jednostka nie zyskała jeszcze [BattleFieldKnow] poprzez efekty swoich Umiejętności w ciągu tej tury, Zyskaj 1 [BattleFieldKnow] (raz na turę)",
           "coinlist": [
             {}
           ]
@@ -3437,8 +3437,8 @@
       "levelList": [
         {
           "level": 3,
-          "name": "I'll Run You Through Quick & True",
-          "desc": "This Skill counts as an Attack Skill even when it activates of a Defense Skill; this Skill is unaffected by Defense Power-changing effects, and is affected by Attack Power-changing effects\n+1 Mocy Starcia za każde 2 [WedgeMarkYellow] na celu (maks 4)\n[WhenUse] Posiadając 6+ (Nasilenie [Breath] na sobie + Nasilenie [Vibration] na celu), +1 Mocy Monet\n[WhenUse] Zyskaj 2 [Breath]\n[ComboSkill]: Upon Reson. with <noparse>Wedge Office</noparse> Fixer Don Quixote's Skills, Zyskaj the following effects (raz na turę):\n- [WhenUse] +1 Mocy Starcia\n- [WhenUse] Zyskaj 1 [BattleFieldKnow]\n- [WhenUse] Zadaj +20% obrażeń\n[EndSkill] Remove all [WedgeMarkYellow] na celu\n[EndSkill] Allied <noparse>Wedge Office</noparse> Rep Outis Identity gains 3 [ComboWedge]",
+          "name": "Przeszyje Cię Prędko i Celnie",
+          "desc": "Ta Umiejętność liczy się jako Umiejętność Ofensywna nawet wtedy, gdy aktywuje się przez użycie Umiejętności Obronnej; nie wpływają na nią efekty wpływające na moc Obrony, za to wpływają na nią efekty wpływające na moc Ataku\n+1 Mocy Starcia za każde 2 [WedgeMarkYellow] na celu (maks 4)\n[WhenUse] Posiadając 6+ (Nasilenie [Breath] na sobie + Nasilenie [Vibration] na celu), +1 Mocy Monet\n[WhenUse] Zyskaj 2 [Breath]\n[ComboSkill]: Jeśli Umiejętność ta Rezonuje z Umiejętnościami Fachowca Biura Drzazgi Don Kichote, zyskuje ona następujące efekty (raz na turę):\n- [WhenUse] +1 Mocy Starcia\n- [WhenUse] Zyskaj 1 [BattleFieldKnow]\n- [WhenUse] Zadaj +20% obrażeń\n[EndSkill] Usuń wszystkie [WedgeMarkYellow] na celu\n[EndSkill] Sprzymerzona Przedstawicielka Biura Drzazgi Outis zyskuje 3 [ComboWedge]",
           "coinlist": [
             {
               "coindescs": [
@@ -3467,25 +3467,25 @@
                 },
                 {
                   "desc": "Zadaj +10% obrażeń za każde [BattleFieldKnow] na sobie (maks 40%)",
-                  "summary": "Zadaj more obrażeń based on [BattleFieldKnow]"
+                  "summary": "Zadaj więcej obrażeń w zależności od wartości [BattleFieldKnow]"
                 },
                 {
                   "desc": "Jeśli [Vibration] na celu jest <sprite name=\"Switch_Vibration\"><color=#9f6a3a><u><link=\"Switch_Vibration\">Dostrojone</link></u></color><style=\"highlight\"></style> <sprite name=\"FusionVibration\"><color=#9f6a3a><u><link=\"FusionVibration\">Splecione</link></u></color>, ta Moneta zadaje +30% obrażeń",
-                  "summary": "Damage +30%"
+                  "summary": "+30% Obrażeń"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Reuse this Coin (once per Skill)"
+                  "desc": "[OnSucceedAttack] Użyj tej Monety jeszcze raz (raz na Umiejętność)"
                 },
                 {
                   "desc": "[ReUseOnSucceedAttack] Jeśli [Vibration] na celu nie jest <sprite name=\"Switch_Vibration\"><color=#9f6a3a><u><link=\"Switch_Vibration\">Dostrojone</link></u></color><style=\"highlight\"></style>, [Switch_Vibration] na [VibrationCollapse]",
-                  "summary": "[ReUseOnSucceedAttack] Trigger [Switch_Vibration] into [VibrationCollapse]"
+                  "summary": "[ReUseOnSucceedAttack] [Switch_Vibration] na [VibrationCollapse]"
                 },
                 {
-                  "desc": "[ReUseOnSucceedAttack] Zadaj Pierce obrażeń equal to ([WedgeMarkYellow] na celu x 6)% of this Coin's final obrażeń (maks 48%)",
-                  "summary": "[ReUseOnSucceedAttack] Zadaj Pierce obrażeń based on [WedgeMarkYellow] na celu"
+                  "desc": "[ReUseOnSucceedAttack] Zadaj obrażenia od Przebicia równe ([WedgeMarkYellow] na celu x 6)% finalnych obrażeń tej Monety (maks 48%)",
+                  "summary": "[ReUseOnSucceedAttack] Zadaj obrażenia od Przebicia których wartość jest zależna od wartości [WedgeMarkYellow] na celu"
                 },
                 {
-                  "desc": "[ReUseOnSucceedAttack] Trigger [VibrationExplosion] 2 times; then, reduce target's Ilości [Vibration] by 2"
+                  "desc": "[ReUseOnSucceedAttack] Aktywuj Dwukrotnie [VibrationExplosion]; następnie, obniż Ilość [Vibration] na celu o 2"
                 }
               ]
             }
@@ -3493,8 +3493,8 @@
         },
         { 
           "level": 4,
-          "name": "I'll Run You Through Quick & True",
-          "desc": "This Skill counts as an Attack Skill even when it activates of a Defense Skill; this Skill is unaffected by Defense Power-changing effects, and is affected by Attack Power-changing effects\n+1 Mocy Starcia za każde 2 [WedgeMarkYellow] na celu (maks 4)\n[WhenUse] Posiadając 6+ (Nasilenie [Breath] na sobie + Nasilenie [Vibration] na celu), +1 Mocy Monet\n[WhenUse] Zyskaj 2 [Breath]\n[ComboSkill]: Upon Reson. with <noparse>Wedge Office</noparse> Fixer Don Quixote's Skills, Zyskaj the following effects (raz na turę):\n- [WhenUse] Clash Power +<style=\"highlight\">3</style>\n- [WhenUse] Zyskaj 1 [BattleFieldKnow]\n- [WhenUse] Zadaj +<style=\"highlight\">30</style>% obrażeń\n[EndSkill] Remove all [WedgeMarkYellow] na celu\n[EndSkill] Allied <noparse>Wedge Office</noparse> Rep Outis Identity gains 3 [ComboWedge]",
+          "name": "Przeszyje Cię Prędko i Celnie",
+          "desc": "Ta Umiejętność liczy się jako Umiejętność Ofensywna nawet wtedy, gdy aktywuje się przez użycie Umiejętności Obronnej; nie wpływają na nią efekty wpływające na moc Obrony, za to wpływają na nią efekty wpływające na moc Ataku\n+1 Mocy Starcia za każde 2 [WedgeMarkYellow] na celu (maks 4)\n[WhenUse] Posiadając 6+ (Nasilenie [Breath] na sobie + Nasilenie [Vibration] na celu), +1 Mocy Monet\n[WhenUse] Zyskaj 2 [Breath]\n[ComboSkill]: Jeśli Umiejętność ta Rezonuje z Umiejętnościami Fachowca Biura Drzazgi Don Kichote, zyskuje ona następujące efekty (raz na turę):\n- [WhenUse] +<style=\"highlight\">3</style> Mocy Starcia\n- [WhenUse] Zyskaj 1 [BattleFieldKnow]\n- [WhenUse] Zadaj +<style=\"highlight\">30</style>% obrażeń\n[EndSkill] Usuń wszystkie [WedgeMarkYellow] na celu\n[EndSkill] Sprzymerzona Przedstawicielka Biura Drzazgi Outis zyskuje 3 [ComboWedge]",
           "coinlist": [
             {
               "coindescs": [
@@ -3523,25 +3523,25 @@
                 },
                 {
                   "desc": "Zadaj +10% obrażeń za każde [BattleFieldKnow] na sobie (maks 40%)",
-                  "summary": "Zadaj more obrażeń based on [BattleFieldKnow]"
+                  "summary": "Zadaj więcej obrażeń w zależności od wartości [BattleFieldKnow]"
                 },
                 {
                   "desc": "Jeśli [Vibration] na celu jest <sprite name=\"Switch_Vibration\"><color=#9f6a3a><u><link=\"Switch_Vibration\">Dostrojone</link></u></color><style=\"highlight\"></style> <sprite name=\"FusionVibration\"><color=#9f6a3a><u><link=\"FusionVibration\">Splecione</link></u></color>, ta Moneta zadaje +30% obrażeń",
-                  "summary": "Damage +30%"
+                  "summary": "+30% Obrażeń"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Reuse this Coin (once per Skill)"
+                  "desc": "[OnSucceedAttack] Użyj tej Monety jeszcze raz (raz na Umiejętność)"
                 },
                 {
                   "desc": "[ReUseOnSucceedAttack] Jeśli [Vibration] na celu nie jest <sprite name=\"Switch_Vibration\"><color=#9f6a3a><u><link=\"Switch_Vibration\">Dostrojone</link></u></color><style=\"highlight\"></style>, [Switch_Vibration] na [VibrationCollapse]",
-                  "summary": "[ReUseOnSucceedAttack] Trigger [Switch_Vibration] into [VibrationCollapse]"
+                  "summary": "[ReUseOnSucceedAttack] [Switch_Vibration] na [VibrationCollapse]"
                 },
                 {
-                  "desc": "[ReUseOnSucceedAttack] Zadaj Pierce obrażeń equal to ([WedgeMarkYellow] na celu x 6)% of this Coin's final obrażeń (maks 48%)",
-                  "summary": "[ReUseOnSucceedAttack] Zadaj Pierce obrażeń based on [WedgeMarkYellow] na celu"
+                  "desc": "[ReUseOnSucceedAttack] Zadaj obrażenia od Przebicia równe ([WedgeMarkYellow] na celu x 6)% finalnych obrażeń tej Monety (maks 48%)",
+                  "summary": "[ReUseOnSucceedAttack] Zadaj obrażenia od Przebicia których wartość jest zależna od wartości [WedgeMarkYellow] na celu"
                 },
                 {
-                  "desc": "[ReUseOnSucceedAttack] Trigger [VibrationExplosion] 2 times; then, reduce target's Ilości [Vibration] by 2"
+                  "desc": "[ReUseOnSucceedAttack] Aktywuj Dwukrotnie [VibrationExplosion]; następnie, obniż Ilość [Vibration] na celu o 2"
                 }
               ]
             }
