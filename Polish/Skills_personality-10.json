@@ -471,7 +471,7 @@
         {
           "level": 1,
           "name": "Ostrze Zachodu Słońca",
-          "desc": "[WhenUse] Jeśli ta Jednostka zmanifestowała Kruchą Skorupę E.G.O, zużyj 5 SP\n[BeforeAttack] Jeśli ta Jednostka zmanifestowała Kruchą Skorupę E.G.O, Waga Ataku +1\n[EndSkill] Jeśli ta Jednostka zmanifestowała Kruchą Skorupę E.G.O, zużyj 5 SP<style=\"highlight\"></style>",
+          "desc": "[WhenUse] Jeśli ta Jednostka zmanifestowała Kruchą Skorupę E.G.O, zużyj 5 PP\n[BeforeAttack] Jeśli ta Jednostka zmanifestowała Kruchą Skorupę E.G.O, Waga Ataku +1\n[EndSkill] Jeśli ta Jednostka zmanifestowała Kruchą Skorupę E.G.O, zużyj 5 PP<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -499,7 +499,7 @@
         {
           "level": 2,
           "name": "Ostrze Zachodu Słońca",
-          "desc": "<style=\"highlight\">Jeśli przeciwnik ma 4+ [Combustion], +1 Mocy Starcia</style>\n[WhenUse] Jeśli ta Jednostka zmanifestowała Kruchą Skorupę E.G.O, zużyj 5 SP\n[BeforeAttack] Jeśli ta Jednostka zmanifestowała Kruchą Skorupę E.G.O, Waga Ataku +1\n[EndSkill] Jeśli ta Jednostka zmanifestowała Kruchą Skorupę E.G.O, zużyj 5 SP",
+          "desc": "<style=\"highlight\">Jeśli przeciwnik ma 4+ [Combustion], +1 Mocy Starcia</style>\n[WhenUse] Jeśli ta Jednostka zmanifestowała Kruchą Skorupę E.G.O, zużyj 5 PP\n[BeforeAttack] Jeśli ta Jednostka zmanifestowała Kruchą Skorupę E.G.O, Waga Ataku +1\n[EndSkill] Jeśli ta Jednostka zmanifestowała Kruchą Skorupę E.G.O, zużyj 5 PP",
           "coinlist": [
             {
               "coindescs": [
@@ -527,7 +527,7 @@
         {
           "level": 4,
           "name": "Ostrze Zachodu Słońca",
-          "desc": "Jeśli przeciwnik ma 4+ [Combustion], +1 Mocy Starcia\n[WhenUse] Jeśli ta Jednostka zmanifestowała Kruchą Skorupę E.G.O, zużyj 5 SP\n[BeforeAttack] Jeśli ta Jednostka zmanifestowała Kruchą Skorupę E.G.O, Waga Ataku +1\n<style=\"highlight\">- Jeśli dodatkowo ta jednostka posiada 45 SP, zamiast tego zyskaj Waga Ataku +2</style>\n[EndSkill] Jeśli ta Jednostka zmanifestowała Kruchą Skorupę E.G.O, zużyj 5 SP",
+          "desc": "Jeśli przeciwnik ma 4+ [Combustion], +1 Mocy Starcia\n[WhenUse] Jeśli ta Jednostka zmanifestowała Kruchą Skorupę E.G.O, zużyj 5 PP\n[BeforeAttack] Jeśli ta Jednostka zmanifestowała Kruchą Skorupę E.G.O, Waga Ataku +1\n<style=\"highlight\">- Jeśli dodatkowo ta jednostka posiada 45 PP, zamiast tego zyskaj Waga Ataku +2</style>\n[EndSkill] Jeśli ta Jednostka zmanifestowała Kruchą Skorupę E.G.O, zużyj 5 PP",
           "coinlist": [
             {
               "coindescs": [
@@ -560,7 +560,7 @@
         {
           "level": 3,
           "name": "Wypalę na Tobie tą Stygmę!",
-          "desc": "Jeśli przeciwnik ma 10+ [Combustion], +1 Mocy Monety\nJeśli ta Jednostka zmanifestowała Kruchą Skorupę E.G.O, aktywuj 'Rozżarzone Natarcie' w miejscu tej umiejętności\n[WinDuel] Zyskaj 10 SP\n[DefeatDuel] Strać 10 SP<style=\"highlight\"></style>",
+          "desc": "Jeśli przeciwnik ma 10+ [Combustion], +1 Mocy Monety\nJeśli ta Jednostka zmanifestowała Kruchą Skorupę E.G.O, aktywuj 'Rozżarzone Natarcie' w miejscu tej umiejętności\n[WinDuel] Zyskaj 10 PP\n[DefeatDuel] Strać 10 PP<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -581,7 +581,7 @@
         {
           "level": 4,
           "name": "Wypalę na Tobie tą Stygmę!",
-          "desc": "<style=\"highlight\">+1 Mocy Monety za każde 7 [Combustion] na przeciwniku (Maks 2)</style>\nJeśli ta Jednostka zmanifestowała Kruchą Skorupę E.G.O, aktywuj 'Rozżarzone Natarcie' w miejscu tej umiejętności\n[WinDuel] Zyskaj 10 SP\n[DefeatDuel] Strać 10 SP",
+          "desc": "<style=\"highlight\">+1 Mocy Monety za każde 7 [Combustion] na przeciwniku (Maks 2)</style>\nJeśli ta Jednostka zmanifestowała Kruchą Skorupę E.G.O, aktywuj 'Rozżarzone Natarcie' w miejscu tej umiejętności\n[WinDuel] Zyskaj 10 PP\n[DefeatDuel] Strać 10 PP",
           "coinlist": [
             {
               "coindescs": [
@@ -640,7 +640,7 @@
         {
           "level": 3,
           "name": "Rozżarzone Natarcie",
-          "desc": "+1 Mocy Monety za każde 4 (suma Skuteczności [Combustion] na wszystkich wrogach) (Maks 8)\n[WinDuel] Zyskaj 10 SP\n[DefeatDuel] Strać 30 SP\n Zadaj +5% więcej Obrażeń za każdy Rezonans Gniewu  (Maks 30%)\n[EndSkill] Strać 15 SP<style=\"highlight\"></style>",
+          "desc": "+1 Mocy Monety za każde 4 (suma Skuteczności [Combustion] na wszystkich wrogach) (Maks 8)\n[WinDuel] Zyskaj 10 PP\n[DefeatDuel] Strać 30 PP\n Zadaj +5% więcej Obrażeń za każdy Rezonans Gniewu  (Maks 30%)\n[EndSkill] Strać 15 PP<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -666,7 +666,7 @@
         {
           "level": 4,
           "name": "Rozżarzone Natarcie",
-          "desc": "Mocy Monety +<style=\"highlight\">2</style> za każde 4 (suma Skuteczności [Combustion] na wszystkich wrogach) (Maks 8)\n[WinDuel] Zyskaj 10 SP\n[DefeatDuel] Strać 30 SP\n Zadaj +<style=\"highlight\">10</style>% więcej Obrażeń za każdy Rezonans Gniewu (Maks <style=\"highlight\">60</style>%)\n<style=\"highlight\"> Jeśli Rezonans Gniewu wynosi 4 lub więcej,\n Zamiast tego Zadaj +20% więcej Obrażeń za każdy Rezonans Gniewu  (Maks 120%)</style>\n[EndSkill] Strać 15 SP",
+          "desc": "Mocy Monety +<style=\"highlight\">2</style> za każde 4 (suma Skuteczności [Combustion] na wszystkich wrogach) (Maks 8)\n[WinDuel] Zyskaj 10 PP\n[DefeatDuel] Strać 30 PP\n Zadaj +<style=\"highlight\">10</style>% więcej Obrażeń za każdy Rezonans Gniewu (Maks <style=\"highlight\">60</style>%)\n<style=\"highlight\"> Jeśli Rezonans Gniewu wynosi 4 lub więcej,\n Zamiast tego Zadaj +20% więcej Obrażeń za każdy Rezonans Gniewu  (Maks 120%)</style>\n[EndSkill] Strać 15 PP",
           "coinlist": [
             {
               "coindescs": [
@@ -785,7 +785,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[WinDuelAttack] Nałóż 2 [DefenseUp] na Sojusznika z najmniejszym %HP<style=\"highlight\"></style>"
+                  "desc": "[WinDuelAttack] Nałóż 2 [DefenseUp] na Sojusznika z najmniejszym %PŻ<style=\"highlight\"></style>"
                 }
               ]
             },
@@ -806,7 +806,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[WinDuelAttack] Nałóż 2 [DefenseUp] na <style=\"highlight\">dwóch sojuszników</style> z najmniejszym %HP"
+                  "desc": "[WinDuelAttack] Nałóż 2 [DefenseUp] na <style=\"highlight\">dwóch sojuszników</style> z najmniejszym %PŻ"
                 }
               ]
             },
@@ -832,7 +832,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Nałóż 3 [DefenseUp] na Sojusznika z najmniejszym %HP<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż 3 [DefenseUp] na Sojusznika z najmniejszym %PŻ<style=\"highlight\"></style>"
                 }
               ]
             },
@@ -863,7 +863,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Nałóż <style=\"highlight\">4</style> [DefenseUp] na Sojusznika z najmniejszym %HP"
+                  "desc": "[OnSucceedAttack] Nałóż <style=\"highlight\">4</style> [DefenseUp] na Sojusznika z najmniejszym %PŻ"
                 }
               ]
             },
@@ -1144,8 +1144,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Wsparcie Kurierskie i Systemy Kryzysowe",
-          "desc": "[StartBattle] Przy 15+ [DevyatDimensionalSackSinclair], Aktywuj zamiast tej Umiejętności 'D-dajcie Mi Chwilkę, Muszę Coś Uregulować...!' (raz na turę)\n[StartBattle] Jeżeli ta umiejętność będzie aktywowana, Zyskaj Tarczę równą ([DevyatDimensionalSackSinclair] / 2)% Maks HP tej Jednostki (Maks 15%, raz na turę)<style=\"highlight\"></style>",
+          "name": "WPParcie Kurierskie i Systemy Kryzysowe",
+          "desc": "[StartBattle] Przy 15+ [DevyatDimensionalSackSinclair], Aktywuj zamiast tej Umiejętności 'D-dajcie Mi Chwilkę, Muszę Coś Uregulować...!' (raz na turę)\n[StartBattle] Jeżeli ta umiejętność będzie aktywowana, Zyskaj Tarczę równą ([DevyatDimensionalSackSinclair] / 2)% Maks PŻ tej Jednostki (Maks 15%, raz na turę)<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -1158,8 +1158,8 @@
         },
         {
           "level": 4,
-          "name": "Wsparcie Kurierskie i Systemy Kryzysowe",
-          "desc": "[StartBattle] Przy 15+ [DevyatDimensionalSackSinclair], Aktywuj zamiast tej Umiejętności 'D-dajcie Mi Chwilkę, Muszę Coś Uregulować...!' (raz na turę)\n[StartBattle] Jeżeli ta umiejętność będzie aktywowana, Zyskaj <style=\"highlight\">([DevyatDimensionalSackSinclair])%</style> Maks HP tej Jednostki (Maks <style=\"highlight\">25%</style>, raz na turę)",
+          "name": "WPParcie Kurierskie i Systemy Kryzysowe",
+          "desc": "[StartBattle] Przy 15+ [DevyatDimensionalSackSinclair], Aktywuj zamiast tej Umiejętności 'D-dajcie Mi Chwilkę, Muszę Coś Uregulować...!' (raz na turę)\n[StartBattle] Jeżeli ta umiejętność będzie aktywowana, Zyskaj <style=\"highlight\">([DevyatDimensionalSackSinclair])%</style> Maks PŻ tej Jednostki (Maks <style=\"highlight\">25%</style>, raz na turę)",
           "coinlist": [
             {
               "coindescs": [
@@ -1178,7 +1178,7 @@
         {
           "level": 1,
           "name": "D-dajcie Mi Chwilkę, Muszę Coś Uregulować...!",
-          "desc": "[StartBattle] Jeżeli ta umiejętność będzie aktywowana, zyskaj Tarczę równą ([DevyatDimensionalSackSinclair])% Maks HP tej Jednostki (Maks 15%, raz na turę)\n[EndBattle] Aktywuj [Retreat]<style=\"highlight\"></style>",
+          "desc": "[StartBattle] Jeżeli ta umiejętność będzie aktywowana, zyskaj Tarczę równą ([DevyatDimensionalSackSinclair])% Maks PŻ tej Jednostki (Maks 15%, raz na turę)\n[EndBattle] Aktywuj [Retreat]<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -1192,7 +1192,7 @@
         {
           "level": 4,
           "name": "D-dajcie Mi Chwilkę, Muszę Coś Uregulować...!",
-          "desc": "[StartBattle] Jeżeli ta umiejętność będzie aktywowana, zyskaj Tarczę równą <style=\"highlight\">([DevyatDimensionalSackSinclair])%</style> Maks HP tej Jednostki (Maks <style=\"highlight\">25%</style>, raz na turę)\n[EndBattle] Aktywuj [Retreat]",
+          "desc": "[StartBattle] Jeżeli ta umiejętność będzie aktywowana, zyskaj Tarczę równą <style=\"highlight\">([DevyatDimensionalSackSinclair])%</style> Maks PŻ tej Jednostki (Maks <style=\"highlight\">25%</style>, raz na turę)\n[EndBattle] Aktywuj [Retreat]",
           "coinlist": [
             {
               "coindescs": [
@@ -1211,7 +1211,7 @@
         {
           "level": 1,
           "name": "Czy To Ty?!",
-          "desc": "[WhenUse] Zyskaj +2 [Aggro] na tym Żetonie Umiejętności na początku następnej tury\n[WhenUse] Zyskaj 5 SP na sobie<style=\"highlight\"></style>",
+          "desc": "[WhenUse] Zyskaj +2 [Aggro] na tym Żetonie Umiejętności na początku następnej tury\n[WhenUse] Zyskaj 5 PP na sobie<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -1232,7 +1232,7 @@
         {
           "level": 2,
           "name": "Czy To Ty?!",
-          "desc": "<style=\"highlight\">Jeśli przeciwnik ma 6+ [Laceration], +1 Mocy Monety</style>\n[WhenUse] Zyskaj +<style=\"highlight\">3</style> [Aggro] na tym Żetonie Umiejętności na początku następnej tury\n[WhenUse] Zyskaj 5 SP na sobie",
+          "desc": "<style=\"highlight\">Jeśli przeciwnik ma 6+ [Laceration], +1 Mocy Monety</style>\n[WhenUse] Zyskaj +<style=\"highlight\">3</style> [Aggro] na tym Żetonie Umiejętności na początku następnej tury\n[WhenUse] Zyskaj 5 PP na sobie",
           "coinlist": [
             {
               "coindescs": [
@@ -1253,7 +1253,7 @@
         {
           "level": 4,
           "name": "Czy To Ty?!",
-          "desc": "Jeśli przeciwnik ma 6+ [Laceration], +1 Mocy Monety\n[WhenUse] Zyskaj +<style=\"highlight\">5</style> [Aggro] na tym Żetonie Umiejętności na początku następnej tury\n[WhenUse] Zyskaj 5 SP na sobie\n<style=\"highlight\">- Jeśli SP wynosi 45, zyskaj zamiast tego +1 Mocy Starcia instead</style>",
+          "desc": "Jeśli przeciwnik ma 6+ [Laceration], +1 Mocy Monety\n[WhenUse] Zyskaj +<style=\"highlight\">5</style> [Aggro] na tym Żetonie Umiejętności na początku następnej tury\n[WhenUse] Zyskaj 5 PP na sobie\n<style=\"highlight\">- Jeśli PP wynosi 45, zyskaj zamiast tego +1 Mocy Starcia</style>",
           "coinlist": [
             {
               "coindescs": [
@@ -1405,7 +1405,7 @@
         {
           "level": 1,
           "name": "Rozgrzewka w Stylu Wschodnim",
-          "desc": "[StartBattle] Zyskaj Traczę równą 20% brakującego HP (raz na turę)<style=\"highlight\"></style>",
+          "desc": "[StartBattle] Zyskaj Traczę równą 20% brakującego PŻ (raz na turę)<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -1426,7 +1426,7 @@
         {
           "level": 4,
           "name": "Rozgrzewka w Stylu Wschodnim",
-          "desc": "<style=\"highlight\">[StartBattle] Ta Umiejętność zmienia swoje funkcję w zależności od sumy Absolutnego Rezon. Zazdrości.:\n- Przy sumie A-Rezonansu Wynoszącej 4+, użyj 'Odpłata z Nawiązką' jako Kontrę\n-  Przy sumie A-Rezonansu Wynoszącej 6+, użyj 'Wpisać Ich Wszystkich!' jako Kontrę\n(Kontry aktywują się po kolei od lewej do prawej. Efekt ten aktywuje się 2 razy na turę)</style>\n[StartBattle] Zyskaj Traczę równą <style=\"highlight\">30%</style> brakującego HP (raz na turę)",
+          "desc": "<style=\"highlight\">[StartBattle] Ta Umiejętność zmienia swoje funkcję w zależności od sumy Absolutnego Rezon. Zazdrości.:\n- Przy sumie A-Rezonansu Wynoszącej 4+, użyj 'Odpłata z Nawiązką' jako Kontrę\n-  Przy sumie A-Rezonansu Wynoszącej 6+, użyj 'Wpisać Ich Wszystkich!' jako Kontrę\n(Kontry aktywują się po kolei od lewej do prawej. Efekt ten aktywuje się 2 razy na turę)</style>\n[StartBattle] Zyskaj Traczę równą <style=\"highlight\">30%</style> brakującego PŻ (raz na turę)",
           "coinlist": [
             {
               "coindescs": [
@@ -1874,7 +1874,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttackHead] Jeśli ta jednostka posiada [ChickenStance], lub jeśli ta jednostka ma mniej niż 50% HP, użyj tej Monety jeszcze raz (raz na umiejętność)<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttackHead] Jeśli ta jednostka posiada [ChickenStance], lub jeśli ta jednostka ma mniej niż 50% PŻ, użyj tej Monety jeszcze raz (raz na umiejętność)<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -1902,7 +1902,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttackHead] Jeśli ta jednostka posiada [ChickenStance], lub jeśli ta jednostka ma mniej niż 50% HP, użyj tej Monety jeszcze raz (raz na umiejętność)<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttackHead] Jeśli ta jednostka posiada [ChickenStance], lub jeśli ta jednostka ma mniej niż 50% PŻ, użyj tej Monety jeszcze raz (raz na umiejętność)<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -1936,7 +1936,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttackHead] Jeśli ta jednostka posiada [ChickenStance], lub jeśli ta jednostka ma mniej niż 50% HP, użyj tej Monety jeszcze raz (raz na umiejętność)<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttackHead] Jeśli ta jednostka posiada [ChickenStance], lub jeśli ta jednostka ma mniej niż 50% PŻ, użyj tej Monety jeszcze raz (raz na umiejętność)<style=\"highlight\"></style>"
                 },
                 {
                   "desc": "<style=\"highlight\">[OnSucceedAttackHead] Zadaj (10% obrażeń zadanych przez tą monetę) dodatkowych obrażeń od Gniewu</style>"
@@ -1953,7 +1953,7 @@
         {
           "level": 3,
           "name": "Płomiennokrwista Czystka [血炎亂舞]",
-          "desc": "[WideAreaRampage]\n[StartBattle] Jeśli ta jednostka posiada [ChickenStance], lub jeśli ta jednostka ma mniej niż 50% HP, zmień wszystkie monety w [SuperCoin]\n[WhenUse] Zyskaj 1 [ChickenStance]\n[WhenUse] Jeśli cel posiada 6+ ([Combustion] + [Burst]), +1 Mocy Monety\n[DefeatDuel] Nałóż 2 [Combustion] na cel oraz siebię<style=\"highlight\"></style>",
+          "desc": "[WideAreaRampage]\n[StartBattle] Jeśli ta jednostka posiada [ChickenStance], lub jeśli ta jednostka ma mniej niż 50% PŻ, zmień wszystkie monety w [SuperCoin]\n[WhenUse] Zyskaj 1 [ChickenStance]\n[WhenUse] Jeśli cel posiada 6+ ([Combustion] + [Burst]), +1 Mocy Monety\n[DefeatDuel] Nałóż 2 [Combustion] na cel oraz siebię<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -1997,7 +1997,7 @@
         {
           "level": 4,
           "name": "Płomiennokrwista Czystka [血炎亂舞]",
-          "desc": "[WideAreaRampage]\n<style=\"highlight\">Zadaj +1% obrażeń za każde 2% (brakującego procent HP na celu + brakującego procent HP na sobie) (Maks 50%)</style>\n[StartBattle] Jeśli ta jednostka posiada [ChickenStance], lub jeśli ta jednostka ma mniej niż 50% HP, zmień wszystkie monety w [SuperCoin]\n[WhenUse] Zyskaj 1 [ChickenStance]\n<style=\"highlight\">[WhenUse] +1 Mocy Monety za każde 6 ([Combustion] + [Burst]) na celu (Maks 2)</style>\n<style=\"highlight\">[WhenUse] +1 Mocy Starcia za każde 20% brakującego HP na sobie (Maks 2)</style>\n[DefeatDuel] Nałóż 2 [Combustion] na cel oraz siebię",
+          "desc": "[WideAreaRampage]\n<style=\"highlight\">Zadaj +1% obrażeń za każde 2% (brakującego procent PŻ na celu + brakującego procent PŻ na sobie) (Maks 50%)</style>\n[StartBattle] Jeśli ta jednostka posiada [ChickenStance], lub jeśli ta jednostka ma mniej niż 50% PŻ, zmień wszystkie monety w [SuperCoin]\n[WhenUse] Zyskaj 1 [ChickenStance]\n<style=\"highlight\">[WhenUse] +1 Mocy Monety za każde 6 ([Combustion] + [Burst]) na celu (Maks 2)</style>\n<style=\"highlight\">[WhenUse] +1 Mocy Starcia za każde 20% brakującego PŻ na sobie (Maks 2)</style>\n[DefeatDuel] Nałóż 2 [Combustion] na cel oraz siebię",
           "coinlist": [
             {
               "coindescs": [
@@ -2073,7 +2073,7 @@
         {
           "level": 4,
           "name": "Zabójcze Szpony Koguta [鷄窮則殺]",
-          "desc": "[DuelCounter]\n[WhenUse] Zyskaj 3 [ChickenStance] na początku następnej tury\n<style=\"highlight\">[WhenUse] Jeśli cel posiada 10+ ([Combustion] + [Burst]), +1 Mocy Bazowej</style>\n[WhenUse] Jeśli ta jednostka posiada [ChickenStance], +1 Mocy Monety\n<style=\"highlight\">[WhenUse] Ta Umiejętność zadaje +1% obrażeń za każde 3% łącznie straconego HP przez tą jednostkę podczas tej walki (Maks 30%)</style>\n[DefeatDuel] Nałóż 2 [Combustion] na cel oraz siebię",
+          "desc": "[DuelCounter]\n[WhenUse] Zyskaj 3 [ChickenStance] na początku następnej tury\n<style=\"highlight\">[WhenUse] Jeśli cel posiada 10+ ([Combustion] + [Burst]), +1 Mocy Bazowej</style>\n[WhenUse] Jeśli ta jednostka posiada [ChickenStance], +1 Mocy Monety\n<style=\"highlight\">[WhenUse] Ta Umiejętność zadaje +1% obrażeń za każde 3% łącznie straconego PŻ przez tą jednostkę podczas tej walki (Maks 30%)</style>\n[DefeatDuel] Nałóż 2 [Combustion] na cel oraz siebię",
           "coinlist": [
             {
               "coindescs": [
@@ -2381,6 +2381,1167 @@
               "coindescs": [
                 {
                   "desc": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+        {
+          "level": 2,
+          "name": "La Pulsion",
+          "desc": "[CantChangeTarget]\n[SupportAlly]\n\n<style=\"highlight\">[WhenUse] +1 Mocy Starcia za każde 4 [Laceration] na celu (maks 2)</style>\n[WhenUse] Zyskaj +5 Ilości [ChargeRougeAlly]\n- Jeśli celem jest sojusznik, Zyskaj an additional +5 Ilości [ChargeRougeAlly]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[EndCoin] Jeśli celem jest sojusznik, nałóż następnujące efekty (2 raz na turę):\n- Cel leczy się o 10% PŻ\n  · Jeśli celem jest sojusznik reprezentujący markę  \"Le Rouge\", zużyj 20% ich maks PŻ oraz nałóż 2 [ResultEnhancement]\n- Cel leczy się o 10 PP\n  · Jeśli PP celu jest równe maks, nałóż +4 Ilości [Charge]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "La Pulsion",
+          "desc": "[CantChangeTarget]\n[SupportAlly]\n\n<style=\"highlight\">[WhenUse] Zyskaj +(Nasilenie [ChargeRougeAlly] na sobie - 1) Atk Weight (maks 2)\n- Prioritize \"Le Rouge\" allies as sub-targets; selected in ascending order of PŻ percentage</style>\n\n[WhenUse] +1 Mocy Starcia za każde 4 [Laceration] na celu (maks 2)\n[WhenUse] Zyskaj +5 Ilości [ChargeRougeAlly]\n- Jeśli celem jest sojusznik, Zyskaj an additional +5 Ilości [ChargeRougeAlly]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[EndCoin] Jeśli celem jest sojusznik, nałóż następnujące efekty (2 raz na turę):\n- Cel leczy się o <style=\"highlight\">(10 + Nasilenie [ChargeRougeAlly] na sobie)% PŻ (maks 15%)</style>\n  · Jeśli celem jest sojusznik reprezentujący markę  \"Le Rouge\", zużyj 20% ich maks PŻ oraz nałóż 2 [ResultEnhancement]\n- Cel leczy się o <style=\"highlight\">(10 + Nasilenie [ChargeRougeAlly] na sobie) PP (maks 15)</style>\n  · Jeśli PP celu jest równe maks, nałóż +4 Ilości [Charge]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101605,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Je vous aide",
+          "desc": "[CantDuel]\nThis Skill does not trigger Defense Skills\n\nWhen in [BuffetSinclair] state, zadaj +50% obrażeń\n[WhenUse] Zyskaj 5 [HungrySinclair]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +2 Ilości [Laceration]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Je vous aide",
+          "desc": "[CantDuel]\nThis Skill does not trigger Defense Skills\n\nWhen in [BuffetSinclair] state, zadaj +50% obrażeń\n<style=\"highlight\">[WhenUse] +1 Mocy Finalnej za każde 4 [Laceration] na celu (maks 4)</style>\n[WhenUse] Zyskaj 5 [HungrySinclair]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +2 Ilości [Laceration]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Je vous aide",
+          "desc": "[CantDuel]\nThis Skill does not trigger Defense Skills\n\nWhen in [BuffetSinclair] state, zadaj +50% obrażeń\n<style=\"highlight\">Zadaj +5% obrażeń za każde 1% missing PŻ na celu (maks 100%)</style>\n[WhenUse] +1 Mocy Finalnej za każde 4 [Laceration] na celu (maks 4)\n[WhenUse] Zyskaj 5 [HungrySinclair]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +2 Ilości [Laceration]"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Nałóż 1 [ScarletTakeDamageUp] (raz na turę)</style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101606,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Je m'expulse",
+          "desc": "Umiejętność ekskluzywna dla tych, którzy utrzymują brzemie swojej <sprite name=\"TransformSinclair\"><color=#9f6a3a><u><link=\"TransformSinclair\">Szlacheckiej Godności</link></u></color><style=\"highlight\"></style>\n[WhenUse] Zyskaj +3 Ilości [ChargeRougeAlly]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +2 Ilości [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [BoneNailSinclair]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Je m'expulse",
+          "desc": "Umiejętność ekskluzywna dla tych, którzy utrzymują brzemie swojej <sprite name=\"TransformSinclair\"><color=#9f6a3a><u><link=\"TransformSinclair\">Szlacheckiej Godności</link></u></color><style=\"highlight\"></style>\n<style=\"highlight\">[WhenUse] If target has 6+ [Laceration], +1 Mocy Monet</style>\n[WhenUse] Zyskaj +3 Ilości [ChargeRougeAlly]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +2 Ilości [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Nałóż 2 [BoneNailSinclair]</style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101602,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "L'Appétit",
+          "desc": "[CantChangeTarget]\n[SupportAlly]\n\n[WhenUse] Zyskaj +3 Ilości [ChargeRougeAlly]\n[WhenUse] Jeśli celem jest sojusznik, end Skill after activating Coin 1 effects",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[EndCoin] Jeśli celem jest sojusznik, nałóż następnujące efekty:\n- nałóż 1 [BuffetThirst]\n- If target is a [PersonalityCharge], nałóż +4 Ilości [Charge]\n- Jeśli celem jest sojusznik reprezentujący markę  \"Le Rouge\", zużyj 10% ich maks PŻ oraz nałóż 2 [AttackUp]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 3 [Laceration]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "L'Appétit",
+          "desc": "[CantChangeTarget]\n[SupportAlly]\n\n<style=\"highlight\">[WhenUse] +1 Mocy Starcia za każde 3 Ilości [ChargeRougeAlly] na sobie (maks 3)</style>\n[WhenUse] Zyskaj +3 Ilości [ChargeRougeAlly]\n[WhenUse] Jeśli celem jest sojusznik, end Skill after activating Coin 1 effects",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[EndCoin] Jeśli celem jest sojusznik, nałóż następnujące efekty:\n- nałóż 1 [BuffetThirst]\n- If target is a [PersonalityCharge], nałóż +4 Ilości [Charge]\n- Jeśli celem jest sojusznik reprezentujący markę  \"Le Rouge\", zużyj 10% ich maks PŻ oraz nałóż 2 [AttackUp]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 3 [Laceration]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "L'Appétit",
+          "desc": "[CantChangeTarget]\n[SupportAlly]\n\n<style=\"highlight\">[WhenUse] Zyskaj +1 Atk Weight za każde 2 Nasilenie [ChargeRougeAlly] na sobie (maks 2)\n- Prioritize \"Le Rouge\" allies as sub-targets; selected in descending order of PŻ percentage</style>\n\n[WhenUse] +1 Mocy Starcia za każde 3 Ilości [ChargeRougeAlly] na sobie (maks 3)\n[WhenUse] Zyskaj +3 Ilości [ChargeRougeAlly]\n[WhenUse] Jeśli celem jest sojusznik, end Skill after activating Coin 1 effects",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[EndCoin] Jeśli celem jest sojusznik, nałóż następnujące efekty:\n- nałóż <style=\"highlight\">1 [ParryingResultUp] and</style> 1 [BuffetThirst]\n- If target is a [PersonalityCharge], nałóż +4 Ilości [Charge]\n- Jeśli celem jest sojusznik reprezentujący markę  \"Le Rouge\", zużyj 10% ich maks PŻ oraz nałóż 2 [AttackUp]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 3 [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101607,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Je m'abjecte",
+          "desc": "Umiejętność ekskluzywna dla tych, którzy utrzymują brzemie swojej <sprite name=\"TransformSinclair\"><color=#9f6a3a><u><link=\"TransformSinclair\">Szlacheckiej Godności</link></u></color><style=\"highlight\"></style>\n[WhenUse] Posiadając 3+ Nasilenia [ChargeRougeAlly], +1 Mocy Monet\n\n[BeforeAttack] zużyj 15% of their maks PŻ on 2 other allies\n- Prioritize \"Le Rouge\" allies; selected in descending order of current PŻ\n- Zadaj +15% obrażeń za każde ally whose PŻ was zużyjd",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +2 Ilości [Laceration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 2 [BoneNailSinclair]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 2 [Laceration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [BoneNailSinclair]\n- When in [BuffetSinclair] state, Nałóż 2 [BoneNailSinclair]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [ScarletTakeDamageUp] (raz na turę)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Je m'abjecte",
+          "desc": "Umiejętność ekskluzywna dla tych, którzy utrzymują brzemie swojej <sprite name=\"TransformSinclair\"><color=#9f6a3a><u><link=\"TransformSinclair\">Szlacheckiej Godności</link></u></color><style=\"highlight\"></style>\n<style=\"highlight\">[WhenUse] If target has 6+ [Laceration], +1 Mocy Monet</style>\n[WhenUse] Posiadając 3+ Nasilenia [ChargeRougeAlly], +1 Mocy Monet\n\n[BeforeAttack] zużyj 15% of their maks PŻ on 2 other allies\n- Prioritize \"Le Rouge\" allies; selected in descending order of current PŻ\n- Zadaj +15% obrażeń za każde ally whose PŻ was zużyjd",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +2 Ilości [Laceration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 2 [BoneNailSinclair]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 2 [Laceration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [BoneNailSinclair]\n- When in [BuffetSinclair] state, Nałóż 2 [BoneNailSinclair]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [ScarletTakeDamageUp] (raz na turę)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101608,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "La Demande",
+          "desc": "[CantDuel]\nUmiejętność ekskluzywna dla tych, którzy utrzymują brzemie swojej <sprite name=\"TransformSinclair\"><color=#9f6a3a><u><link=\"TransformSinclair\">Szlacheckiej Godności</link></u></color><style=\"highlight\"></style>\nThis Skill does not trigger Defense Skills\n\nZadaj +5% obrażeń za każde 3 [Laceration] na celu (maks 30%)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 3 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 3 [Laceration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Remove all [BoneNailSinclair] na celu and Nałóż 1 [ScarletTakeDamageUp] next turn (raz na turę)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "La Demande",
+          "desc": "[CantDuel]\nUmiejętność ekskluzywna dla tych, którzy utrzymują brzemie swojej <sprite name=\"TransformSinclair\"><color=#9f6a3a><u><link=\"TransformSinclair\">Szlacheckiej Godności</link></u></color><style=\"highlight\"></style>\nThis Skill does not trigger Defense Skills\n\nZadaj +5% obrażeń za każde 3 [Laceration] na celu (maks 30%)\n<style=\"highlight\">[WhenUse] Posiadając 3+ Nasilenia [ChargeRougeAlly], +1 Mocy Monet</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 3 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 3 [Laceration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Remove all [BoneNailSinclair] na celu and Nałóż <style=\"highlight\">2</style> [ScarletTakeDamageUp] next turn (raz na turę)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101603,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Le Baptême rouge",
+          "desc": "[StartBattle] zużyj 15% of their maks PŻ on 2 other allies oraz nałóż 3 [AttackUp]\n- Selected in descending order of current PŻ among allies that have 50%+ PŻ\n- \"Le Rouge\" allies:\n  · Prioritized regardless of their PŻ as long as they have 2+ PŻ\n  · zużyj 25% PŻ of 15%; additionally nałóż 1 [Enhancement]\n\n[WhenUse] Posiadając 3+ Nasilenia [ChargeRougeAlly], +1 Mocy Monet\n\n[WhenUse] When in [BuffetSinclair] state, convert all Coins to [SuperCoin]s\n- Posiadając 10+ Ilości [ChargeRougeAlly], zużyj up to 10 Ilości [ChargeRougeAlly] to Zyskaj +2 Atk Weight and +1 Mocy Monet",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 3 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 3 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +3 Ilości [Laceration]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Le Baptême rouge",
+          "desc": "[StartBattle] zużyj 15% of their maks PŻ on 2 other allies oraz nałóż 3 [AttackUp]\n- Selected in descending order of current PŻ among allies that have 50%+ PŻ\n- \"Le Rouge\" allies:\n  · Prioritized regardless of their PŻ as long as they have 2+ PŻ\n  · zużyj 25% PŻ of 15%; additionally nałóż 1 [Enhancement]\n\n<style=\"highlight\">[WhenUse] +1 Mocy Finalnej za każde 4 [Laceration] na celu (maks 2)</style>\n[WhenUse] Posiadając 3+ Nasilenia [ChargeRougeAlly], +1 Mocy Monet\n\n[WhenUse] When in [BuffetSinclair] state, convert all Coins to [SuperCoin]s\n- Posiadając 10+ Ilości [ChargeRougeAlly], zużyj up to 10 Ilości [ChargeRougeAlly] to Zyskaj +2 Atk Weight and +1 Mocy Monet\n<style=\"highlight\">[WhenUse] Zadaj +50% obrażeń za każde excess Atk Weight beyond the # of actual targets (in Focused Encounters, Parts)</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 3 [Laceration]"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Zyskaj 3 [HungrySinclair]</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 3 [Laceration]"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Zyskaj 3 [HungrySinclair]</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +3 Ilości [Laceration]"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Zyskaj 3 [HungrySinclair]</style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101609,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Le Manque-à-être",
+          "desc": "[CantDuel]\n[CantChangeTarget]\n[SupportAlly]\nExternal effects cannot trigger this Skill to be Reused\n\n[WhenUse] Zyskaj 5 [Binding] next turn",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[EndCoin] Recover target from Stagger"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Le Manque-à-être",
+          "desc": "[CantDuel]\n[CantChangeTarget]\n[SupportAlly]\nExternal effects cannot trigger this Skill to be Reused",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[EndCoin] Recover target from Stagger"
+                },
+                {
+                  "desc": "<style=\"highlight\">[EndCoin] Heal target equal to 15% of target's maks PŻ</style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101610,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "La Voracité",
+          "desc": "Umiejętność ekskluzywna dla tych, którzy utrzymują brzemie swojej <sprite name=\"TransformSinclair\"><color=#9f6a3a><u><link=\"TransformSinclair\">Szlacheckiej Godności</link></u></color><style=\"highlight\"></style>\nTurn Start: Posiadając 150 [HungrySinclair], replace this Skill with \"La Castration\" (raz na turę)\n\n[WhenUse] When in [BuffetSinclair] state, convert all Coins to [SuperCoin]s\n- Posiadając 10+ Ilości [ChargeRougeAlly], zużyj up to 10 Ilości [ChargeRougeAlly] to Zyskaj +2 Atk Weight and +1 Mocy Monet\n\n[BeforeAttack] zużyj 15% of their maks PŻ on 3 other allies\n- Prioritize \"Le Rouge\" allies; selected in descending order of current PŻ\n- Zadaj +10% obrażeń za każde ally whose PŻ was zużyjd",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +2 Ilości [Laceration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [BoneNailSinclair]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Główny cel zostaje przebity 1 dodatkową [BoneNailSinclair] za każdą nie użytą przez tą Umiejętność Wagę Ataku"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Activate [Laceration] na celu once. Target loses 1 Ilości [Laceration]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "La Voracité",
+          "desc": "Umiejętność ekskluzywna dla tych, którzy utrzymują brzemie swojej <sprite name=\"TransformSinclair\"><color=#9f6a3a><u><link=\"TransformSinclair\">Szlacheckiej Godności</link></u></color><style=\"highlight\"></style>\nTurn Start: Posiadając 150 [HungrySinclair], replace this Skill with \"La Castration\" (raz na turę)\n\n<style=\"highlight\">[WhenUse] +1 Mocy Finalnej za każde 4 [Laceration] na celu (maks 2)\n[WhenUse] Posiadając 3+ Nasilenia [ChargeRougeAlly], +1 Mocy Monet</style>\n\n[WhenUse] When in [BuffetSinclair] state, convert all Coins to [SuperCoin]s\n- Posiadając 10+ Ilości [ChargeRougeAlly], zużyj up to 10 Ilości [ChargeRougeAlly] to Zyskaj +2 Atk Weight and +1 Mocy Monet\n<style=\"highlight\">[WhenUse] Zadaj +50% obrażeń za każde excess Atk Weight beyond the # of actual targets (in Focused Encounters, Parts)</style>\n\n[BeforeAttack] zużyj 15% of their maks PŻ on 3 other allies\n- Prioritize \"Le Rouge\" allies; selected in descending order of current PŻ\n- Zadaj +10% obrażeń za każde ally whose PŻ was zużyjd",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +2 Ilości [Laceration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [BoneNailSinclair]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Główny cel zostaje przebity 1 dodatkową [BoneNailSinclair] za każdą nie użytą przez tą Umiejętność Wagę Ataku"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Activate [Laceration] na celu once. Target loses 1 Ilości [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101611,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "La Castration",
+          "desc": "Umiejętność ekskluzywna dla tych, którzy utrzymują brzemie swojej <sprite name=\"TransformSinclair\"><color=#9f6a3a><u><link=\"TransformSinclair\">Szlacheckiej Godności</link></u></color><style=\"highlight\"></style>\n[BeforeUse] Posiadając fewer than 150 [HungrySinclair], replace this Skill with \"La Voracité\"\n\n[StartBattle] zużyj PŻ on all other \"Le Rouge\" allies equal to 50% of their rePPective current PŻ to nałóż 3 [BuffetSinclair] on them\n\n[WhenUse] +1 Mocy Finalnej za każde 4 [Laceration] on the main target (maks 2)\n[WhenUse] Posiadając 3+ Nasilenia [ChargeRougeAlly], +1 Mocy Monet\n[EndSkill] Zaspokój chwilowo cały swój <sprite name=\"HungrySinclair\"><color=#9f6a3a><u><link=\"HungrySinclair\">Nieustanny Głód</link></u></color><style=\"highlight\"></style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +2 Ilości [Laceration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [BoneNailSinclair]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Główny cel zostaje przebity 1 dodatkową [BoneNailSinclair] za każdą nie użytą przez tą Umiejętność Wagę Ataku"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [Laceration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Remove all [BoneNailSinclair] na celu and Nałóż ([BoneNailSinclair] removed) [ScarletTakeDamageUp] next turn (maks 3)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Activate [Laceration] na celu once. Target loses 1 Ilości [Laceration]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "La Castration",
+          "desc": "Umiejętność ekskluzywna dla tych, którzy utrzymują brzemie swojej <sprite name=\"TransformSinclair\"><color=#9f6a3a><u><link=\"TransformSinclair\">Szlacheckiej Godności</link></u></color><style=\"highlight\"></style>\n[BeforeUse] Posiadając fewer than 150 [HungrySinclair], replace this Skill with \"La Voracité\"\n\n[StartBattle] zużyj PŻ on all other \"Le Rouge\" allies equal to 50% of their rePPective current PŻ to nałóż 3 [BuffetSinclair] on them\n\n[WhenUse] +1 Mocy Finalnej za każde 4 [Laceration] on the main target (maks 2)\n[WhenUse] Posiadając 3+ Nasilenia [ChargeRougeAlly], +1 Mocy Monet\n<style=\"highlight\">[WhenUse] When in [BuffetSinclair] state, +1 Mocy Monet\n[WhenUse] Zadaj +50% obrażeń za każde excess Atk Weight beyond the # of actual targets (in Focused Encounters, Parts)</style>\n\n[EndSkill] Zaspokój chwilowo cały swój <sprite name=\"HungrySinclair\"><color=#9f6a3a><u><link=\"HungrySinclair\">Nieustanny Głód</link></u></color><style=\"highlight\"></style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +2 Ilości [Laceration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [BoneNailSinclair]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Główny cel zostaje przebity 1 dodatkową [BoneNailSinclair] za każdą nie użytą przez tą Umiejętność Wagę Ataku"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [Laceration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Remove all [BoneNailSinclair] na celu and Nałóż ([BoneNailSinclair] removed) [ScarletTakeDamageUp] next turn (maks 3)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnStartCoin] zużyj up do 15 Ilości [ChargeRougeAlly] na sobie and zadaj +(Ilości [ChargeRougeAlly] zużyjd x 3)% obrażeń</style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Activate [Laceration] na celu once. Target loses 1 Ilości [Laceration]<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101604,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "La Fuite",
+          "desc": "[StartBattle] Jeśli ta jednostka nie wpadła w <sprite name=\"BuffetSinclair\"><color=#9f6a3a><u><link=\"BuffetSinclair\">Nieokiełznanany Szał</link></u></color><style=\"highlight\"></style>, oraz posiada mniej niż 15 Ilości [ChargeRougeAlly], zużyj (15 - aktualnej Ilości [ChargeRougeAlly])% PŻ aby podnieść Ilość [ChargeRougeAlly] do 15 (raz na turę)\n\n[OnSucceedEvade] Zyskaj +2 Ilości [ChargeRougeAlly] (2 raz na turę)",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "La Fuite",
+          "desc": "[StartBattle] Jeśli ta jednostka nie wpadła w <sprite name=\"BuffetSinclair\"><color=#9f6a3a><u><link=\"BuffetSinclair\">Nieokiełznanany Szał</link></u></color><style=\"highlight\"></style>, oraz posiada mniej niż 15 Ilości [ChargeRougeAlly], zużyj (15 - aktualnej Ilości [ChargeRougeAlly])% PŻ aby podnieść Ilość [ChargeRougeAlly] do 15 (raz na turę)\n\n[OnSucceedEvade] Zyskaj +2 Ilości [ChargeRougeAlly] (2 raz na turę)",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101612,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "La Garde",
+          "desc": "[CanDuelGuard]\nThis Skill counts as <noparse>Assist Defense</noparse> only for the unit that uses the Skill\nWhen the user is hit while using this Skill, Haute Couture::The Crimson God of Le Rouge Sinclair gains 2 [HungrySinclair]\n\n[WhenUse] +1 Mocy Finalnej za każde 4 [Laceration] na celu (maks 3)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101613,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Le Trait unaire",
+          "desc": "[DuelCounter]\nUmiejętność ekskluzywna dla tych, którzy utrzymują brzemie swojej <sprite name=\"TransformSinclair\"><color=#9f6a3a><u><link=\"TransformSinclair\">Szlacheckiej Godności</link></u></color><style=\"highlight\"></style>\n[StartBattle] Jeśli ta jednostka nie wpadła w <sprite name=\"BuffetSinclair\"><color=#9f6a3a><u><link=\"BuffetSinclair\">Nieokiełznanany Szał</link></u></color><style=\"highlight\"></style>, oraz posiada mniej niż 15 Ilości [ChargeRougeAlly], zużyj (15 - aktualnej Ilości [ChargeRougeAlly])% PŻ aby podnieść Ilość [ChargeRougeAlly] do 15 (raz na turę)\n\n[WhenUse] +1 Mocy Finalnej za każde 4 [Laceration] na celu (maks 2)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [Laceration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [BoneNailSinclair]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [Laceration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [BoneNailSinclair]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Le Trait unaire",
+          "desc": "[DuelCounter]\nUmiejętność ekskluzywna dla tych, którzy utrzymują brzemie swojej <sprite name=\"TransformSinclair\"><color=#9f6a3a><u><link=\"TransformSinclair\">Szlacheckiej Godności</link></u></color><style=\"highlight\"></style>\n[StartBattle] Jeśli ta jednostka nie wpadła w <sprite name=\"BuffetSinclair\"><color=#9f6a3a><u><link=\"BuffetSinclair\">Nieokiełznanany Szał</link></u></color><style=\"highlight\"></style>, oraz posiada mniej niż 15 Ilości [ChargeRougeAlly], zużyj (15 - aktualnej Ilości [ChargeRougeAlly])% PŻ aby podnieść Ilość [ChargeRougeAlly] do 15 (raz na turę)\n\n[WhenUse] +1 Mocy Finalnej za każde 4 [Laceration] na celu (maks 2)\n<style=\"highlight\">[WhenUse] Posiadając 3+/5+ Nasilenie [ChargeRougeAlly], +1 Mocy Monet/+2</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [Laceration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [BoneNailSinclair]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [Laceration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [BoneNailSinclair]"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] When in [BuffetSinclair] state, Nałóż 1 [BoneNailSinclair]</style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101701,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Starcie Czołowe",
+          "desc": "[WhenUse] Zyskaj 1 [Breath]\n[ComboSkill]: Upon Reson. with <noparse>Wedge Office</noparse> Fixer Don Quixote's Skills, Zyskaj the following effects (raz na turę):\n- [WhenUse] +1 Mocy Starcia\n- [WhenUse] Zyskaj 1 [BattleFieldKnow]\n- [WhenUse] Reuse the final Coin once",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Zyskaj 1 [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 2 [Vibration]"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] Nałóż 1 [WedgeMarkYellow]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Starcie Czołowe",
+          "desc": "<style=\"highlight\">[WhenUse] +1 Mocy Finalnej za każde 4 (Nasilenie [Breath] na sobie + Nasilenie [Vibration] na celu) (maks 2)</style>\n[WhenUse] Zyskaj <style=\"highlight\">2</style> [Breath]\n[ComboSkill]: Upon Reson. with <noparse>Wedge Office</noparse> Fixer Don Quixote's Skills, Zyskaj the following effects (raz na turę):\n- [WhenUse] Clash Power +<style=\"highlight\">2</style>\n- [WhenUse] Zyskaj 1 [BattleFieldKnow]\n- [WhenUse] Reuse the final Coin once",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Zyskaj <style=\"highlight\">2</style> [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 2 [Vibration]"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] Nałóż 1 [WedgeMarkYellow]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Starcie Czołowe",
+          "desc": "[WhenUse] +1 Mocy Finalnej za każde 4 (Nasilenie [Breath] na sobie + Nasilenie [Vibration] na celu) (maks <style=\"highlight\">3</style>)\n[WhenUse] Zyskaj 2 [Breath]\n[ComboSkill]: Upon Reson. with <noparse>Wedge Office</noparse> Fixer Don Quixote's Skills, Zyskaj the following effects (raz na turę):\n- [WhenUse] Clash Power +2\n- [WhenUse] Zyskaj 1 [BattleFieldKnow]\n- [WhenUse] Reuse the final Coin once",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Zyskaj 2 [Breath]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 2 [Vibration]"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] Nałóż 1 [WedgeMarkYellow]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101702,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Jadąc na Grzbiecie Fali Zwycięstwa",
+          "desc": "[WhenUse] Zyskaj 2 [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Zyskaj 1 [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +2 Ilości [Vibration]"
+                }
+              ]
+            },
+            {}
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Jadąc na Grzbiecie Fali Zwycięstwa",
+          "desc": "<style=\"highlight\">[WhenUse] Posiadając 6+ (Nasilenie [Breath] na sobie + Nasilenie [Vibration] na celu), +1 Mocy Monet</style>\n[WhenUse] Zyskaj <style=\"highlight\">3</style> [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Zyskaj <style=\"highlight\">2</style> [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +2 Ilości [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<style=\"highlight\">Zadaj +5% obrażeń za każde [BattleFieldKnow] na sobie (maks 15%)</style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Jadąc na Grzbiecie Fali Zwycięstwa",
+          "desc": "[WhenUse] Posiadając 6+ (Nasilenie [Breath] na sobie + Nasilenie [Vibration] na celu), +1 Mocy Monet\n[WhenUse] Zyskaj 3 [Breath] <style=\"highlight\"></style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Zyskaj 2 [Breath]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +2 Ilości [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Zadaj +5% obrażeń za każde [BattleFieldKnow] na sobie (maks <style=\"highlight\">20</style>%)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101703,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Zamachnięcie Włócznią",
+          "desc": "[WhenUse] Posiadając 6+ (Nasilenie [Breath] na sobie + Nasilenie [Vibration] na celu), +1 Mocy Monet\n[WhenUse] Zyskaj 2 [Breath]\n[ComboSkill]: Upon Reson. with <noparse>Wedge Office</noparse> Fixer Don Quixote's Skills, Zyskaj the following effects (raz na turę):\n- [WhenUse] +1 Mocy Starcia\n- [WhenUse] Zyskaj 1 [BattleFieldKnow]\n- [WhenUse] Zadaj +20% obrażeń",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Zyskaj 4 [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +3 Ilości [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Zadaj +10% obrażeń za każde [BattleFieldKnow] na sobie (maks 40%)"
+                },
+                {
+                  "desc": "Jeśli [Vibration] na celu jest <sprite name=\"Switch_Vibration\"><color=#9f6a3a><u><link=\"Switch_Vibration\">Dostrojone</link></u></color><style=\"highlight\"></style> <sprite name=\"FusionVibration\"><color=#9f6a3a><u><link=\"FusionVibration\">Splecione</link></u></color>, ta Moneta zadaje +20% obrażeń"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Jeśli [Vibration] na celu nie jest <sprite name=\"Switch_Vibration\"><color=#9f6a3a><u><link=\"Switch_Vibration\">Dostrojone</link></u></color><style=\"highlight\"></style>, [Switch_Vibration] na [VibrationCollapse]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion]; następnie, obniż Ilość [Vibration] na celu o 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Zamachnięcie Włócznią",
+          "desc": "[WhenUse] Posiadając 6+ (Nasilenie [Breath] na sobie + Nasilenie [Vibration] na celu), +1 Mocy Monet\n[WhenUse] Zyskaj 2 [Breath]\n[ComboSkill]: Upon Reson. with <noparse>Wedge Office</noparse> Fixer Don Quixote's Skills, Zyskaj the following effects (raz na turę):\n- [WhenUse] Clash Power +<style=\"highlight\">3</style>\n- [WhenUse] Zyskaj 1 [BattleFieldKnow]\n- [WhenUse] Zadaj +<style=\"highlight\">30</style>% obrażeń",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Zyskaj 4 [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +3 Ilości [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Zadaj +10% obrażeń za każde [BattleFieldKnow] na sobie (maks 40%)"
+                },
+                {
+                  "desc": "Jeśli [Vibration] na celu jest <sprite name=\"Switch_Vibration\"><color=#9f6a3a><u><link=\"Switch_Vibration\">Dostrojone</link></u></color><style=\"highlight\"></style> <sprite name=\"FusionVibration\"><color=#9f6a3a><u><link=\"FusionVibration\">Splecione</link></u></color>, ta Moneta zadaje +<style=\"highlight\">30</style>% obrażeń"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Jeśli [Vibration] na celu nie jest <sprite name=\"Switch_Vibration\"><color=#9f6a3a><u><link=\"Switch_Vibration\">Dostrojone</link></u></color><style=\"highlight\"></style>, [Switch_Vibration] na [VibrationCollapse]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion]; następnie, obniż Ilość [Vibration] na celu o 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Catch Breath",
+          "desc": "[WhenUse] Posiadając 6+ [Breath] Potency, +1 Mocy Monet\n[OnSucceedEvade] Zyskaj 1 [Breath] (3 raz na turę)\n[OnBattleEnd] If this unit could not Zyskaj [BattleFieldKnow] from Skill effects this turn, Zyskaj 1 [BattleFieldKnow] (raz na turę)",
+          "coinlist": [
+            {}
+          ]
+        },
+        {
+          "level": 3,
+          "name": "Catch Breath",
+          "desc": "<style=\"highlight\">[StartBattle] If target has 4+ [WedgeMarkYellow], activate \"I'll Run You Through Quick & True\" (raz na turę; can activate for Unopposed Attacks)</style>\n[WhenUse] Posiadając 6+ [Breath] Potency, +1 Mocy Monet\n[OnSucceedEvade] Zyskaj <style=\"highlight\">2</style> [Breath] (3 raz na turę)\n[OnBattleEnd] If this unit could not Zyskaj [BattleFieldKnow] from Skill effects this turn, Zyskaj 1 [BattleFieldKnow] (raz na turę)",
+          "coinlist": [
+            {}
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Catch Breath",
+          "desc": "[StartBattle] If target has 4+ [WedgeMarkYellow], activate \"I'll Run You Through Quick & True\" (raz na turę; can activate for Unopposed Attacks)\n[WhenUse] Posiadając 6+ [Breath] Potency, +1 Mocy Monet\n[OnSucceedEvade] Zyskaj 2 [Breath] (3 raz na turę)\n<style=\"highlight\">[OnSucceedEvade] Zyskaj 1 [Agility] next turn (raz na turę)</style>\n[OnBattleEnd] If this unit could not Zyskaj [BattleFieldKnow] from Skill effects this turn, Zyskaj 1 [BattleFieldKnow] (raz na turę)",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101705,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "I'll Run You Through Quick & True",
+          "desc": "This Skill counts as an Attack Skill even when it activates of a Defense Skill; this Skill is unaffected by Defense Power-changing effects, and is affected by Attack Power-changing effects\n+1 Mocy Starcia za każde 2 [WedgeMarkYellow] na celu (maks 4)\n[WhenUse] Posiadając 6+ (Nasilenie [Breath] na sobie + Nasilenie [Vibration] na celu), +1 Mocy Monet\n[WhenUse] Zyskaj 2 [Breath]\n[ComboSkill]: Upon Reson. with <noparse>Wedge Office</noparse> Fixer Don Quixote's Skills, Zyskaj the following effects (raz na turę):\n- [WhenUse] +1 Mocy Starcia\n- [WhenUse] Zyskaj 1 [BattleFieldKnow]\n- [WhenUse] Zadaj +20% obrażeń\n[EndSkill] Remove all [WedgeMarkYellow] na celu\n[EndSkill] Allied <noparse>Wedge Office</noparse> Rep Outis Identity gains 3 [ComboWedge]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Zyskaj 4 [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +3 Ilości [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "Zadaj +10% obrażeń za każde [BattleFieldKnow] na sobie (maks 40%)",
+                  "summary": "Zadaj more obrażeń based on [BattleFieldKnow]"
+                },
+                {
+                  "desc": "Jeśli [Vibration] na celu jest <sprite name=\"Switch_Vibration\"><color=#9f6a3a><u><link=\"Switch_Vibration\">Dostrojone</link></u></color><style=\"highlight\"></style> <sprite name=\"FusionVibration\"><color=#9f6a3a><u><link=\"FusionVibration\">Splecione</link></u></color>, ta Moneta zadaje +30% obrażeń",
+                  "summary": "Damage +30%"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Reuse this Coin (once per Skill)"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] Jeśli [Vibration] na celu nie jest <sprite name=\"Switch_Vibration\"><color=#9f6a3a><u><link=\"Switch_Vibration\">Dostrojone</link></u></color><style=\"highlight\"></style>, [Switch_Vibration] na [VibrationCollapse]",
+                  "summary": "[ReUseOnSucceedAttack] Trigger [Switch_Vibration] into [VibrationCollapse]"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] Zadaj Pierce obrażeń equal to ([WedgeMarkYellow] na celu x 6)% of this Coin's final obrażeń (maks 48%)",
+                  "summary": "[ReUseOnSucceedAttack] Zadaj Pierce obrażeń based on [WedgeMarkYellow] na celu"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] Trigger [VibrationExplosion] 2 times; then, reduce target's Ilości [Vibration] by 2"
+                }
+              ]
+            }
+          ]
+        },
+        { 
+          "level": 4,
+          "name": "I'll Run You Through Quick & True",
+          "desc": "This Skill counts as an Attack Skill even when it activates of a Defense Skill; this Skill is unaffected by Defense Power-changing effects, and is affected by Attack Power-changing effects\n+1 Mocy Starcia za każde 2 [WedgeMarkYellow] na celu (maks 4)\n[WhenUse] Posiadając 6+ (Nasilenie [Breath] na sobie + Nasilenie [Vibration] na celu), +1 Mocy Monet\n[WhenUse] Zyskaj 2 [Breath]\n[ComboSkill]: Upon Reson. with <noparse>Wedge Office</noparse> Fixer Don Quixote's Skills, Zyskaj the following effects (raz na turę):\n- [WhenUse] Clash Power +<style=\"highlight\">3</style>\n- [WhenUse] Zyskaj 1 [BattleFieldKnow]\n- [WhenUse] Zadaj +<style=\"highlight\">30</style>% obrażeń\n[EndSkill] Remove all [WedgeMarkYellow] na celu\n[EndSkill] Allied <noparse>Wedge Office</noparse> Rep Outis Identity gains 3 [ComboWedge]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Zyskaj 4 [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +3 Ilości [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "Zadaj +10% obrażeń za każde [BattleFieldKnow] na sobie (maks 40%)",
+                  "summary": "Zadaj more obrażeń based on [BattleFieldKnow]"
+                },
+                {
+                  "desc": "Jeśli [Vibration] na celu jest <sprite name=\"Switch_Vibration\"><color=#9f6a3a><u><link=\"Switch_Vibration\">Dostrojone</link></u></color><style=\"highlight\"></style> <sprite name=\"FusionVibration\"><color=#9f6a3a><u><link=\"FusionVibration\">Splecione</link></u></color>, ta Moneta zadaje +30% obrażeń",
+                  "summary": "Damage +30%"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Reuse this Coin (once per Skill)"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] Jeśli [Vibration] na celu nie jest <sprite name=\"Switch_Vibration\"><color=#9f6a3a><u><link=\"Switch_Vibration\">Dostrojone</link></u></color><style=\"highlight\"></style>, [Switch_Vibration] na [VibrationCollapse]",
+                  "summary": "[ReUseOnSucceedAttack] Trigger [Switch_Vibration] into [VibrationCollapse]"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] Zadaj Pierce obrażeń equal to ([WedgeMarkYellow] na celu x 6)% of this Coin's final obrażeń (maks 48%)",
+                  "summary": "[ReUseOnSucceedAttack] Zadaj Pierce obrażeń based on [WedgeMarkYellow] na celu"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] Trigger [VibrationExplosion] 2 times; then, reduce target's Ilości [Vibration] by 2"
                 }
               ]
             }
