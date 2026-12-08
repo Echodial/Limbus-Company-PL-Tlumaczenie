@@ -3,7 +3,7 @@
     {
       "id": "get_11017_1",
       "desc": "Identity Acquisition",
-      "dlg": "<size=80%><color=#ffef23>'Twas my spear that skewered the foe's throat last! Surely that kill is mine to claim? That leaves thee with two, young Sinclair. Fair's fair.</color>\nWhat kind of logic is that? We <i>both</i> ran that one through—so that's two and a half each. Seriously, how do you say that with a straight face?</size>"
+      "dlg": "<size=80%><color=#ffef23>'Twas my spear that Przeszyjed the foe's throat last! Surely that kill is mine to claim? That leaves thee with two, young Sinclair. Fair's fair.</color>\nWhat kind of logic is that? We <i>both</i> ran that one through—so that's two and a half each. Seriously, how do you say that with a straight face?</size>"
     },
     {
       "id": "lobby_morning_11017_1",
@@ -38,7 +38,7 @@
     {
       "id": "smalltalk_11017_4",
       "desc": "Post-Uptie Chat 1",
-      "dlg": "Not exactly the kind of situation where we can afford to be polite. I'll get to skewering you right away.\n<color=#ffef23>As a Fixer, I can scarce afford proper etiquette when lives stand at stake! Surely thou canst understand!</color>"
+      "dlg": "Not exactly the kind of situation where we can afford to be polite. I'll get to Przeszyjing you right away.\n<color=#ffef23>As a Fixer, I can scarce afford proper etiquette when lives stand at stake! Surely thou canst understand!</color>"
     },
     {
       "id": "smalltalk_11017_5",
@@ -58,47 +58,47 @@
     {
       "id": "formation_11017_1",
       "desc": "Deployment",
-      "dlg": "... Are you trying to pick a fight with me?"
+      "dlg": "... Czy ty specjalnie próbujesz mnie zdenerwować?"
     },
     {
       "id": "battleentry_11017_1",
       "desc": "Stage Entry",
-      "dlg": "I'll skewer you all."
+      "dlg": "Przeszyje was wszystkich."
     },
     {
       "id": "battle_select_11017_1",
       "desc": "Viewed in Battle",
-      "dlg": "... Don Quixote told you to talk to me, didn't she? Tell her I don't have time for chit-chat either!"
+      "dlg": "... Co, Don Kichote powiedziała, żebyś do mnie się z tym zwróciło? To przekaż jej, że ja też nie mam czasu na pogaduchy!"
     },
     {
       "id": "battle_endcommand_11017_1",
       "desc": "Commencing Attack",
-      "dlg": "Skewer!"
+      "dlg": "Przeszyj!"
     },
     {
       "id": "battle_enemy_break_11017_1",
       "desc": "Enemy Stagger",
-      "dlg": "Let's make this quick."
+      "dlg": "Pośpieszmy się z tym."
     },
     {
       "id": "battle_break_11017_1",
       "desc": "Staggered",
-      "dlg": "Tsk, no help at all..."
+      "dlg": "Tsk, bezużyteczna..."
     },
     {
       "id": "battle_kill_11017_1",
       "desc": "Enemy Killed",
-      "dlg": "You guys always end up on a skewer, anyway."
+      "dlg": "Tacy, jak ty zawsze i tak kończą na kołku."
     },
     {
       "id": "battle_dead_11017_1",
       "desc": "Death",
-      "dlg": "What an... idiotic move..."
+      "dlg": "Co za… debilny ruch..."
     },
     {
       "id": "choice_success_p_11017_2",
       "desc": "Check Passed",
-      "dlg": "... All in a day's work."
+      "dlg": "... Łatwizna."
     },
     {
       "id": "choice_fail_n_11017_1",
