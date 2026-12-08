@@ -2,54 +2,54 @@
     "dataList": [
         {
             "id": 0,
-            "content": "The contract chamber is cold and silent as a freezer."
+            "content": "W pokoju przesłuchań jest zimno i chłodno jak w lodówce."
         },
         {
             "id": 1,
-            "content": "There are two people sitting across one another in this cold room. One appears extremely anxious, while the other appears rather angry. But the room is silent."
+            "content": "W tym zimnym pomieszczeniu siedzą dwie osoby naprzeciwko siebie. Jedna wygląda na bardzo przestraszoną, a druga raczej wściekłą. Ale w pomieszczeniu panuje cisza."
         },
         {
             "id": 2,
-            "content": "This silence could be attributed to..."
+            "content": "Tą ciszę powoduje tylko jedna osoba."
         },
         {
             "id": 3,
             "model": "히스클리프",
             "teller": "Heathcliff",
-            "title": "Öufi South Section 3",
+            "title": "Öufi Sekcja Południowa 3",
             "content": "……."
         },
         {
             "id": 4,
-            "content": "... the child slowly marching his way between the two of them."
+            "content": "...dziecko powoli maszerowało między nimi."
         },
         {
             "id": 5,
             "model": "히스클리프",
             "teller": "Heathcliff",
-            "title": "Öufi South Section 3",
-            "content": "... Right on, you two. Oh, I mean... Commencing attendance and observation of the mutually-agreed upon contract."
+            "title": "Öufi Sekcja Południowa 3",
+            "content": "... No dobrze, wy dwaj. Ah, miałem na myśli... Rozpoczęcie obecności i obserwacji wzajemnie uzgodnionej umowy."
         },
         {
             "id": 6,
             "model": "히스클리프",
             "teller": "Heathcliff",
-            "title": "Öufi South Section 3",
-            "content": "The proceedings will be observed upon by the Öufi Association South Section 3 Fixer, Heathcliff."
+            "title": "Öufi Sekcja Południowa 3",
+            "content": "Obrady będzie obserwować przedstawiciel Sekcji Południowej 3 Stowarzyszenia Öufi, Heathcliff."
         },
         {
             "id": 7,
             "model": "히스클리프",
             "teller": "Heathcliff",
-            "title": "Öufi South Section 3",
-            "content": "Every spoken and written word exchanged in these proceedings will be observed by me, the attendee, and can be used for and against the two parties."
+            "title": "Öufi Sekcja Południowa 3",
+            "content": "Każde słowo wypowiedziane lub napisane podczas tego postępowania będzie obserwowane przeze mnie, uczestnika, i może być wykorzystane na korzyść lub przeciwko obu stronom."
         },
         {
             "id": 8,
             "model": "히스클리프",
             "teller": "Heathcliff",
-            "title": "Öufi South Section 3",
-            "content": "This contract has been put into effect the moment it was submitted to the Öufi Association. Any disturbance to the execution of this contract, or any behavior that may be considered a breach of contract will..."
+            "title": "Öufi Sekcja Południowa 3",
+            "content": "Niniejsza umowa weszła w życie z chwilą jej złożenia w Stowarzyszeniu Öufi. Wszelkie zakłócenia w realizacji niniejszej umowy lub zachowania, które mogą zostać uznane za naruszenie umowy, będą skutkować..."
         },
         {
             "id": 9,
@@ -57,299 +57,301 @@
         },
         {
             "id": 10,
-            "content": "The child slammed the floor with the tip of his polearm."
+            "content": "Dziecię uderzyło końcem drzewcówki o podłogę."
         },
         {
             "id": 11,
             "model": "히스클리프",
             "teller": "Heathcliff",
-            "title": "Öufi South Section 3",
-            "content": "... as it has been stipulated in the Öufi Association's duties as an attendee and an observer, result in execution of the involved parties as per the terms of the contract."
+            "title": "Öufi Sekcja Południowa 3",
+            "content": ".... zgodnie z obowiązkami Stowarzyszenia Öufi jako uczestnika i obserwatora, skutkować będzie egzekucją strony przeszkadzającej i nie dotrzymującej postanowień umowy.
+"
         },
         {
             "id": 12,
             "model": "히스클리프",
             "teller": "Heathcliff",
-            "title": "Öufi South Section 3",
-            "content": "Reply if you confirm that this clause has been fully understood."
+            "title": "Öufi Sekcja Południowa 3",
+            "content": "Proszę o potwierdzenie, jeśli potwierdzacie, że niniejszy punkt został w pełni zrozumiany."
         },
         {
             "id": 13,
-            "content": "Every resident of the City has heard the stories about the Öufi Association at least once."
+            "content": "Każdy mieszkaniec miasta przynajmniej raz słyszał opowieści o Stowarzyszeniu Öufi."
         },
         {
             "id": 14,
-            "content": "Fixers dressed in gaudy hats and cloaks, carrying weapons resembling axe blades..."
+            "content": "Fixerzy ubrani w jaskrawe kapelusze i peleryny, dzierżący broń przypominającą ostrza toporów..."
         },
         {
             "id": 15,
-            "content": "... they're not the kind to go around brandishing their weapons in the streets or get involved in street brawls."
+            "content": "...nie są typem ludzi, którzy wymachują bronią po ulicach i nie wdają się w uliczne bójki."
         },
         {
             "id": 16,
-            "content": "Instead, they follow the contracts."
+            "content": "Zamiast tego postępują zgodnie z umowami."
         },
         {
             "id": 17,
-            "content": "If someone fails to fulfill a contract, they will chase them to the ends of the earth to make sure that the contract is executed. Of course, since they're Fixers at the end of the day, the extent they are willing to go depends on how much they're getting paid, but..."
+            "content": "Jeśli ktoś nie wywiąże się z umowy, będą go ścigać na koniec świata, żeby upewnić się, że dane osoby wywiązą się z umowy. Oczywiście, ponieważ w końcu są to fixerzy, to, jak daleko są gotowi się posunąć, zależy od tego, ile im płacą, ale..."
         },
         {
             "id": 18,
-            "content": "... that is exactly what makes the Öufi even more reliable."
+            "content": "...to właśnie sprawia, że Öufi są jeszcze bardziej niezawodni."
         },
         {
             "id": 19,
             "model": "겁먹은 계약자",
-            "teller": "Terrified Party",
+            "teller": "Przerażony uczestnik",
             "title": "???",
-            "content": "... Yes sir, understood."
+            "content": "... Tak... Zrozumiano  sir."
         },
         {
             "id": 20,
             "model": "화난 계약자",
-            "teller": "Angry Party",
+            "teller": "Nerwowy uczestnik",
             "title": "???",
-            "content": "... Tsk. Sure."
+            "content": "... Tsk. Tak, wszystko jasne."
         },
         {
             "id": 21,
             "model": "히스클리프",
             "teller": "Heathcliff",
-            "title": "Öufi South Section 3",
-            "content": "Jolly good. Let's not do anything stupid and waste each other's time, yeah?"
+            "title": "Öufi Sekcja Południowa 3",
+            "content": "Świetnie. Nie róbmy nic głupiego i nie marnujmy sobie nawzajem czasu, dobrze?"
         },
         {
             "id": 22,
             "model": "히스클리프",
             "teller": "Heathcliff",
-            "title": "Öufi South Section 3",
-            "content": "Right. First order of things is the contract summary."
+            "title": "Öufi Sekcja Południowa 3",
+            "content": "A więc. Pierwszą rzeczą jest podsumowanie umowy.
+"
         },
         {
             "id": 23,
-            "content": "The child begins reading the document out loud with a rather annoyed expression."
+            "content": "Dziecko zaczyna czytać dokument na głos z raczej zirytowanym wyrazem twarzy."
         },
         {
             "id": 24,
-            "content": "Going by his frowning face and his irritated tone, one may assume that this is not the kind of work that this child is cut out for..."
+            "content": "Sądząc po jego zmarszczonej twarzy i rozdrażnionym tonie, można by wnioskować, że to nie jest praca, do której ten dzieciak się nadaje..."
         },
         {
             "id": 25,
-            "content": "... but he was rather skillfully maneuvering through the contract, his expertise clearly shining through."
+            "content": "...ale on całkiem sprawnie przewijał kartkę po kartce, a jego kompetencje i umiejętności wyraźnie dawały o sobie znać."
         },
         {
             "id": 26,
             "model": "히스클리프",
             "teller": "Heathcliff",
-            "title": "Öufi South Section 3",
-            "content": "... And that's the gist of this clause. Is this clause mutually agreed upon and fully understood by both parties present?"
+            "title": "Öufi Sekcja Południowa 3",
+            "content": "... I to jest sedno tej klauzuli. Czy ta klauzula została zaakceptowana i w pełni zrozumiana przez obie strony obecne na spotkaniu?"
         },
         {
             "id": 27,
             "model": "겁먹은 계약자",
-            "teller": "Terrified Party",
+            "teller": "Przerażony uczestnik",
             "title": "???",
-            "content": "Yes sir, No objections."
+            "content": "Tak sir, żadnych sprzeciwów."
         },
         {
             "id": 28,
             "model": "화난 계약자",
-            "teller": "Angry Party",
+            "teller": "Nerwowy uczestnik",
             "title": "???",
-            "content": "Yeah, sure."
+            "content": "Tak tak, wszystko jasne."
         },
         {
             "id": 29,
-            "content": "He was also covering every corner of the contract to verify that neither party had any issues with its clauses."
+            "content": "Sprawdził również każdy szczegół umowy, aby upewnić się, że żadna ze stron nie ma zastrzeżeń do jej klauzul."
         },
         {
             "id": 30,
             "model": "화난 계약자",
-            "teller": "Angry Party",
+            "teller": "Nerwowy uczestnik",
             "title": "???",
-            "content": "... Wait. You bastard, this ain't what we agreed upon!"
+            "content": "... Chwila no. Ty gnoju, nie tak się umawialiśmy!"
         },
         {
             "id": 31,
-            "content": "Until one of the two parties suddenly slammed the table before jumping to his feet, that is."
+            "content": "Aż do momentu, gdy jedna ze stron nagle uderzyła w stół i zerwała się na równe nogi."
         },
         {
             "id": 32,
             "model": "히스클리프",
             "teller": "Heathcliff",
-            "title": "Öufi South Section 3",
+            "title": "Öufi Sekcja Południowa 3",
             "content": "... Oh?"
         },
         {
             "id": 33,
             "model": "화난 계약자",
-            "teller": "Angry Party",
+            "teller": "Nerwowy uczestnik",
             "title": "???",
-            "content": "You said you'd take that burden yourself! What the hell do you think you're doing here, pulling this kind of—"
+            "content": "Mówiłeś, że sam weźmiesz ten ciężar na siebie! Co ty tu, do cholery, robisz, pierdoląc takie-"
         },
         {
             "id": 34,
             "model": "겁먹은 계약자",
-            "teller": "Terrified Party",
+            "teller": "Przerażony uczestnik",
             "title": "???",
-            "content": "W-what are you talking about? Our initial agreement was that—"
+            "content": "O-o czym mówisz? Początkowo ustaliliśmy, że-"
         },
         {
             "id": 35,
             "model": "히스클리프",
             "teller": "Heathcliff",
-            "title": "Öufi South Section 3",
+            "title": "Öufi Sekcja Południowa 3",
             "content": "……."
         },
         {
             "id": 36,
-            "content": "The child's face begins to twist into a scowl."
+            "content": "Twarz dziecka zaczyna się wykrzywiać i grymasić na ten przebieg zdarzeń."
         },
         {
             "id": 37,
-            "content": "The more polite of the two knew exactly what that scowl indicated."
+            "content": "Bardziej uprzejmy z tej dwójki wiedział dokładnie, co oznacza to zmarszczenie brwi."
         },
         {
             "id": 38,
             "model": "겁먹은 계약자",
-            "teller": "Terrified Party",
+            "teller": "Przerażony uczestnik",
             "title": "???",
-            "content": "P-please, you have to calm down..."
+            "content": "P-proszę cię, wyluzuj trochę..."
         },
         {
             "id": 39,
-            "content": "The polite one was trying to appease the angry party..."
+            "content": "Ten uprzejmy próbował uspokoić nerwowego uczestnika..."
         },
         {
             "id": 40,
-            "content": "... But the child isn't a very patient person."
+            "content": "... Ale dziecię nie było osobą zbyt cierpliwą."
         },
         {
             "id": 41,
             "model": "히스클리프",
             "teller": "Heathcliff",
-            "title": "Öufi South Section 3",
-            "content": "... This is your first and final warning. No more."
+            "title": "Öufi Sekcja Południowa 3",
+            "content": "... To twoje pierwsze i ostatnie ostrzeżenie. Koniec i kropka."
         },
         {
             "id": 42,
             "model": "히스클리프",
             "teller": "Heathcliff",
-            "title": "Öufi South Section 3",
-            "content": "I was told that this contract had already been mutually verified and agreed upon. I am here only to observe and thereby ensure that it goes into effect."
+            "title": "Öufi Sekcja Południowa 3",
+            "content": "Powiedziano mi, że ta umowa została już wzajemnie zweryfikowana i zaakceptowana. Jestem tu tylko po to, by ją obserwować i tym samym zapewnić jej wejście w życie."
         },
         {
             "id": 43,
             "model": "히스클리프",
             "teller": "Heathcliff",
-            "title": "Öufi South Section 3",
-            "content": "If you're about to pull some shite that'll void the contract at this stage..."
+            "title": "Öufi Sekcja Południowa 3",
+            "content": "Jeśli zamierzasz popełnić jakiś błąd, który unieważni umowę na tym etapie..."
         },
         {
             "id": 44,
             "model": "히스클리프",
             "teller": "Heathcliff",
-            "title": "Öufi South Section 3",
-            "content": "... then the next contract with your name on it will be the one for your coffin."
+            "title": "Öufi Sekcja Południowa 3",
+            "content": "...wtedy następny kontrakt z twoim nazwiskiem będzie tym na twoją trumnę."
         },
         {
             "id": 45,
             "model": "겁먹은 계약자",
-            "teller": "Terrified Party",
+            "teller": "Przerażony uczestnik",
             "title": "???",
-            "content": "Y-you heard him! Let's all take it easy, calm ourselves, and..."
+            "content": "S-s-słyszeliście go! Uspokójmy się, wrzućmy na luz i..."
         },
         {
             "id": 46,
             "model": "화난 계약자",
-            "teller": "Angry Party",
+            "teller": "Nerwowy uczestnik",
             "title": "???",
-            "content": "SHUT UP! Are you seriously—"
+            "content": "STUL PYSK! Czy ty serio myślisz-"
         },
         {
             "id": 47,
-            "content": "Oh, if only he took but a second to calm himself. If only he took a second to think things through."
+            "content": "Och, gdyby tylko ten nerwus tam poświęcił chwilę na uspokojenie się. Gdyby tylko poświęcił chwilę na przemyślenie wszystkiego."
         },
         {
             "id": 48,
-            "content": "But there are people who can never calm down, no matter how dire things might get from that anger."
+            "content": "Ale są i tacy. Którzy nigdy się nie uspokoją. Nie ważne jak bardzo sprawa jest już spieprzona."
         },
         {
             "id": 49,
             "model": "히스클리프",
             "teller": "Heathcliff",
-            "title": "Öufi South Section 3",
-            "content": "I already gave you your final warning."
+            "title": "Öufi Sekcja Południowa 3",
+            "content": "Już cię ostatni raz ostrzegałem."
         },
         {
             "id": 50,
             "model": "히스클리프",
             "teller": "Heathcliff",
-            "title": "Öufi South Section 3",
-            "content": "This contract clause stipulates that, should one of the party refuse to comply with the clauses, any following refusal after the first and final warning will result in an execution of the concerned parties."
+            "title": "Öufi Sekcja Południowa 3",
+            "content": "Klauzula ta stanowi, że w przypadku odmowy przestrzegania postanowień przez jedną ze stron, każda kolejna odmowa po pierwszym i ostatecznym ostrzeżeniu będzie skutkować egzekucją wobec zainteresowanych stron."
         },
         {
             "id": 51,
-            "content": "The child was a Fixer of the Association that acts as the legal enforcer for contracts. The Öufi Association always ensured that contracts are carried out, even if it meant resorting to the use of force."
+            "content": "Dziecko było Fixerem Stowarzyszenia, które pełni rolę egzekutora prawnego umów. Stowarzyszenie Öufi zawsze dbało o realizację umów, nawet jeśli wiązało się to z użyciem siły."
         },
         {
             "id": 52,
-            "content": "It was his duty to see a contract, approved and observed by the Association, through to the end."
+            "content": "To był jego obowiązek by dopilnować, aby umowa, zatwierdzona i przestrzegana przez Stowarzyszenie, została zrealizowana do końca."
         },
         {
             "id": 53,
-            "content": "The contract chamber, which was supposed to remain silent save for the voice of the observer, fills with clamor and sounds of something wet getting chopped into pieces."
+            "content": "Pokój kontraktowy, w którym panowała cisza, zakłócana jedynie głosem obserwatora, wypełnia się hałasem i odgłosami czegoś mokrego rozcinanego na kawałki."
         },
         {
             "id": 54,
             "model": "히스클리프",
             "teller": "Heathcliff",
-            "title": "Öufi South Section 3",
+            "title": "Öufi Sekcja Południowa 3",
             "content": "Haah..."
         },
         {
             "id": 55,
-            "content": "The child slumped onto the pile of bloodied flesh that was once one of the clients."
+            "content": "Dziecko osunęło się na stos zakrwawionego ciała, które kiedyś należało do jednego z klientów."
         },
         {
             "id": 56,
             "model": "히스클리프",
             "teller": "Heathcliff",
-            "title": "Öufi South Section 3",
-            "content": "Not sure if I like starting off today's schedule with a massacre when I've got four more of these to go through..."
+            "title": "Öufi Sekcja Południowa 3",
+            "content": "Nie żeby coś, że chciałem zaczynać dzisiejszy harmonogram od masakry, skoro mam do przerobienia jeszcze 4 takie rozmowy..."
         },
         {
             "id": 57,
-            "content": "The child crumbled up the now-useless contract and tossed it behind him. He produced a different contract and began slowly reading through its contents."
+            "content": "Dziecko zgniotło bezużyteczny kontrakt i rzuciło jego papier, a raczej jego resztki za siebie. Wyciągnął inny kontrakt i zaczął powoli czytać jego treść."
         },
         {
             "id": 58,
             "model": "히스클리프",
             "teller": "Heathcliff",
-            "title": "Öufi South Section 3",
-            "content": "Well, no use crying over spilt milk."
+            "title": "Öufi Sekcja Południowa 3",
+            "content": "No cóż. Nie ma co płakać nad rozlanym mlekiem."
         },
         {
             "id": 59,
             "model": "히스클리프",
             "teller": "Heathcliff",
-            "title": "Öufi South Section 3",
-            "content": "At least this one doesn't have any deadly clauses."
+            "title": "Öufi Sekcja Południowa 3",
+            "content": "Przynajmniej w tym nie ma żadnych klauzul karających śmiercią."
         },
         {
             "id": 60,
             "model": "히스클리프",
             "teller": "Heathcliff",
-            "title": "Öufi South Section 3",
-            "content": "Hopefully these sods are better about keeping their words."
+            "title": "Öufi Sekcja Południowa 3",
+            "content": "Mam nadzieję, że te pajace dotrzymują słowa."
         },
         {
             "id": 61,
-            "content": "The child lightly dusted his clothes, slowly came to his feet, then left the chamber."
+            "content": "Dziecko lekko otrzepało ubranie, powoli podniosło się na nogi i opuściło pokój."
         },
         {
             "id": 62,
-            "content": "It was as though nothing had happened."
+            "content": "Jakby gdyby do niczego nie doszło."
         }
     ]
 }

@@ -2,39 +2,39 @@
     "dataList": [
         {
             "id": 0,
-            "content": "This is not what I’d hoped for."
+            "content": "To nie na to liczyłem..."
         },
         {
             "id": 1,
-            "content": "I didn’t know what I was getting into."
+            "content": "Nie wiedziałem w co się pakuję..."
         },
         {
             "id": 2,
-            "content": "I just… I wanted to do better."
+            "content": "Ja po prostu... chciałem się poprawić"
         },
         {
             "id": 3,
-            "content": "What Cathy said that day jabbed my heart through and through…"
+            "content": "To co Cathy powiedziała tamtego dnia, przebiło mi serce na wylot."
         },
         {
             "id": 4,
-            "content": "So I ran out, swearing down that I’d never go back."
+            "content": "Więc uciekłem, przyrzekałem sobie, że nigdy tam nie wrócę."
         },
         {
             "id": 5,
-            "teller": "Leading Inquisitor",
+            "teller": "Wiodący Inkwizytor",
             "title": "N Corp. Großhammer",
-            "content": "This should be enough. We’ll head back."
+            "content": "Tyle wystarczy. Wracamy już."
         },
         {
             "id": 6,
-            "content": "How did I get myself caught up in all this?"
+            "content": "Jak ja się w to wszystko wplątałem?"
         },
         {
             "id": 7,
-            "teller": "Leading Inquisitor",
+            "teller": "Wiodący Inkwizytor",
             "title": "N Corp. Großhammer",
-            "content": "You there, Kleinhammer."
+            "content": "Ty tam, Kleinhammer."
         },
         {
             "id": 8,
@@ -45,69 +45,69 @@
         },
         {
             "id": 9,
-            "teller": "Leading Inquisitor",
+            "teller": "Wiodący Inkwizytor",
             "title": "N Corp. Großhammer",
-            "content": "Didn’t you hear what I just said? We’re heading back. Follow me."
+            "content": "Nie słyszałeś, co właśnie powiedziałem? Wracamy. Chodź za mną."
         },
         {
             "id": 10,
-            "content": "What’s the deal with that odd-looking nail?"
+            "content": "Co jest nie tak z tym dziwnie wyglądającym gwoździem?"
         },
         {
-            "id": 11,
-            "content": "There’s some kinda transparent needle at the center, and it starts filling with something when it’s jabbed into a person."
+            "id": 11
+            "content": "W środku znajduje się coś w rodzaju przezroczystej igły, która zaczyna się wypełniać czymś, gdy wbije się ją w osobę."
         },
         {
             "id": 12,
-            "content": "It’s like human—"
+            "content": "Zupełnie jakby to była ludzka—"
         },
         {
             "id": 13,
-            "teller": "Leading Inquisitor",
+            "teller": "Wiodący Inkwizytor",
             "title": "N Corp. Großhammer",
-            "content": "What thought are you occupied with?"
+            "content": "Jakie myśli Cię zajmują?"
         },
         {
             "id": 14,
             "model": "히스클리프",
             "teller": "Heathcliff",
             "title": "N Corp. Kleinhammer",
-            "content": "I—It’s nothing, sir."
+            "content": "N-nic takiego, sir."
         },
         {
             "id": 15,
-            "teller": "Leading Inquisitor",
+            "teller": "Wiodący Inkwizytor",
             "title": "N Corp. Großhammer",
-            "content": "Today is a day of ritual. You should rid yourself of any distracting thoughts in advance."
+            "content": "Dzisiaj jest dzień rytuału. Powinieneś wcześniej pozbyć się wszelkich rozpraszających myśli.."
         },
         {
             "id": 16,
-            "content": "Tch… Them and their bloody ritual!"
+            "content": "Tch… Oni i ich chory krwawy rytuał!"
         },
         {
             "id": 17,
-            "content": "They’re going to make me memorize phrases from that headache-inducing book."
+            "content": "Każą mi zapamiętać frazy z tej książki co mnie przyprawia o ból głowy."
         },
         {
             "id": 18,
-            "content": "Then, they’ll feed me some sort of white porridge out of a crummy can…"
+            "content": "A potem karmią mnie jakąś białą owsianką z jakiejś nędznej puszki…"
         },
         {
             "id": 19,
-            "content": "Feels like my memories slowly blur and melt together whenever this happens…"
+            "content": "Za każdym razem, gdy tak się dzieje, czuję, że moje wspomnienia powoli się zacierają i zlewają…"
         },
         {
             "id": 20,
-            "teller": "Leading Inquisitor",
+            "teller": "Wiodący Inkwizytor",
             "title": "N Corp. Großhammer",
-            "content": "Now the chant: “Heretics—”"
+            "content": "A teraz głoście: “Heretycy—”"
         },
         {
             "id": 21,
             "model": "히스클리프",
             "teller": "Heathcliff",
             "title": "N Corp. Kleinhammer",
-            "content": "“—shall be purged.”"
+            "content": "“—zostaną oczyszczeni.”"
         },
         {
             "id": 22,
@@ -115,7 +115,7 @@
         },
         {
             "id": 23,
-            "content": "What did… I just say?"
+            "content": "Co ja właśnie powiedziałem?"
         }
     ]
 }
