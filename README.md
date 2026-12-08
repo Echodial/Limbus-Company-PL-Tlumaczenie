@@ -2,8 +2,9 @@
 
 Jak zainstalować tłumaczenie:
 
+0. Kliknij duży zielony przycisk po prawej z napisem code czy jak to tam jest w polskiej wersji gita, po czym kliknij dolną opcje p.t. "Download/Pobierz ZIP"
 1. Wejdź w C:(lub jakitam inny dysk na którym trzymasz Limbusa)\SteamLibrary\steamapps\common\Limbus Company\LimbusCompany_Data
-2. Stwóż tam Folder o nazwie "Lang"
+2. Stwórz tam Folder o nazwie "Lang"
 3. Wrzuć tam wszystkie nasze bajery(czyli Folder Polish i plik config + opcjonalnie README)
 4. Odpal Limbus Company
 5. Jak wszystko jest na miejscu obok przycisku do Usunięcia Wszystkich Caches powinna być opcja zmiany języka; kliknij w nią i wybierz opcję o nazwie Polish
