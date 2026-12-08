@@ -2389,6 +2389,9 @@
       ]
     },
         {
+      "id": 1101601,
+      "levelList": [
+        {
           "level": 2,
           "name": "La Pulsion",
           "desc": "[CantChangeTarget]\n[SupportAlly]\n\n<style=\"highlight\">[WhenUse] +1 Mocy Starcia za każde 4 [Laceration] na celu (maks 2)</style>\n[WhenUse] Zyskaj +5 Ilości [ChargeRougeAlly]\n- Jeśli celem jest sojusznik, Zyskaj dodatkowe +5 Ilości [ChargeRougeAlly]",
