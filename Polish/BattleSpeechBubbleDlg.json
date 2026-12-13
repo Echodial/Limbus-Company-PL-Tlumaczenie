@@ -962,7 +962,7 @@
     {
       "id": "7SV-080",
       "desc": "",
-      "dlg": "Krew jest jedną z tych rzeczy której nie możemy odmówić."
+      "dlg": "Krew jest jedną z tych rzeczy, których nie możemy odmówić."
     },
     {
       "id": "7SV-081",
@@ -5255,12 +5255,12 @@
     {
       "id": "battle_dead_10310_1",
       "desc": "",
-      "dlg": "Czy to właśnie… ta 'kara' o której mówiłeś, Księdzu…?"
+      "dlg": "Czy właśnie tym… była 'kara' o której mówiłeś, Księdzu…?"
     },
     {
       "id": "battle_react_10310_1-1",
       "desc": "",
-      "dlg": "Pełna emocji krew..."
+      "dlg": "Ich krew... płynie strumieniem."
     },
     {
       "id": "battle_react_10310_1-2",
@@ -5269,7 +5269,7 @@
     },
     {
       "id": "battle_react_10310_1-3",
-      "desc": "1Unsure if it's even used lol",
+      "desc": "1Unsure if it's even used lol(teraz jest lmao dzięki PM)",
       "dlg": "Krew... pełna intensywnych emocji."
     },
     {
@@ -5330,7 +5330,7 @@
     {
       "id": "battle_react_10310_5-2-1",
       "desc": "",
-      "dlg": "Najwyższy czas to skończyć."
+      "dlg": "Najwyższy czas to zakończyć."
     },
     {
       "id": "battle_react_10310_9",
@@ -9762,7 +9762,7 @@
     {
       "id": "battle_special_11016_10_b",
       "desc": "5코인 강화 3스",
-      "dlg": "Twożą mnie cudze oczekiwania i nadzieje... Niech będzie, odpowiem im! Radujcie się bez umiaru z każdej uciechy swojego życia!"
+      "dlg": "Tworzą mnie cudze oczekiwania i nadzieje... Niech będzie, odpowiem im! Radujcie się bez umiaru z każdej uciechy swojego życia!"
     },
     {
       "id": "battle_special_11016_11",
@@ -10081,6 +10081,191 @@
       "id": "battle_special_11016_18_b",
       "desc": "르루주 그레고르 강화",
       "dlg": "Los. Bez przerwy zaciskający się supeł kolorów."
+    },
+    {
+      "id": "85SV-074",
+      "desc": "",
+      "dlg": "I'll rip every bit of those filthy scales off your skin..."
+    },
+    {
+      "id": "85SV-075_1",
+      "desc": "",
+      "dlg": "Gah..."
+    },
+    {
+      "id": "85SV-075_2",
+      "desc": "",
+      "dlg": "My... head..."
+    },
+    {
+      "id": "85SV-075_3",
+      "desc": "",
+      "dlg": "You're shaken."
+    },
+    {
+      "id": "85SV-076_1",
+      "desc": "",
+      "dlg": "Just a minor sprain...!"
+    },
+    {
+      "id": "85SV-076_2",
+      "desc": "",
+      "dlg": "You... shall not pass... Not while I still stand..."
+    },
+    {
+      "id": "85SV-078",
+      "desc": "",
+      "dlg": "Trample and decapitate!"
+    },
+    {
+      "id": "85SV-079",
+      "desc": "",
+      "dlg": "Filthy snakes...! I'll crush you beneath my hooves."
+    },
+    {
+      "id": "85SV-080",
+      "desc": "",
+      "dlg": "Feel your brain wobble."
+    },
+    {
+      "id": "85SV-081",
+      "desc": "",
+      "dlg": "You... cannot pass..."
+    },
+    {
+      "id": "85SV-082",
+      "desc": "",
+      "dlg": "My lady, no...! You... damned beasts...!"
+    },
+    {
+      "id": "85SV-001",
+      "desc": "사화정 스테이지 시작시 (개전)",
+      "dlg": "Hah! This won't go down like it did the last time!"
+    },
+    {
+      "id": "85SV-002",
+      "desc": "사화정 전투 종료 (가시춘 승리)",
+      "dlg": "Dammit... Just like the last time..."
+    },
+    {
+      "id": "85SV-003",
+      "desc": "사화정 전투 종료 (사화정 승리)",
+      "dlg": "Ha, and here I thought you'd actually changed. I was mistaken."
+    },
+    {
+      "id": "85SV-004",
+      "desc": "사사정 2턴 시작시",
+      "dlg": "Let's see how long you'll manage to hold your silence!"
+    },
+    {
+      "id": "85SV-005",
+      "desc": "사사정 전투 종료 (가시춘 승리)",
+      "dlg": "Mother... Father... I've failed you..."
+    },
+    {
+      "id": "85SV-006",
+      "desc": "사사정 전투 종료 (사사정 승리)",
+      "dlg": "Have you nothing else to rely on but your eloquence? To think that <i>you</i>'re the Hierarch of Hongyuan..."
+    },
+    {
+      "id": "85SV-007",
+      "desc": "왕청산 스테이지 시작시 (개전)",
+      "dlg": "Then show me if you've got what it takes. Or are you all bark?"
+    },
+    {
+      "id": "85SV-008",
+      "desc": "왕청산 전투 종료 (가시춘 승리)",
+      "dlg": "Hngh... Not yet..."
+    },
+    {
+      "id": "85SV-009",
+      "desc": "왕청산 전투 종료 (왕청산 승리)",
+      "dlg": "All bark, I see."
+    },
+    {
+      "id": "85SV-010",
+      "desc": "설반 3턴 시작시",
+      "dlg": "Is this really everything you've got?"
+    },
+    {
+      "id": "85SV-011",
+      "desc": "설반 전투 종료 (가시춘 승리)",
+      "dlg": "You're going to call it here? But we're both alive!"
+    },
+    {
+      "id": "85SV-012",
+      "desc": "설반 전투 종료 (설반 승리)",
+      "dlg": "Is this all you've got? This is what I'd screwed my head back on for, huh?"
+    },
+    {
+      "id": "battle_s2_11018_1_5",
+      "desc": "",
+      "dlg": "Pijcie od brzasku do zmierzchu."
+    },
+    {
+      "id": "battle_s3_11018_1_1_4",
+      "desc": "",
+      "dlg": "Zobaczyłeś może coś ciekawego?"
+    },
+    {
+      "id": "battle_s3_11018_1_2_4",
+      "desc": "",
+      "dlg": "Do dna! Ten toast dedykuje tobie!"
+    },
+    {
+      "id": "battle_special_11018_1_1_2",
+      "desc": "",
+      "dlg": "Bezdźwięczność."
+    },
+    {
+      "id": "battle_special_11018_1_1_3",
+      "desc": "",
+      "dlg": "Bezforemność."
+    },
+    {
+      "id": "battle_special_11018_1_1_4",
+      "desc": "",
+      "dlg": "Let yourself be revealed in emptiness of mind."
+    },
+    {
+      "id": "battle_special_11018_1_2_2",
+      "desc": "wtf, niemiłe",
+      "dlg": "Nie zostaw echa."
+    },
+    {
+      "id": "battle_special_11018_1_2_3",
+      "desc": "",
+      "dlg": "Odłam się od formy."
+    },
+    {
+      "id": "battle_special_11018_1_2_4",
+      "desc": "",
+      "dlg": "Opróżnij swój umysł.\nA ja... Już cię przeciąłem."
+    },
+    {
+      "id": "battle_special_11018_2_1",
+      "desc": "",
+      "dlg": "Oooh..."
+    },
+    {
+      "id": "battle_special_11018_2_2",
+      "desc": "",
+      "dlg": "Fii-uuu..."
+    },
+    {
+      "id": "battle_special_11018_2_3",
+      "desc": "",
+      "dlg": "Fiuu..."
+    },
+    {
+      "id": "battle_s3_10516_1",
+      "desc": "3번 스킬(죄) 사용",
+      "dlg": "Careless."
+    },
+    {
+      "id": "battle_special_10516_1",
+      "desc": "3-2스킬 사용",
+      "dlg": "You misjudged both the distance and the angle. Death is your only option."
     }
   ]
 }
