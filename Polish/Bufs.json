@@ -792,9 +792,9 @@
     },
     {
       "id": "ScarletTakeDamageDown",
-      "name": "Ochrona przed Rządzą",
-      "desc": "-{0}0% obrażeń otrzymywanych od zdolności Rządzy w tej turze. (Maks 100%)",
-      "summary": "-{0}0% otrzymywanych obrażeń od Rządzy"
+      "name": "Ochrona przed Żądzą",
+      "desc": "-{0}0% obrażeń otrzymywanych od zdolności Żądzy w tej turze. (Maks 100%)",
+      "summary": "-{0}0% otrzymywanych obrażeń od Żądzy"
     },
     {
       "id": "AmberTakeDamageDown",
@@ -852,9 +852,9 @@
     },
     {
       "id": "ScarletTakeDamageUp",
-      "name": "Kruchość przed Rządzą",
-      "desc": "+{0}0% obrażeń otrzymywanych od zdolności Rządzy w tej turze. (Maks 100%)",
-      "summary": "+{0}0% obrażeń otrzymywanych od Rządzy"
+      "name": "Kruchość przed Żądzą",
+      "desc": "+{0}0% obrażeń otrzymywanych od zdolności Żądzy w tej turze. (Maks 100%)",
+      "summary": "+{0}0% obrażeń otrzymywanych od Żądzy"
     },
     {
       "id": "AmberTakeDamageUp",
@@ -1771,9 +1771,9 @@
     },
     {
       "id": "ScarletResultUp",
-      "name": "Większa Moc Rządzy",
-      "desc": "Zdolności Rządzy mają +{0} Ostatecznej Mocy w tej turze.",
-      "summary": "+{0} Ostatecznej mocy Zdolności Rządzy"
+      "name": "Większa Moc Żądzy",
+      "desc": "Zdolności Żądzy mają +{0} Ostatecznej Mocy w tej turze.",
+      "summary": "+{0} Ostatecznej mocy Zdolności Żądzy"
     },
     {
       "id": "AzureResultUp",
@@ -1807,9 +1807,9 @@
     },
     {
       "id": "ScarletResultDown",
-      "name": "Mniejsza Moc Rządzy",
-      "desc": "Zdolności Rządzy mają -{0} Ostatecznej Mocy w tej turze.",
-      "summary": "-{0} Ostatecznej mocy Zdolności Rządzy"
+      "name": "Mniejsza Moc Żądzy",
+      "desc": "Zdolności Żądzy mają -{0} Ostatecznej Mocy w tej turze.",
+      "summary": "-{0} Ostatecznej mocy Zdolności Żądzy"
     },
     {
       "id": "ShamrockResultDown",
@@ -1939,7 +1939,7 @@
     {
       "id": "ShieldManagerCryingToad",
       "name": "Łzawy Bąbel",
-      "desc": "- Ten efekt liczy się jako 'Zarządzanie Tarczą'.\n- Koniec Tury: Zmniejsz Ilość o 1\n- Ta jednostka nie traci Tarczy na Końcu Tury tak długo, jak ma na sobie efekt Łzawego Bąbla (chyba, że zostanie wyczerpana przez inne źródła)\n- Jeśli tarcza nadana z Łzawego Bąbla pęknie, nałóż na atakującego 4 Siły/Ilości Zrozpaczenia. (Ile z tej wartości '4' będzie Siłą, a ile Ilością jest określane losowo)\n- Ta jednostka może zbierać więcej tarczy używając tego efektu. Jednak tak długo, jak Łzawy Bąbel działa, wartość Tarczy nie może przekroczyć 60% Maks PŻ tej jednostki.",
+      "desc": "- Ten efekt liczy się jako 'ZaŻądzanie Tarczą'.\n- Koniec Tury: Zmniejsz Ilość o 1\n- Ta jednostka nie traci Tarczy na Końcu Tury tak długo, jak ma na sobie efekt Łzawego Bąbla (chyba, że zostanie wyczerpana przez inne źródła)\n- Jeśli tarcza nadana z Łzawego Bąbla pęknie, nałóż na atakującego 4 Siły/Ilości Zrozpaczenia. (Ile z tej wartości '4' będzie Siłą, a ile Ilością jest określane losowo)\n- Ta jednostka może zbierać więcej tarczy używając tego efektu. Jednak tak długo, jak Łzawy Bąbel działa, wartość Tarczy nie może przekroczyć 60% Maks PŻ tej jednostki.",
       "summary": ""
     },
     {
@@ -2604,8 +2604,8 @@
     },
     {
       "id": "FireBulletPropellant",
-      "name": "Amunicja z Paliwem Zapalnym",
-      "desc": "- Maks Pojemność: 15\n- Specjalna Amunicja\n- Używana przez Zdolności\n- Liczy się jako \"Amunicja\"",
+      "name": "Nabój z Paliwem Zapalnym",
+      "desc": "- Maks Pojemność: 15\n- Specjalna\n- Używana przez Zdolności\n- Liczy się jako \"Amunicja\"",
       "summary": "",
       "undefined": "-"
     },
@@ -2654,7 +2654,7 @@
     {
       "id": "RoseThorn",
       "name": "Żarłoczny Cierń (貪食棘)",
-      "desc": "Maks Wartość: 9\n\nKoniec Tury: przyznaje Ilość Krwawienia równą Rezonansowi Rządzy, po czym zmniejsza ilość Żarłocznego Ciernia (貪食棘) o 1. (maks przyznanej Ilości Krwawienia: 5)\n\nKiedy ta jednostka ma na sobie ten efekt, jeśli zyska Siłę Krwawienia ponad 99, zwiększa Krwawą Ucztę o nadwyżkę Siły Krwawienia, po czym przyznaje Mniejszy Poziom Obrony równy zwiększeniu Krwawej Uczty na początku następnej tury (maks przyznanych Mniejszych Poziomów Obrony: 5)",
+      "desc": "Maks Wartość: 9\n\nKoniec Tury: przyznaje Ilość Krwawienia równą Rezonansowi Żądzy, po czym zmniejsza ilość Żarłocznego Ciernia (貪食棘) o 1. (maks przyznanej Ilości Krwawienia: 5)\n\nKiedy ta jednostka ma na sobie ten efekt, jeśli zyska Siłę Krwawienia ponad 99, zwiększa Krwawą Ucztę o nadwyżkę Siły Krwawienia, po czym przyznaje Mniejszy Poziom Obrony równy zwiększeniu Krwawej Uczty na początku następnej tury (maks przyznanych Mniejszych Poziomów Obrony: 5)",
       "summary": "",
       "undefined": "-"
     },
@@ -2816,7 +2816,7 @@
     {
       "id": "VibrationBleeding",
       "name": "Drżenie - Krwotok",
-      "desc": "- Przy aktywacji Impulsu Drżeń, zadaje Obrażenia od Rządzy równe (suma Siły Drżenia i Siły Krwawienia / 2) i zmniejsza Ilość Krwawienia o 1\n- Po zostaniu trafionym atakiem aktywującym Impuls Drżeń, podnieś Próg Zachwiania o {0}.\n- Koniec Tury: Ilość spada o 1\n(Reaguje na efekty zwiększające i zmniejszające Siłę/Ilość Drżeń tak samo jak zwykłe Drżenie)",
+      "desc": "- Przy aktywacji Impulsu Drżeń, zadaje Obrażenia od Żądzy równe (suma Siły Drżenia i Siły Krwawienia / 2) i zmniejsza Ilość Krwawienia o 1\n- Po zostaniu trafionym atakiem aktywującym Impuls Drżeń, podnieś Próg Zachwiania o {0}.\n- Koniec Tury: Ilość spada o 1\n(Reaguje na efekty zwiększające i zmniejszające Siłę/Ilość Drżeń tak samo jak zwykłe Drżenie)",
       "summary": "",
       "undefined": "-"
     },
@@ -2903,7 +2903,7 @@
     {
       "id": "BloodArmorMeursault",
       "name": "Zbroja z Utwardzonej Krwi",
-      "desc": "- Maks Wartość: 5\n- Jeśli ta jednosttka nie jest przy maks PŻ: po użyciu Zdolności Atakującej, leczy się o 10% zadanych obrażeń PŻ (raz na turę; maks 40)\n- Po ataku: jeśli ta jednostka zadała obrażenia PŻ, Wartość spada o 1 (raz na turę)\n• Jeśli został aktywowany Rezon. Rządzy, zmniejsza leczenie PŻ o połowę, ale nie zużywa Wartości Zbroji z Utwardzonej Krwi",
+      "desc": "- Maks Wartość: 5\n- Jeśli ta jednosttka nie jest przy maks PŻ: po użyciu Zdolności Atakującej, leczy się o 10% zadanych obrażeń PŻ (raz na turę; maks 40)\n- Po ataku: jeśli ta jednostka zadała obrażenia PŻ, Wartość spada o 1 (raz na turę)\n• Jeśli został aktywowany Rezon. Żądzy, zmniejsza leczenie PŻ o połowę, ale nie zużywa Wartości Zbroji z Utwardzonej Krwi",
       "undefined": "-"
     },
     {
@@ -2916,7 +2916,7 @@
     {
       "id": "ParadeConcentration",
       "name": "Parada La Mancha",
-      "desc": "- Maks Wartość: 4\n- +10% obrażeń otrzymywanych od Zdolności Rządzy\n• Jeśli atakujący jest Tożsamością z <La Manchalandu>, +20% otrzymywanych obrażeń, bez względu na Grzech Zdolności\n• Przy maks Wartości, -20% obrażeń zadawanych Tożsamościom z <La Manchaland>\n- Wartość spada o 1 albo kiedy ta jednostka zaatakuje Zdolnością, albo kiedy ona zostanie zaatakowana Zdolnością",
+      "desc": "- Maks Wartość: 4\n- +10% obrażeń otrzymywanych od Zdolności Żądzy\n• Jeśli atakujący jest Tożsamością z <La Manchalandu>, +20% otrzymywanych obrażeń, bez względu na Grzech Zdolności\n• Przy maks Wartości, -20% obrażeń zadawanych Tożsamościom z <La Manchaland>\n- Wartość spada o 1 albo kiedy ta jednostka zaatakuje Zdolnością, albo kiedy ona zostanie zaatakowana Zdolnością",
       "summary": "Tożsamości z <La Manczalandu> otrzymują mniej obrażeń",
       "undefined": "-"
     },
@@ -3194,7 +3194,7 @@
     },
     {
       "id": "IndexPrescriptYi_0",
-      "name": "Nakaz: [Urządzenie] I",
+      "name": "Nakaz: [UŻądzenie] I",
       "desc": "Użyj Zdolności oznaczonej Znakiem Nakazu lub traf cel oznaczoną Zdolnością.\n\n- Początek Tury: Przyznaje ten efekt, jeśli ta jednostka nie ma Odblokowania\n- Maksymalna wartość Łaski Nakazu dozwolona na tym poziomie Nakazu: 3",
       "summary": "",
       "undefined": "-",
@@ -3202,7 +3202,7 @@
     },
     {
       "id": "IndexPrescriptYi_1",
-      "name": "Nakaz: [Urządzenie] II",
+      "name": "Nakaz: [UŻądzenie] II",
       "desc": "Traf cel Zdolnością oznaczoną Znakiem Nakazu.\n\n- Początek Tury: Przyznaje ten efekt, jeśli ta jednostka ma Odblokowanie - I\n- Maksymalna wartość Łaski Nakazu dozwolona na tym poziomie Nakazu: 6",
       "summary": "",
       "undefined": "-",
@@ -3210,7 +3210,7 @@
     },
     {
       "id": "IndexPrescriptYi_2",
-      "name": "Nakaz: [Urządzenie] III",
+      "name": "Nakaz: [UŻądzenie] III",
       "desc": "Zdobądź Prokuraturę [Hermes]. Powtażaj ten Nakaz, aż Prokuratura [Hermes] osiągnie 9 Wartości\n\n- Początek Tury: Przyznaje ten efekt, jeśli ta jednostka ma Odblokowanie - II\n- Maksymalna wartość Łaski Nakazu dozwolona na tym poziomie Nakazu: 9",
       "summary": "",
       "undefined": "-",
@@ -3218,7 +3218,7 @@
     },
     {
       "id": "IndexPrescriptYi_3",
-      "name": "Nakaz: [Urządzenie] IV",
+      "name": "Nakaz: [UŻądzenie] IV",
       "desc": "Wyeliminuj wszystkie cele zanim przyjdzie następny Nakaz.\n\n- Początek Tury: Przyznaje ten efekt, jeśli ta jednostka ma Odblokowanie - III",
       "summary": "",
       "undefined": "-",
@@ -3961,7 +3961,7 @@
     },
     {
       "id": "RunSinclair",
-      "name": "Urządzenie Ucieczkowe",
+      "name": "UŻądzenie Ucieczkowe",
       "desc": "- Kiedy ta jednostka otrzyma obrażenia, które sprowadziłyby jej PŻ do 10, PŻ tej jednostki nie sadają poniżej 10 podczas tej tury\n- Koniec Tury po aktywacji powyższego efektu: Wyjdź ze stanu Zachwiania i Wycofaj się z walki (nie działa na wymuszone Zachwianie; to nie liczy się jako śmierć; w Potyczkach, w których nie można się Wycofać, efekt Wycofania nie aktywuje się, a efekt wygasa na końcu tury)\n  · W walkach Szeregowych, Żetony Zdolności tej jednostki są przekazane jednostce, która wchodzi na jej miejsce, a ona sama zostaje przeniesiona na ostatnie miejsce w Kolejności Wdrożenia jednostek rezerwowych (Jeśli nie ma już jednostek rezerwowych, z którymi ta mogłaby zamienić się miejscami, zamiast tego całkiem ucieka z walki. Wracając do walki, ta jednostka ustawia się w tej samej pozycji wdrożenia, na której była)\n  · Powracając do walki, SP i PŻ pozostają takie same, jak podczas odwrotu, a wszelkie efekty na sobie zostają usunięte, z kilkoma wyjątkami (jeśl SP tej jednostki wynosiło 0 w chwili wycofania, zamiast tego zostaje ustawione na 0)",
       "summary": "",
       "undefined": "-",
