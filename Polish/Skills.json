@@ -1298,7 +1298,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Złapaine Oddechu",
+          "name": "Złapanie Oddechu",
           "desc": "",
           "coinlist": [
             {
@@ -1312,7 +1312,7 @@
         },
         {
           "level": 2,
-          "name": "Złapaine Oddechu",
+          "name": "Złapanie Oddechu",
           "desc": "",
           "coinlist": [
             {
@@ -1326,7 +1326,7 @@
         },
         {
           "level": 4,
-          "name": "Złapaine Oddechu",
+          "name": "Złapanie Oddechu",
           "desc": "[WhenUse] Zyskaj 2 <sprite name=\"Agility\"><color=#ffc700><u><link=\"Agility\">Pośpiechu</link></u></color> na początku następnej tury<style=\"highlight\"></style>",
           "coinlist": [
             {
@@ -2588,7 +2588,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttackHead] Nałóż 2 <sprite name=\"Reduction\"><color=#e30000><u><link=\"Reduction\">Mniejszej Mocy Ataku</link></u></color<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttackHead] Nałóż 2 <sprite name=\"Reduction\"><color=#e30000><u><link=\"Reduction\">Mniejszej Mocy Ataku</link></u></color><style=\"highlight\"></style>"
                 }
               ]
             }
@@ -2603,7 +2603,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttackHead] Nałóż 2 <sprite name=\"Reduction\"><color=#e30000><u><link=\"Reduction\">Mniejszej Mocy Ataku</link></u></color<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttackHead] Nałóż 2 <sprite name=\"Reduction\"><color=#e30000><u><link=\"Reduction\">Mniejszej Mocy Ataku</link></u></color><style=\"highlight\"></style>"
                 },
                 {
                   "desc": "[OnSucceedAttack] Nałóż 2 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Zrozpaczenia</link></u></color><style=\"highlight\"></style>"
@@ -2841,14 +2841,14 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttackHead] Obrażenia +2<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttackHead] +2 Obrażenia<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttackHead] Obrażenia +2<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttackHead] +2 Obrażenia<style=\"highlight\"></style>"
                 }
               ]
             },
@@ -2863,21 +2863,24 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttackHead] Obrażenia +3<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttackHead] +3 Obrażenia<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttackHead] Obrażenia +3<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttackHead] +3 Obrażenia<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttackHead] Jeśli cel ma mniej niż 25% PŻ, użyj tej Monety ponownie.\nOrzeł: +50% Obrażeń dla tej Monety<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttackHead] Jeśli cel ma mniej niż 25% PŻ, użyj tej Monety ponownie"
+                },
+                {
+                  "desc": "[OnSucceedAttackHead] +50% Obrażeń dla tej Monety<style=\"highlight\"></style>"
                 },
                 {
                   "desc": "[ReUseOnSucceedAttackHead] +50% Obrażeń dla tej Monety<style=\"highlight\"></style>"
@@ -2894,24 +2897,27 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttackHead] Obrażenia +3<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttackHead] +3 Obrażenia<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttackHead] Obrażenia +3<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttackHead] +3 Obrażenia<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttackHead] Jeśli cel ma mniej niż 25% PŻ, użyj tej Monety ponownie.\nOrzeł: +50% Obrażeń dla tej Monety<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttackHead] Jeśli cel ma mniej niż 25% PŻ, użyj tej Monety ponownie"
                 },
                 {
-                  "desc": "[ReUseOnSucceedAttackHead] +50% Obrażeń dla tej Monety<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttackHead] +50% Obrażeń dla tej Monety"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttackHead] +50% Obrażeń dla tej Monety"
                 }
               ]
             }
@@ -2925,12 +2931,12 @@
         {
           "level": 3,
           "name": "Rozszarpanie",
-          "desc": "[EnemyKill] Użyj tej Zdolności jeszcze 1 raz<style=\"highlight\"></style>",
+          "desc": "[EnemyKill] Użyj tej Zdolności jeszcze raz<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttackHead] Obrażenia +7<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttackHead] +7 Obrażeń<style=\"highlight\"></style>"
                 },
                 {
                   "desc": "[ReUseOnSucceedAttackHead] +100% Obrażeń dla tej Monety<style=\"highlight\"></style>"
@@ -2942,12 +2948,12 @@
         {
           "level": 4,
           "name": "Rozszarpanie",
-          "desc": "[EnemyKill] Użyj tej Zdolności jeszcze 1 raz<style=\"highlight\"></style>",
+          "desc": "[EnemyKill] Użyj tej Zdolności jeszcze raz<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttackHead] Obrażenia +7<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttackHead] +7 Obrażeń<style=\"highlight\"></style>"
                 },
                 {
                   "desc": "[ReUseOnSucceedAttackHead] +100% Obrażeń dla tej Monety<style=\"highlight\"></style>"
@@ -3916,7 +3922,7 @@
       "levelList": [
         {
           "level": 3,
-          "name": "Złapaine Oddechu",
+          "name": "Złapanie Oddechu",
           "desc": "",
           "keywords": [],
           "coinlist": [
@@ -3938,7 +3944,7 @@
         },
         {
           "level": 4,
-          "name": "Złapaine Oddechu",
+          "name": "Złapanie Oddechu",
           "desc": "Mając 5+ Ilości <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color>, +50% Obrażeń Krytycznych<style=\"highlight\"></style>",
           "keywords": [],
           "coinlist": [
@@ -4024,7 +4030,7 @@
         {
           "level": 4,
           "name": "Pchnięcie",
-          "desc": "[WhenUse] Przyznaj temu Żetonowi Ataku +4 [Aggro] na początku następnej tury\nJeśli cel ma 8+ <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color>, Moc Zdolnosci +2<style=\"highlight\"></style>",
+          "desc": "[WhenUse] Przyznaj temu Żetonowi Umiejętności +4 [Aggro] na początku następnej tury\nJeśli cel ma 8+ <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color>, Moc Zdolnosci +2<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -4076,7 +4082,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Nałóż 1 <sprite name=\"Reduction\"><color=#e30000><u><link=\"Reduction\">Mniejszą Moc Ataku</link></u></color<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż 1 <sprite name=\"Reduction\"><color=#e30000><u><link=\"Reduction\">Mniejszą Moc Ataku</link></u></color><style=\"highlight\"></style>"
                 }
               ]
             },
@@ -4187,7 +4193,7 @@
         {
           "level": 4,
           "name": "Garda",
-          "desc": "[WhenUse] Przyznaj temu Żetonowi Ataku +4 [Aggro] na początku następnej tury\nMając 0 <sprite name=\"Bullet\"><color=#9f6a3a><u><link=\"Bullet\">Naboi</link></u></color>, zyskaj 2 dodatkowe [Aggro]<style=\"highlight\"></style>",
+          "desc": "[WhenUse] Przyznaj temu Żetonowi Umiejętności +4 [Aggro] na początku następnej tury\nPo wypstrykaniu się z <sprite name=\"Bullet\"><color=#9f6a3a><u><link=\"Bullet\">Naboi</link></u></color>, umiejętność ta przyznaje 2 dodatkowe [Aggro]<style=\"highlight\"></style>",
           "coinlist": [
             {}
           ]
@@ -5153,7 +5159,7 @@
         {
           "level": 4,
           "name": "Unieszkodliwienie",
-          "desc": "[WhenUse] Przyznaj temu Żetonowi Ataku +4 [Aggro] na początku następnej tury\n[DefeatDuel] Nałóż 6 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style>",
+          "desc": "[WhenUse] Przyznaj temu Żetonowi Umiejętności +4 [Aggro] na początku następnej tury\n[DefeatDuel] Nałóż 6 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style>",
           "coinlist": [
             {},
             {
@@ -5226,7 +5232,7 @@
         {
           "level": 4,
           "name": "Garda",
-          "desc": "[WhenUse] Przyznaj temu Żetonowi Ataku +4 [Aggro] na początku następnej tury<style=\"highlight\"></style>",
+          "desc": "[WhenUse] Przyznaj temu Żetonowi Umiejętności +4 [Aggro] na początku następnej tury<style=\"highlight\"></style>",
           "coinlist": [
             {}
           ]
@@ -5845,7 +5851,7 @@
                   "desc": "[OnSucceedAttack] Nałóż 5 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Zrozpaczenia</link></u></color><style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Nałóż 2 <sprite name=\"Reduction\"><color=#e30000><u><link=\"Reduction\">Mniejszej Mocy Ataku</link></u></color<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż 2 <sprite name=\"Reduction\"><color=#e30000><u><link=\"Reduction\">Mniejszej Mocy Ataku</link></u></color><style=\"highlight\"></style>"
                 }
               ]
             }
@@ -5862,7 +5868,7 @@
                   "desc": "[OnSucceedAttack] Nałóż 5 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Zrozpaczenia</link></u></color><style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Nałóż 2 <sprite name=\"Reduction\"><color=#e30000><u><link=\"Reduction\">Mniejszej Mocy Ataku</link></u></color<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż 2 <sprite name=\"Reduction\"><color=#e30000><u><link=\"Reduction\">Mniejszej Mocy Ataku</link></u></color><style=\"highlight\"></style>"
                 },
                 {
                   "desc": "[OnSucceedAttackHead] Nałóż 4 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Zrozpaczenia</link></u></color><style=\"highlight\"></style>"
@@ -6096,7 +6102,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": " Blitzkrieg",
+          "name": "Blitzkrieg",
           "desc": "",
           "coinlist": [
             {},
@@ -6112,7 +6118,7 @@
         },
         {
           "level": 2,
-          "name": " Blitzkrieg",
+          "name": "Blitzkrieg",
           "desc": "",
           "coinlist": [
             {
@@ -6143,7 +6149,7 @@
         },
         {
           "level": 4,
-          "name": " Blitzkrieg",
+          "name": "Blitzkrieg",
           "desc": "Jeśli cel ma 6+ <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Podpalenia</link></u></color>, +1 Mocy Monet<style=\"highlight\"></style>",
           "coinlist": [
             {
@@ -6179,7 +6185,7 @@
       "levelList": [
         {
           "level": 3,
-          "name": " Udoskonalone Uderzenie Dłonią",
+          "name": "Udoskonalone Uderzenie Dłonią",
           "desc": "",
           "coinlist": [
             {
@@ -6214,7 +6220,7 @@
         },
         {
           "level": 4,
-          "name": " Udoskonalone Uderzenie Dłonią",
+          "name": "Udoskonalone Uderzenie Dłonią",
           "desc": "Jeśli cel ma 6+ <sprite name=\"Combustion\"><color=#e30000><u><link=\"Combustion\">Podpalenia</link></u></color>, zadaj +10% obrażeń<style=\"highlight\"></style>",
           "coinlist": [
             {
@@ -6531,7 +6537,7 @@
         {
           "level": 4,
           "name": "Wbicie",
-          "desc": "[WhenUse] Przyznaj temu Żetonowi Ataku +4 [Aggro] na początku następnej tury\nMając mniej niż 50% PŻ, +2 Mocy Monet<style=\"highlight\"></style>",
+          "desc": "[WhenUse] Przyznaj temu Żetonowi Umiejętności +4 [Aggro] na początku następnej tury\nMając mniej niż 50% PŻ, +2 Mocy Monet<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -6816,7 +6822,7 @@
         {
           "level": 3,
           "name": "Żelazna Zemsta",
-          "desc": "+15% Obrażenń gdy ta jednostka jest <sprite name=\"Assemble\"><color=#ffc700><u><link=\"Assemble\">Fanatyczna</link></u></color><style=\"highlight\"></style>",
+          "desc": "+15% Obrażeń gdy ta jednostka jest <sprite name=\"Assemble\"><color=#ffc700><u><link=\"Assemble\">Fanatyczna</link></u></color><style=\"highlight\"></style>",
           "coinlist": [
             {},
             {},
@@ -9612,7 +9618,7 @@
         {
           "level": 4,
           "name": "Jest Ciężkie...!",
-          "desc": "[WhenUse] Przyznaj temu Żetonowi Ataku +4 [Aggro] na początku następnej tury\n[DefeatDuel] Nałóż 2 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color> i 2 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Pęknięcia</link></u></color><style=\"highlight\"></style>",
+          "desc": "[WhenUse] Przyznaj temu Żetonowi Umiejętności +4 [Aggro] na początku następnej tury\n[DefeatDuel] Nałóż 2 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color> i 2 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Pęknięcia</link></u></color><style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -9676,7 +9682,7 @@
         {
           "level": 4,
           "name": "Jest Lepkie...!",
-          "desc": "[WhenUse] Przyznaj temu Żetonowi Ataku +4 [Aggro] na początku następnej tury\n[DefeatDuel] Nałóż 3 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color> i 3 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Pęknięcia</link></u></color><style=\"highlight\"></style>",
+          "desc": "[WhenUse] Przyznaj temu Żetonowi Umiejętności +4 [Aggro] na początku następnej tury\n[DefeatDuel] Nałóż 3 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color> i 3 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Pęknięcia</link></u></color><style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -9716,7 +9722,7 @@
         {
           "level": 4,
           "name": "I do tego Żrące!",
-          "desc": "[WhenUse] Przyznaj temu Żetonowi Ataku +4 [Aggro] na początku następnej tury\n[DefeatDuel] Nałóż 5 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color> i 5 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Pęknięcia</link></u></color><style=\"highlight\"></style>",
+          "desc": "[WhenUse] Przyznaj temu Żetonowi Umiejętności +4 [Aggro] na początku następnej tury\n[DefeatDuel] Nałóż 5 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color> i 5 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Pęknięcia</link></u></color><style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -9743,7 +9749,7 @@
         {
           "level": 4,
           "name": "Garda",
-          "desc": "[WhenUse] Przyznaj temu Żetonowi Ataku +4 [Aggro] na początku następnej tury<style=\"highlight\"></style>",
+          "desc": "[WhenUse] Przyznaj temu Żetonowi Umiejętności +4 [Aggro] na początku następnej tury<style=\"highlight\"></style>",
           "coinlist": [
             {}
           ]
@@ -9772,7 +9778,7 @@
         {
           "level": 4,
           "name": "Powstrzymać Intruza",
-          "desc": "Jeśli cel ma 5+ <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Pęknięcia</link></u></color>, +3 Mocy Monet\n[WhenUse] Przyznaj temu Żetonowi Ataku +5 [Aggro] na początku następnej tury<style=\"highlight\"></style>",
+          "desc": "Jeśli cel ma 5+ <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Pęknięcia</link></u></color>, +3 Mocy Monet\n[WhenUse] Przyznaj temu Żetonowi Umiejętności +5 [Aggro] na początku następnej tury<style=\"highlight\"></style>",
           "coinlist": [
             {}
           ]
@@ -9827,7 +9833,7 @@
         {
           "level": 4,
           "name": "Ostrze Rozkładu",
-          "desc": "[WhenUse] Przyznaj temu Żetonowi Ataku +5 [Aggro] na początku następnej tury<style=\"highlight\"></style>",
+          "desc": "[WhenUse] Przyznaj temu Żetonowi Umiejętności +5 [Aggro] na początku następnej tury<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -9908,7 +9914,7 @@
         {
           "level": 4,
           "name": "Wstrzyknięcie Ampułki",
-          "desc": "[WhenUse] Zyskaj 1 <sprite name=\"KCorpSerum\"><color=#9f6a3a><u><link=\"KCorpSerum\">Ampułkę K Corpu</link></u></color> na początku następnej tury\n[WhenUse] Przyznaj temu Żetonowi Ataku +5 [Aggro] na początku następnej tury<style=\"highlight\"></style>",
+          "desc": "[WhenUse] Zyskaj 1 <sprite name=\"KCorpSerum\"><color=#9f6a3a><u><link=\"KCorpSerum\">Ampułkę K Corpu</link></u></color> na początku następnej tury\n[WhenUse] Przyznaj temu Żetonowi Umiejętności +5 [Aggro] na początku następnej tury<style=\"highlight\"></style>",
           "coinlist": [
             {}
           ]
@@ -10658,7 +10664,7 @@
         {
           "level": 4,
           "name": "Ostrożne Zatrzymanie",
-          "desc": "[WhenUse] Przyznaj temu Żetonowi Ataku +2 [Aggro] na początku następnej tury\n[DefeatDuel] Zyskaj +2 Ilości <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color><style=\"highlight\"></style>",
+          "desc": "[WhenUse] Przyznaj temu Żetonowi Umiejętności +2 [Aggro] na początku następnej tury\n[DefeatDuel] Zyskaj +2 Ilości <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color><style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -10707,7 +10713,7 @@
         {
           "level": 4,
           "name": "Skupiona Obrona",
-          "desc": "[WhenUse] Mając 15+ Tarczy, zyskaj +2 Ilości <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color>\n[WhenUse] Przyznaj temu Żetonowi Ataku +4 [Aggro] na początku następnej tury\n[WhenUse] Zyskaj +2 Ilości <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color><style=\"highlight\"></style>",
+          "desc": "[WhenUse] Mając 15+ Tarczy, zyskaj +2 Ilości <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color>\n[WhenUse] Przyznaj temu Żetonowi Umiejętności +4 [Aggro] na początku następnej tury\n[WhenUse] Zyskaj +2 Ilości <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color><style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -10783,7 +10789,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[WhenUse] Przyznaj temu Żetonowi Ataku +5 [Aggro] na początku następnej tury<style=\"highlight\"></style>"
+                  "desc": "[WhenUse] Przyznaj temu Żetonowi Umiejętności +5 [Aggro] na początku następnej tury<style=\"highlight\"></style>"
                 }
               ]
             }
