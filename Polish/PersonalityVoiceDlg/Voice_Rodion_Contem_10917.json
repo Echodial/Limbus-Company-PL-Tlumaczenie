@@ -58,42 +58,42 @@
       {
           "id": "formation_10917_1",
           "desc": "Deployment",
-          "dlg": "I can see the desire to go <i>snip-snip!</i> in your eyes. Why don't you tell me what you'd like to put the scissors to?"
+          "dlg": "Widzę tą chęć, aby zrobić <i>rach-ciach!</i> w waszych oczach. Powiecie mi, co konkretnego chcecie odciąć tymi nożycami?"
       },
       {
           "id": "battleentry_10917_1",
           "desc": "Stage Entry",
-          "dlg": "Are you prepared to be snipped away?"
+          "dlg": "Czy jesteście gotowi zostać odcięci?"
       },
       {
           "id": "battle_select_10917_1",
           "desc": "Viewed in Battle",
-          "dlg": "... Which patch of fabric should I lay over that one to make the stitching easier?"
+          "dlg": "... Jaką łątkę powinnam nałożyć na tą tkaninę, żeby łatwiej potem było ją szyć?"
       },
       {
           "id": "battle_endcommand_10917_1",
           "desc": "Commencing Attack",
-          "dlg": "From thread to needle."
+          "dlg": "Od nici do igły."
       },
       {
           "id": "battle_enemy_break_10917_1",
           "desc": "Enemy Stagger",
-          "dlg": "Cut away along the grain..."
+          "dlg": "Tnij zgodnie z fakturą..."
       },
       {
           "id": "battle_break_10917_1",
           "desc": "Staggered",
-          "dlg": "... Life hanging by a thread."
+          "dlg": "... życie wiszące na nici."
       },
       {
           "id": "battle_kill_10917_1",
           "desc": "Enemy Killed",
-          "dlg": "... to finish the seam."
+          "dlg": "... aby ukończyć szew."
       },
       {
           "id": "battle_dead_10917_1",
           "desc": "Death",
-          "dlg": "So it's all coming apart now... every last thread..."
+          "dlg": "A więc tak wszystko się rozwiązuje... co do ostatniej nitki..."
       },
       {
           "id": "choice_success_p_10917_2",
@@ -108,7 +108,7 @@
       {
           "id": "battle_clear_10917_1",
           "desc": "Victory Cry",
-          "dlg": "You went quietly without much fuss. I suppose you really were prepared to be snipped away, hmm?\nAs for the pieces you've left behind... Hmm, sure. I'll stitch them together nice and neat.\nThe Noirs ought to love this."
+          "dlg": "Poszło łatwiej niż myślałam. Widocznie zaakceptowaliście to, że zostaniecie odcięci, hmm?\nAle co zrobić z materiałem, który z was pozyskałam... Hmm, jasne, czemu nie. Zszyje je wszystkie w coś ładnego.\nNoirom na pewno się spodoba."
       },
       {
           "id": "battle_clear_ex_10917_1",
@@ -118,7 +118,7 @@
       {
           "id": "battle_defeat_10917_1",
           "desc": "Defeat Wail",
-          "dlg": "... You're pretty good. Now that you've snipped me away, you've denied the Noirs any possibility of procuring my fabrics again.\nThose eyes of yours have beheld such a fierce pulse... So I'm sure... you'll make good use of whatever remains of me."
+          "dlg": "... Nieźli jesteście. Odcięciem mnie odmówiliście Noirom jakiekolwiek przyszłe możliwości pozyskania moich tkanin.\nA że wasze oczy płoną tak gorliwym ogniem... Nie mam wątpliwości... że dobrze użyjecie materiału, który ze mnie pozyskacie."
       }
   ]
 }
