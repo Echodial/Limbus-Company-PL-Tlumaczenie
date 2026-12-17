@@ -3,7 +3,7 @@
       {
         "id": "get_10816_1",
         "desc": "Identity Acquisition",
-        "dlg": "Have you found an outfit to your liking? *chuckle* Go ahead and see how it feels to the touch. They say you can't appreciate the true value of Rouge fashion until you've laid your fingertips on the material."
+        "dlg": "Czyżbyś znalazło pasujące twoim gustom ubranie? *chichot* Dalej, zobacz jak przyjemny w dotyku jest nasz materiał. Mówią, że trudno naprawde docenić dzieło Le Rouge, aż nie doświadczy się go na własnej skórze."
       },
       {
         "id": "lobby_morning_10816_1",
@@ -58,52 +58,52 @@
       {
         "id": "formation_10816_1",
         "desc": "Deployment",
-        "dlg": "By my own hand, I will fell anything that dares stand in the cherished one's path."
+        "dlg": "Własnoręcznie upewnie się, że wszystko co stanie na drodze mojego ukochanego głosu spadnie na sam dół."
       },
       {
         "id": "battleentry_10816_1",
         "desc": "Stage Entry",
-        "dlg": "If this be my calling...!"
+        "dlg": "Jeśli tym jest moje powołanie...!"
       },
       {
         "id": "battle_select_10816_1",
         "desc": "Viewed in Battle",
-        "dlg": "Hm... Most places'll turn you away if you show up in that getup. Why don't you stop by my shop sometime?"
+        "dlg": "Hm... Wiesz, jakiekolwiek miejsce z klasą pokazało by ci drzwi gdybyś pokazało się w nich w takich łachach.\nMoże zatrzymasz się potem w moim butiku?"
       },
       {
         "id": "battle_endcommand_10816_1",
         "desc": "Commencing Attack",
-        "dlg": "Whisper your Voice to me again!"
+        "dlg": "Błagam, szepcz znów do mnie swym pięknym głosem!"
       },
       {
         "id": "battle_enemy_break_10816_1",
         "desc": "Enemy Stagger",
-        "dlg": "Stupid..."
+        "dlg": "Frajer..."
       },
       {
         "id": "battle_break_10816_1",
         "desc": "Staggered",
-        "dlg": "Nailed down... once again..."
+        "dlg": "Ponownie... przybita..."
       },
       {
         "id": "battle_kill_10816_1",
         "desc": "Enemy Killed",
-        "dlg": "And... to the exit you go!"
+        "dlg": "I... nie wracaj!"
       },
       {
         "id": "battle_dead_10816_1",
         "desc": "Death",
-        "dlg": "Ah... I collapse to the ground again..."
+        "dlg": "Ah... I właśnie tak znowu upadam na ziemię..."
       },
       {
         "id": "choice_success_p_10816_2",
         "desc": "Check Passed",
-        "dlg": "The cherished one's awakening at the Cradle has enabled this success."
+        "dlg": "Ten sukces nie byłby możliwy, gdyby Nasz Ukochany nie przebudził się ze swojej kolebki."
       },
       {
         "id": "choice_fail_n_10816_1",
         "desc": "Check Failed",
-        "dlg": "... My faith isn't so weak as to be shaken by this setback."
+        "dlg": "... Nie pozwole, żeby moja wiara została osłabiona przez tak niekonsekwene niepowodzenie."
       },
       {
         "id": "battle_clear_10816_1",
@@ -118,7 +118,7 @@
       {
         "id": "battle_defeat_10816_1",
         "desc": "Defeat Wail",
-        "dlg": "Arrgh... The Voice, I—the Voice is gone...! Why have you abandoned me?! No, no, no...! I have to... I have to recite the mantra once again. Remember the Voice... remember the Words...!"
+        "dlg": "Arrgh... Ten Głos, Ja—mój ukochany Głos zniknął...! Czy znowu zostałam opuszczona?! Nie, nie, NIE...! Musze tylko... Musze tylko przypomnieć sobie tą mantre. Przypomnieć sobie dźwięk jej Głosu... i jej Słowa...!"
       }
     ]
 }
