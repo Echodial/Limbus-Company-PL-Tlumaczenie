@@ -12,7 +12,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Nałóż +2 Ilości [Vibration]; Nałóż (A-Rezonans Gniewu. /3) dodatkowej Ilości [Vibration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż +2 Ilości <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style>; Nałóż (A-Rezonans Gniewu. /3) dodatkowej Ilości <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
                 },
                 {
                   "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion]<style=\"highlight\"></style>"
@@ -30,10 +30,10 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Nałóż +2 Ilości [Vibration]; Nałóż (A-Rezonans Gniewu. /3) dodatkowej Ilości [Vibration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż +2 Ilości <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style>; Nałóż (A-Rezonans Gniewu. /3) dodatkowej Ilości <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion]\nJeśli cel nie ma Progu Zachwiania przy aktywacji [VibrationExplosion],\nZadaj Obrażenia od Gniewu równe (6 + 2x(A-Rezonans Gniewu.))% podniesienia ostatniego Progu Zachwiania<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion]\nJeśli cel nie ma Progu Zachwiania aktywując [VibrationExplosion],\nzadaj Obrażenia od Gniewu równe (6 + 2x(A-Rezonans Gniewu.))% podniesienia ostatniego Progu Zachwiania<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -43,15 +43,15 @@
           "level": 4,
           "name": "Żal",
           "abName": "Porzucony Morderca",
-          "desc": "[BeforeAttack] Usuń w możliwe do usunięcia negPrzyywne efekty na sobie<style=\"highlight\"></style>",
+          "desc": "[BeforeAttack] Usuń 2 możliwe do usunięcia negatywne efekty na sobie<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Nałóż +3 Ilości [Vibration]; Nałóż (A-Rezonans Gniewu. /3) dodatkowej Ilości [Vibration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż +3 Ilości <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style>; Nałóż (A-Rezonans Gniewu. /3) dodatkowej Ilości <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion]\nJeśli cel nie ma Progu Zachwiania przy aktywacji [VibrationExplosion],\nZadaj Obrażenia od Gniewu równe (12 + 3x(A-Rezonans Gniewu.))% podniesienia ostatniego Progu Zachwiania.<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion]\nJeśli cel nie ma Progu Zachwiania aktywując [VibrationExplosion],\nzadaj Obrażenia od Gniewu równe (12 + 3x(A-Rezonans Gniewu.))% podniesienia ostatniego Progu Zachwiania.<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -71,7 +71,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion].\nIlość podniesienia Progu Zachwiania przez [VibrationExplosion] zwiększa się o 30% [Vibration] na celu.\nZmniejsz Ilość [Vibration] o 1<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion].\nIlość podniesienia Progu Zachwiania przez [VibrationExplosion] zwiększa się o 30% <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> na celu.\nZmniejsz Ilość <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> o 1<style=\"highlight\"></style>"
                 },
                 {
                   "desc": "[EndSkill] Zyskaj 3 [Binding] i 1 [HitResultUp] na początku następnej tury.<style=\"highlight\"></style>"
@@ -89,7 +89,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion]\nIlość podniesienia Progu Zachwiania przez [VibrationExplosion] zwiększa się o 40% [Vibration] na celu.\nJeśli cel nie ma Progu Zachwiania przy aktywacji [VibrationExplosion],\nZadaj Obrażenia od Gniewu równe (6 + 2x(A-Rezonans Gniewu.))% podniesienia ostatniego Progu Zachwiania\nZmniejsz Ilość [Vibration] o 1<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion]\nIlość podniesienia Progu Zachwiania przez [VibrationExplosion] zwiększa się o 40% <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> na celu.\nJeśli cel nie ma Progu Zachwiania aktywując [VibrationExplosion],\nzadaj Obrażenia od Gniewu równe (6 + 2x(A-Rezonans Gniewu.))% podniesienia ostatniego Progu Zachwiania\nZmniejsz Ilość <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> o 1<style=\"highlight\"></style>"
                 },
                 {
                   "desc": "[EndSkill] Zyskaj 3 [Binding] i 1 [HitResultUp] na początku następnej tury.<style=\"highlight\"></style>"
@@ -107,7 +107,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion]\nIlość podniesienia Progu Zachwiania przez [VibrationExplosion] zwiększa się o 50% [Vibration] na celu.\nJeśli cel nie ma Progu Zachwiania przy aktywacji [VibrationExplosion],\nZadaj Obrażenia od Gniewu równe (12 + 3x(A-Rezonans Gniewu.))% podniesienia ostatniego Progu Zachwiania\nZmniejsz Ilość [Vibration] o 1<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion]\nIlość podniesienia Progu Zachwiania przez [VibrationExplosion] zwiększa się o 50% <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> na celu.\nJeśli cel nie ma Progu Zachwiania aktywując [VibrationExplosion],\nzadaj Obrażenia od Gniewu równe (12 + 3x(A-Rezonans Gniewu.))% podniesienia ostatniego Progu Zachwiania\nZmniejsz Ilość <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> o 1<style=\"highlight\"></style>"
                 },
                 {
                   "desc": "[EndSkill] Zyskaj 3 [Binding] i 1 [HitResultUp] na początku następnej tury.<style=\"highlight\"></style>"
@@ -125,12 +125,12 @@
           "level": 1,
           "name": "Elektryczny Wrzask",
           "abName": "Śniąca Elektryczna Owca",
-          "desc": "[BeforeAttack] Zyskaj +8 Ilości [Charge]\n[EndSkill] Przyznaj +8 Ilości [Charge] 1 innemu sojusznikowi z najmniejszą Ilością [Charge]\n- Efekt wpływa dodatkowo na (najwyższy Rezon. Zazdrości - 2) sojuszników (maks 3)<style=\"highlight\"></style>",
+          "desc": "[BeforeAttack] Zyskaj +8 Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color>\n[EndSkill] Przyznaj +8 Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color> 1 innemu sojusznikowi z najmniejszą Ilością <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color>\n- Efekt wpływa dodatkowo na (najwyższy Rezon. Zazdrości - 2) sojuszników (maks 3)<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Nałóż 3 [Burst]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż 3 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Pęknięcia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
                 }
               ]
             }
@@ -140,12 +140,12 @@
           "level": 3,
           "name": "Elektryczny Wrzask",
           "abName": "Śniąca Elektryczna Owca",
-          "desc": "[BeforeAttack] Zyskaj +8 Ilości [Charge]\n[EndSkill] Przyznaj +8 Ilości [Charge] 1 innemu sojusznikowi z najmniejszą Ilością [Charge]\n- Efekt wpływa dodatkowo na (najwyższy Rezon. Zazdrości - 2) sojuszników (maks 4)\n- Przy 4+ (najwyższy Rezon. Zazdrości), Przyznaj 1 [VioletDamageUp] na siebie, i wszystkich sojuszników, na których wpłynął poprzedni efekt<style=\"highlight\"></style>",
+          "desc": "[BeforeAttack] Zyskaj +8 Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color>\n[EndSkill] Przyznaj +8 Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color> 1 innemu sojusznikowi z najmniejszą Ilością <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color>\n- Efekt wpływa dodatkowo na (najwyższy Rezon. Zazdrości - 2) sojuszników (maks 4)\n- Przy 4+ (najwyższy Rezon. Zazdrości), Przyznaj 1 [VioletDamageUp] na siebie, i wszystkich sojuszników, na których wpłynął poprzedni efekt<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Nałóż 3 [Burst]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż 3 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Pęknięcia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
                 }
               ]
             }
@@ -155,12 +155,12 @@
           "level": 4,
           "name": "Elektryczny Wrzask",
           "abName": "Śniąca Elektryczna Owca",
-          "desc": "[BeforeAttack] Zyskaj +12 Ilości [Charge]\n[EndSkill] Przyznaj +8 Ilości [Charge] 1 innemu sojusznikowi z najmniejszą Ilością [Charge]\n- Efekt wpływa dodatkowo na (najwyższy Rezon. Zazdrości - 2) sojuszników (maks <style=\"highlight\">5</style>)\n- Przy 4+ (najwyższy Rezon. Zazdrości), Przyznaj 1 [VioletDamageUp] na siebie, i wszystkich sojuszników, na których wpłynął poprzedni efekt\n<style=\"highlight\">- Przy 6+ (najwyższy Rezon. Zazdrości), Przyznaj 1 [VioletDamageUp] na siebie, i wszystkich sojuszników, na których wpłynął poprzedni efekt</style>",
+          "desc": "[BeforeAttack] Zyskaj +12 Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color>\n[EndSkill] Przyznaj +8 Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color> 1 innemu sojusznikowi z najmniejszą Ilością <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color>\n- Efekt wpływa dodatkowo na (najwyższy Rezon. Zazdrości - 2) sojuszników (maks <style=\"highlight\">5</style>)\n- Przy 4+ (najwyższy Rezon. Zazdrości), Przyznaj 1 [VioletDamageUp] na siebie, i wszystkich sojuszników, na których wpłynął poprzedni efekt\n<style=\"highlight\">- Przy 6+ (najwyższy Rezon. Zazdrości), Przyznaj 1 [VioletDamageUp] na siebie, i wszystkich sojuszników, na których wpłynął poprzedni efekt</style>",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Nałóż 3 [Burst]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż 3 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Pęknięcia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
                 }
               ]
             }
@@ -175,7 +175,7 @@
           "level": 1,
           "name": "Elektryczny Wrzask",
           "abName": "Śniąca Elektryczna Owca",
-          "desc": "[CantIdentify]\nPrzypadkowe cele\n[BeforeAttack] Zyskaj Wagę Ataku równą (najwyższy Rezon. Zazdrości - 2) (maks 2)\n[BeforeAttack] Jeśli ta jednostka ma 10+ Ilości [Charge], zużyj do 20 Ilości [Charge]; zadaj +2% więcej obrażeń za każdą zużytą Ilość [Charge] (maks 40%)<style=\"highlight\"></style>",
+          "desc": "[CantIdentify]\nPrzypadkowe cele\n[BeforeAttack] Zyskaj Wagę Ataku równą (najwyższy Rezon. Zazdrości - 2) (maks 2)\n[BeforeAttack] Jeśli ta jednostka ma 10+ Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color>, zużyj do 20 Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color>; zadaj +2% więcej obrażeń za każdą zużytą Ilość [Charge] (maks 40%)<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -183,7 +183,7 @@
                   "desc": "[OnSucceedAttack] Nałóż 1 [Paralysis]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Nałóż 3 [Burst]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż 3 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Pęknięcia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
                 }
               ]
             }
@@ -193,7 +193,7 @@
           "level": 3,
           "name": "Elektryczny Wrzask",
           "abName": "Śniąca Elektryczna Owca",
-          "desc": "[CantIdentify]\nPrzypadkowe cele\n[BeforeAttack] Zyskaj Wagę Ataku równą (najwyższy Rezon. Zazdrości - 2) (maks <style=\"highlight\">3</style>)\n[BeforeAttack] Jeśli ta jednostka ma 10+ Ilości [Charge], zużyj do 20 Ilości [Charge]; zadaj +<style=\"highlight\">2.5</style>% więcej obrażeń za każdą zużytą Ilość [Charge] (maks <style=\"highlight\">50</style>%)",
+          "desc": "[CantIdentify]\nPrzypadkowe cele\n[BeforeAttack] Zyskaj Wagę Ataku równą (najwyższy Rezon. Zazdrości - 2) (maks <style=\"highlight\">3</style>)\n[BeforeAttack] Jeśli ta jednostka ma 10+ Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color>, zużyj do 20 Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color>; zadaj +<style=\"highlight\">2.5</style>% więcej obrażeń za każdą zużytą Ilość [Charge] (maks <style=\"highlight\">50</style>%)",
           "coinlist": [
             {
               "coindescs": [
@@ -201,7 +201,7 @@
                   "desc": "[OnSucceedAttack] Nałóż 1 [Paralysis]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Nałóż 3 [Burst]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż 3 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Pęknięcia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
                 }
               ]
             }
@@ -211,7 +211,7 @@
           "level": 4,
           "name": "Elektryczny Wrzask",
           "abName": "Śniąca Elektryczna Owca",
-          "desc": "[CantIdentify]\nPrzypadkowe cele\n[BeforeAttack] Zyskaj Wagę Ataku równą (najwyższy Rezon. Zazdrości - 2) (maks 3)\n<style=\"highlight\">[BeforeAttack] Przy 10+ Ilości [Charge], efekty 'Przy Uderzeniu' są nakładane dwukrotnie</style>\n[BeforeAttack] Jeśli ta jednostka ma 10+ Ilości [Charge], zużyj do 20 Ilości [Charge]; zadaj +<style=\"highlight\">3</style>% więcej obrażeń za każdą zużytą Ilość [Charge] (maks <style=\"highlight\">60</style>%)",
+          "desc": "[CantIdentify]\nPrzypadkowe cele\n[BeforeAttack] Zyskaj Wagę Ataku równą (najwyższy Rezon. Zazdrości - 2) (maks 3)\n<style=\"highlight\">[BeforeAttack] Przy 10+ Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color>, efekty 'Przy Uderzeniu' są nakładane dwukrotnie</style>\n[BeforeAttack] Jeśli ta jednostka ma 10+ Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color>, zużyj do 20 Ilości <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color>; zadaj +<style=\"highlight\">3</style>% więcej obrażeń za każdą zużytą Ilość [Charge] (maks <style=\"highlight\">60</style>%)",
           "coinlist": [
             {
               "coindescs": [
@@ -219,7 +219,7 @@
                   "desc": "[OnSucceedAttack] Nałóż 1 [Paralysis]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Nałóż 3 [Burst]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż 3 <sprite name=\"Burst\"><color=#e30000><u><link=\"Burst\">Pęknięcia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
                 }
               ]
             }
@@ -234,32 +234,19 @@
           "level": 1,
           "name": "Pragnienie - Mircalla",
           "abName": "Cztery Setki Róż",
-          "desc": "[EndSkill] Przez 3 kolejne tury, strać 10 SP na Końcu Tury<style=\"highlight\"></style>",
+          "desc": "[EndSkill] Przez 3 kolejne tury, strać 10 PP na Końcu Tury<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Nałóż 2 [Laceration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Nałóż 2 [Laceration]<style=\"highlight\"></style>"
-                }
-              ]
-            },
-            {
-              "coindescs": [
-                {
-                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
-                },
-                {
-                  "desc": "[WinDuelattack] Nałóż +2 Ilości [RoseWedge]<style=\"highlight\"></style>"
-                },
-                {
-                  "desc": "[OnSucceedAttack] Nałóż +1 Ilości [RoseWedge]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
                 }
               ]
             },
@@ -269,7 +256,20 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[WinDuelattack] Aktywuj [Laceration] na celu jeden raz (cel traci 1 Ilości [Laceration])<style=\"highlight\"></style>"
+                  "desc": "[WinDuelAttack] Nałóż +2 Ilości <sprite name=\"RoseWedge\"><color=#e30000><u><link=\"RoseWedge\">Różanego Klinu</link></u></color><style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +1 Ilości <sprite name=\"RoseWedge\"><color=#e30000><u><link=\"RoseWedge\">Różanego Klinu</link></u></color><style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[WinDuelAttack] Aktywuj [Laceration] na celu jeden raz (cel traci 1 Ilości <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style>)<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -279,38 +279,25 @@
           "level": 3,
           "name": "Pragnienie - Mircalla",
           "abName": "Cztery Setki Róż",
-          "desc": "<style=\"highlight\">Jeśli cel ma 6+ [Laceration], Moc Monet +1</style>\n[EndSkill] Przez 3 kolejne tury, strać 10 SP na Końcu Tury",
+          "desc": "<style=\"highlight\">Jeśli cel ma 6+ <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color>, Moc Monet +1</style>\n[EndSkill] Przez 3 kolejne tury, strać 10 PP na Końcu Tury",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Nałóż 2 [Laceration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Przy 4+ najwyższy Rezonans, aktywuj [Laceration] na celu jeden raz (cel traci 1 Ilości [Laceration])</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Przy 4+ najwyższy Rezonans, aktywuj [Laceration] na celu jeden raz (cel traci 1 Ilości <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style>)</style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Nałóż 2 [Laceration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Przy 4+ najwyższy Rezonans, aktywuj [Laceration] na celu jeden raz (cel traci 1 Ilości [Laceration])</style>"
-                }
-              ]
-            },
-            {
-              "coindescs": [
-                {
-                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
-                },
-                {
-                  "desc": "[WinDuelattack] Nałóż +2 Ilości [RoseWedge]<style=\"highlight\"></style>"
-                },
-                {
-                  "desc": "[OnSucceedAttack] Nałóż +1 Ilości [RoseWedge]<style=\"highlight\"></style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Przy 4+ najwyższy Rezonans, aktywuj [Laceration] na celu jeden raz (cel traci 1 Ilości <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style>)</style>"
                 }
               ]
             },
@@ -320,7 +307,20 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[WinDuelattack] Aktywuj [Laceration] na celu <style=\"highlight\">(1 + (najwyższy Rezon./2)) razy. (3 razy maks; cel traci Ilość [Laceration] równą ilości aktywacji)"
+                  "desc": "[WinDuelAttack] Nałóż +2 Ilości <sprite name=\"RoseWedge\"><color=#e30000><u><link=\"RoseWedge\">Różanego Klinu</link></u></color><style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +1 Ilości <sprite name=\"RoseWedge\"><color=#e30000><u><link=\"RoseWedge\">Różanego Klinu</link></u></color><style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[WinDuelAttack] Aktywuj [Laceration] na celu <style=\"highlight\">(1 + (najwyższy Rezon./2)) razy. (3 razy maks; cel traci Ilość [Laceration] równą ilości aktywacji)"
                 }
               ]
             }
@@ -330,38 +330,25 @@
           "level": 4,
           "name": "Pragnienie - Mircalla",
           "abName": "Cztery Setki Róż",
-          "desc": "<style=\"highlight\">Moc Monet +1 za każde 6 [Laceration] na celu (maks 2)</style>\n[EndSkill] Przez 3 kolejne tury, strać 10 SP na Końcu Tury",
+          "desc": "<style=\"highlight\">Moc Monet +1 za każde 6 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style> na celu (maks 2)</style>\n[EndSkill] Przez 3 kolejne tury, strać 10 PP na Końcu Tury",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Nałóż 2 [Laceration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Przy 4+ najwyższy Rezonans, aktywuj [Laceration] na celu jeden raz (cel traci 1 Ilości [Laceration])<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Przy 4+ najwyższy Rezonans, aktywuj [Laceration] na celu jeden raz (cel traci 1 Ilości <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style>)<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Nałóż 2 [Laceration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Przy 4+ najwyższy Rezonans, aktywuj [Laceration] na celu jeden raz (cel traci 1 Ilości [Laceration])<style=\"highlight\"></style>"
-                }
-              ]
-            },
-            {
-              "coindescs": [
-                {
-                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
-                },
-                {
-                  "desc": "[WinDuelattack] Nałóż +2 Ilości [RoseWedge]<style=\"highlight\"></style>"
-                },
-                {
-                  "desc": "[OnSucceedAttack] Nałóż +<style=\"highlight\">2</style> Ilości [RoseWedge]"
+                  "desc": "[OnSucceedAttack] Przy 4+ najwyższy Rezonans, aktywuj [Laceration] na celu jeden raz (cel traci 1 Ilości <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style>)<style=\"highlight\"></style>"
                 }
               ]
             },
@@ -371,10 +358,23 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[WinDuelattack] Aktywuj [Laceration] na celu (1 + (najwyższy Rezon./2)) razy. (3 razy maks; cel traci Ilość [Laceration] równą ilości aktywacji)<style=\"highlight\"></style>"
+                  "desc": "[WinDuelAttack] Nałóż +2 Ilości <sprite name=\"RoseWedge\"><color=#e30000><u><link=\"RoseWedge\">Różanego Klinu</link></u></color><style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[EnemyKill] Zadając nadmierne obrażenia ponad pozostałe HP przeciwnika, zadaj nadwyżkę jako stałe obrażenia rozdzielone na wszystkich przeciwników. (min 1)</style>"
+                  "desc": "[OnSucceedAttack] Nałóż +<style=\"highlight\">2</style> Ilości <sprite name=\"RoseWedge\"><color=#e30000><u><link=\"RoseWedge\">Różanego Klinu</link></u></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[WinDuelAttack] Aktywuj [Laceration] na celu (1 + (najwyższy Rezon./2)) razy. (3 razy maks; cel traci Ilość [Laceration] równą ilości aktywacji)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[EnemyKill] Zadając nadmierne obrażenia ponad pozostałe PŻ przeciwnika, zadaj nadwyżkę jako stałe obrażenia rozdzielone na wszystkich przeciwników. (min 1)</style>"
                 }
               ]
             }
@@ -389,35 +389,19 @@
           "level": 1,
           "name": "Pragnienie - Mircalla",
           "abName": "Cztery Setki Róż",
-          "desc": "[CantIdentify]\nPrzypadkowe cele\n[WhenUse] Zużyj (Maks) 10% Maks HP tej jednostki i zadaj (zużyte HP / 2) obrażeń wszystkim wrogom i sojusznikom\n- Jesli ta jednostka ma mniej niż 50% swojego maks HP, zamiast tego nałóż 5 [Laceration] na wszystkich sojuszników, po czym aktywuj [Laceration] ma nich jeden raz (strać 1 Ilości [Laceration]). Ulecz (suma obrażeń zadanych przez poprzedni efekt) HP<style=\"highlight\"></style>",
+          "desc": "[CantIdentify]\nPrzypadkowe cele\n[WhenUse] Zużyj (Maks) 10% Maks PŻ tej jednostki i zadaj (zużyte PŻ / 2) obrażeń wszystkim wrogom i sojusznikom\n- Jesli ta jednostka ma mniej niż 50% swojego maks PŻ, zamiast tego nałóż 5 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style> na wszystkich sojuszników, po czym aktywuj [Laceration] ma nich jeden raz (strać 1 Ilości <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style>). Ulecz (suma obrażeń zadanych przez poprzedni efekt) PŻ<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Nałóż 2 [Laceration] na siebie i na cel<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style> na siebie i na cel<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Nałóż 2 [Laceration] na siebie i na cel<style=\"highlight\"></style>"
-                }
-              ]
-            },
-            {
-              "coindescs": [
-                {
-                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
-                },
-                {
-                  "desc": "[WinDuelattack] Nałóż +2 Ilości [RoseWedge]<style=\"highlight\"></style>"
-                },
-                {
-                  "desc": "[OnSucceedAttack] Nałóż +1 Ilości [RoseWedge]<style=\"highlight\"></style>"
-                },
-                {
-                  "desc": "- Jeśli cel nie ma na sobie [RoseWedge], nałóż 4 dodatkowego nasilenia [RoseWedge]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż 2 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style> na siebie i na cel<style=\"highlight\"></style>"
                 }
               ]
             },
@@ -427,7 +411,23 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[WinDuelattack] Aktywuj [Laceration] na celu jeden raz (cel traci 1 Ilości [Laceration])<style=\"highlight\"></style>"
+                  "desc": "[WinDuelAttack] Nałóż +2 Ilości <sprite name=\"RoseWedge\"><color=#e30000><u><link=\"RoseWedge\">Różanego Klinu</link></u></color><style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +1 Ilości <sprite name=\"RoseWedge\"><color=#e30000><u><link=\"RoseWedge\">Różanego Klinu</link></u></color><style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "- Jeśli cel nie ma na sobie <sprite name=\"RoseWedge\"><color=#e30000><u><link=\"RoseWedge\">Różanego Klinu</link></u></color>, nałóż 4 dodatkowego nasilenia <sprite name=\"RoseWedge\"><color=#e30000><u><link=\"RoseWedge\">Różanego Klinu</link></u></color><style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[WinDuelAttack] Aktywuj [Laceration] na celu jeden raz (cel traci 1 Ilości <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style>)<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -437,7 +437,7 @@
           "level": 3,
           "name": "Pragnienie - Mircalla",
           "abName": "Cztery Setki Róż",
-          "desc": "[CantIdentify]\nPrzypadkowe cele\n<style=\"highlight\">Przy 6+ (suma [Laceration] na sobie i na celu), Moc Monet +1</style>\n[WhenUse] Zużyj (Maks) 10% Maks HP tej jednostki i zadaj (zużyte HP / 2) obrażeń wszystkim wrogom i sojusznikom\n- Jesli ta jednostka ma mniej niż 50% swojego maks HP, zamiast tego nałóż 5 [Laceration] na wszystkich sojuszników, po czym aktywuj [Laceration] ma nich jeden raz (strać 1 Ilości [Laceration]). Ulecz (suma obrażeń zadanych przez poprzedni efekt) HP",
+          "desc": "[CantIdentify]\nPrzypadkowe cele\n<style=\"highlight\">Przy 6+ (suma [Laceration] na sobie i na celu), Moc Monet +1</style>\n[WhenUse] Zużyj (Maks) 10% Maks PŻ tej jednostki i zadaj (zużyte PŻ / 2) obrażeń wszystkim wrogom i sojusznikom\n- Jesli ta jednostka ma mniej niż 50% swojego maks PŻ, zamiast tego nałóż 5 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style> na wszystkich sojuszników, po czym aktywuj [Laceration] ma nich jeden raz (strać 1 Ilości <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style>). Ulecz (suma obrażeń zadanych przez poprzedni efekt) PŻ",
           "coinlist": [
             {
               "coindescs": [
@@ -459,13 +459,13 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[WinDuelattack] Nałóż +2 Ilości [RoseWedge]<style=\"highlight\"></style>"
+                  "desc": "[WinDuelAttack] Nałóż +2 Ilości <sprite name=\"RoseWedge\"><color=#e30000><u><link=\"RoseWedge\">Różanego Klinu</link></u></color><style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Nałóż +1 Ilości [RoseWedge]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż +1 Ilości <sprite name=\"RoseWedge\"><color=#e30000><u><link=\"RoseWedge\">Różanego Klinu</link></u></color><style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "- Jeśli cel nie ma na sobie [RoseWedge], nałóż 4 dodatkowego nasilenia [RoseWedge]<style=\"highlight\"></style>"
+                  "desc": "- Jeśli cel nie ma na sobie <sprite name=\"RoseWedge\"><color=#e30000><u><link=\"RoseWedge\">Różanego Klinu</link></u></color>, nałóż 4 dodatkowego nasilenia <sprite name=\"RoseWedge\"><color=#e30000><u><link=\"RoseWedge\">Różanego Klinu</link></u></color><style=\"highlight\"></style>"
                 }
               ]
             },
@@ -475,7 +475,7 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[WinDuelattack] Aktywuj [Laceration] na celu <style=\"highlight\">(1 + (najwyższy Rezon./2)) razy. (3 razy maks; cel traci Ilości [Laceration] równą ilości aktywacji)</style>"
+                  "desc": "[WinDuelAttack] Aktywuj [Laceration] na celu <style=\"highlight\">(1 + (najwyższy Rezon./2)) razy. (3 razy maks; cel traci Ilości <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style> równą ilości aktywacji)</style>"
                 }
               ]
             }
@@ -485,41 +485,25 @@
           "level": 4,
           "name": "Pragnienie - Mircalla",
           "abName": "Cztery Setki Róż",
-          "desc": "[CantIdentify]\nPrzypadkowe cele\nMoc Monet +1 za każde 6 (suma [Laceration] na sobie i na celu) <style=\"highlight\">(maks 3)</style>\n[WhenUse] Zużyj (Maks) 10% Maks HP tej jednostki i zadaj (zużyte HP / 2) obrażeń wszystkim wrogom i sojusznikom\n- Jesli ta jednostka ma mniej niż 50% swojego maks HP, zamiast tego nałóż i aktywuj 5 [Laceration] na wszystkich sojuszników (strać 1 Ilości [Laceration]). Ulecz (suma obrażeń zadanych przez poprzedni efekt) HP",
+          "desc": "[CantIdentify]\nPrzypadkowe cele\nMoc Monet +1 za każde 6 (suma [Laceration] na sobie i na celu) <style=\"highlight\">(maks 3)</style>\n[WhenUse] Zużyj (Maks) 10% Maks PŻ tej jednostki i zadaj (zużyte PŻ / 2) obrażeń wszystkim wrogom i sojusznikom\n- Jesli ta jednostka ma mniej niż 50% swojego maks PŻ, zamiast tego nałóż i aktywuj 5 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style> na wszystkich sojuszników (strać 1 Ilości <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style>). Ulecz (suma obrażeń zadanych przez poprzedni efekt) PŻ",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Nałóż 3 [Laceration] na siebie i na cel<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż 3 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style> na siebie i na cel<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Aktywuj [Laceration] na siebie i na celu jeden raz (oboje tracą 1 Ilości [Laceration])</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Aktywuj [Laceration] na siebie i na celu jeden raz (oboje tracą 1 Ilości <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style>)</style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Nałóż 3 [Laceration] na siebie i na cel<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż 3 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style> na siebie i na cel<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Aktywuj [Laceration] na siebie i na celu jeden raz (oboje tracą 1 Ilości [Laceration])</style>"
-                }
-              ]
-            },
-            {
-              "coindescs": [
-                {
-                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
-                },
-                {
-                  "desc": "[WinDuelattack] Nałóż +2 Ilości [RoseWedge]<style=\"highlight\"></style>"
-                },
-                {
-                  "desc": "[OnSucceedAttack] Nałóż +<style=\"highlight\">2</style> Ilości [RoseWedge]"
-                },
-                {
-                  "desc": "- Jeśli cel nie ma na sobie [RoseWedge], nałóż 4 dodatkowego nasilenia [RoseWedge]<style=\"highlight\"></style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Aktywuj [Laceration] na siebie i na celu jeden raz (oboje tracą 1 Ilości <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style>)</style>"
                 }
               ]
             },
@@ -529,10 +513,26 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[WinDuelattack] Aktywuj [Laceration] na celu (1 + (najwyższy Rezonans/2)) razy. (3 razy maks; cel traci Ilości [Laceration] równą ilości aktywacji)<style=\"highlight\"></style>"
+                  "desc": "[WinDuelAttack] Nałóż +2 Ilości <sprite name=\"RoseWedge\"><color=#e30000><u><link=\"RoseWedge\">Różanego Klinu</link></u></color><style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[EnemyKill] Zadając nadmierne obrażenia ponad pozostałe HP przeciwnika, zadaj nadwyżkę jako stałe obrażenia rozdzielone na wszystkich przeciwników. (min 1)</style>"
+                  "desc": "[OnSucceedAttack] Nałóż +<style=\"highlight\">2</style> Ilości <sprite name=\"RoseWedge\"><color=#e30000><u><link=\"RoseWedge\">Różanego Klinu</link></u></color>"
+                },
+                {
+                  "desc": "- Jeśli cel nie ma na sobie <sprite name=\"RoseWedge\"><color=#e30000><u><link=\"RoseWedge\">Różanego Klinu</link></u></color>, nałóż 4 dodatkowego nasilenia <sprite name=\"RoseWedge\"><color=#e30000><u><link=\"RoseWedge\">Różanego Klinu</link></u></color><style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[WinDuelAttack] Aktywuj [Laceration] na celu (1 + (najwyższy Rezonans/2)) razy. (3 razy maks; cel traci Ilości <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style> równą ilości aktywacji)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[EnemyKill] Zadając nadmierne obrażenia ponad pozostałe PŻ przeciwnika, zadaj nadwyżkę jako stałe obrażenia rozdzielone na wszystkich przeciwników. (min 1)</style>"
                 }
               ]
             }
@@ -547,45 +547,45 @@
           "level": 1,
           "name": "Miażdżąca Przeszłość",
           "abName": "Parowa Machina Transportowa",
-          "desc": "[EndSkill] Przez 3 kolejne tury, strać 10 SP na Końcu Tury\n[EndSkill] Jeśli aktywujesz (Rezon. Lenistwa) o nieparzystej wartości w nieparzystych turach, lub jeśli aktywujesz (Rezon. Lenistwa) o parzystej wartości w parzystych turach, ulecz 10 SP<style=\"highlight\"></style>",
+          "desc": "[EndSkill] Przez 3 kolejne tury, strać 10 PP na Końcu Tury\n[EndSkill] Jeśli aktywujesz (Rezon. Lenistwa) o nieparzystej wartości w nieparzystych turach, lub jeśli aktywujesz (Rezon. Lenistwa) o parzystej wartości w parzystych turach, ulecz 10 PP<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Nałóż +2 Ilości [Vibration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż +2 Ilości <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Nałóż +(Rezon. Lenistwa / 2) Ilości [Vibration] (max 3)<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż +(Rezon. Lenistwa / 2) Ilości <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> (maks 3)<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Na głównym celu, aktywuj [FusionVibration] w jego obecny typ [Vibration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Na głównym celu, [FusionVibration] w jego obecny typ <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Nałóż 4 [Vibration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż 4 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnStartCoin] Ta Moneta zadaje +1% obrażeń za każde [Vibration] na głównym celu (max 50%)<style=\"highlight\"></style>"
+                  "desc": "[OnStartCoin] Ta Moneta zadaje +1% obrażeń za każdą Wartość <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> na głównym celu (maks 50%)<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnStartCoin] Ta Moneta zadaje +1% obrażeń za każde (suma Siły [Vibration] i Ilości [Vibration] na głównym celu) (max 100%)<style=\"highlight\"></style>"
+                  "desc": "[OnStartCoin] Ta Moneta zadaje +1% obrażeń za każde (suma Siły i Ilości <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> na głównym celu) (maks 100%)<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion]; następnie zmniejsz Ilość [Vibration] celu o 1<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion]; następnie zmniejsz Ilość <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> celu o 1<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Jeśli efekty tej Monety zwiększyły obrażenia o +100% lub wiecej, aktywuj [VibrationExplosion] 2 razy; następnie zmniejsz Ilość [Vibration] celu o 2<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Jeśli efekty tej Monety zwiększyły obrażenia o +100% lub wiecej, aktywuj [VibrationExplosion] 2 razy; następnie zmniejsz Ilość <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> celu o 2<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -595,45 +595,45 @@
           "level": 3,
           "name": "Miażdżąca Przeszłość",
           "abName": "Parowa Machina Transportowa",
-          "desc": "<style=\"highlight\">[BeforeAttack] Jeśli główny cel ma 30+ (suma Siły [Vibration] i Ilości [Vibration]), zyskaj +1 Wagi Ataku</style>\n[EndSkill] Przez 3 kolejne tury, strać 10 SP na Końcu Tury\n[EndSkill] Jeśli aktywujesz (Rezon. Lenistwa) o nieparzystej wartości w nieparzystych turach, lub jeśli aktywujesz (Rezon. Lenistwa) o parzystej wartości w parzystych turach, ulecz 10 SP",
+          "desc": "<style=\"highlight\">[BeforeAttack] Jeśli główny cel ma 30+ (suma Siły i Ilości <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style>), zyskaj +1 Wagi Ataku</style>\n[EndSkill] Przez 3 kolejne tury, strać 10 PP na Końcu Tury\n[EndSkill] Jeśli aktywujesz (Rezon. Lenistwa) o nieparzystej wartości w nieparzystych turach, lub jeśli aktywujesz (Rezon. Lenistwa) o parzystej wartości w parzystych turach, ulecz 10 PP",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Nałóż +2 Ilości [Vibration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż +2 Ilości <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Nałóż +(Rezon. Lenistwa / 2) Ilości [Vibration] (max 3)<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż +(Rezon. Lenistwa / 2) Ilości <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> (maks 3)<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Na głównym celu, aktywuj [FusionVibration] w jego obecny typ [Vibration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Na głównym celu, [FusionVibration] w jego obecny typ <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Nałóż 4 [Vibration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż 4 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnStartCoin] Ta Moneta zadaje +1% obrażeń za każde [Vibration] na głównym celu (max 50%)<style=\"highlight\"></style>"
+                  "desc": "[OnStartCoin] Ta Moneta zadaje +1% obrażeń za każdą Wartość <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> na głównym celu (maks 50%)<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnStartCoin] Ta Moneta zadaje +1% obrażeń za każde (suma Siły [Vibration] i Ilości [Vibration] na głównym celu) (max 100%)<style=\"highlight\"></style>"
+                  "desc": "[OnStartCoin] Ta Moneta zadaje +1% obrażeń za każde (suma Siły i Ilości <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> na głównym celu) (maks 100%)<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion]; następnie zmniejsz Ilość [Vibration] celu o 1<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion]; następnie zmniejsz Ilość <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> celu o 1<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Jeśli efekty tej Monety zwiększyły obrażenia o +100% lub wiecej, aktywuj [VibrationExplosion] 2 razy; następnie zmniejsz Ilość [Vibration] celu o 2<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Jeśli efekty tej Monety zwiększyły obrażenia o +100% lub wiecej, aktywuj [VibrationExplosion] 2 razy; następnie zmniejsz Ilość <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> celu o 2<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -643,48 +643,48 @@
           "level": 4,
           "name": "Miażdżąca Przeszłość",
           "abName": "Parowa Machina Transportowa",
-          "desc": "[BeforeAttack] Jeśli główny cel ma 30+ (suma Siły [Vibration] i Ilości [Vibration]), zyskaj +1 Wagi Ataku\n<style=\"highlight\">- Jeśli ma 100+, zamiast tego zyskaj +3 Wagi Ataku</style>\n<style=\"highlight\">[BeforeAttack] Za każde 2 najwyższego Rezonansu, nałóż 1 [Vibration] na wszystkie cele tego ataku (max 3)</style>\n[EndSkill] Przez 3 kolejne tury, strać 10 SP na Końcu Tury\n<style=\"highlight\">[EndSkill] Ulecz ([AccumulatedPastSinner] x 2)% HP</style>\n[EndSkill] Jeśli aktywujesz (Rezon. Lenistwa) o nieparzystej wartości w nieparzystych turach, lub jeśli aktywujesz (Rezon. Lenistwa) o parzystej wartości w parzystych turach, ulecz 10 SP",
+          "desc": "[BeforeAttack] Jeśli główny cel ma 30+ (suma Siły i Ilości <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style>), zyskaj +1 Wagi Ataku\n<style=\"highlight\">- Jeśli ma 100+, zamiast tego zyskaj +3 Wagi Ataku</style>\n<style=\"highlight\">[BeforeAttack] Za każde 2 najwyższego Rezonansu, nałóż 1 [Vibration] na wszystkie cele tego ataku (maks 3)</style>\n[EndSkill] Przez 3 kolejne tury, strać 10 PP na Końcu Tury\n<style=\"highlight\">[EndSkill] Ulecz ([AccumulatedPastSinner] x 2)% PŻ</style>\n[EndSkill] Jeśli aktywujesz (Rezon. Lenistwa) o nieparzystej wartości w nieparzystych turach, lub jeśli aktywujesz (Rezon. Lenistwa) o parzystej wartości w parzystych turach, ulecz 10 PP",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Nałóż +2 Ilości [Vibration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż +2 Ilości <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Nałóż +(Rezon. Lenistwa / 2) Ilości [Vibration] (max 3)<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż +(Rezon. Lenistwa / 2) Ilości <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> (maks 3)<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Na głównym celu, aktywuj [FusionVibration] w jego obecny typ [Vibration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Na głównym celu, [FusionVibration] w jego obecny typ <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Nałóż 4 [Vibration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż 4 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnStartCoin] Ta Moneta zadaje +1% obrażeń za każde [Vibration] na głównym celu (max 50%)<style=\"highlight\"></style>"
+                  "desc": "[OnStartCoin] Ta Moneta zadaje +1% obrażeń za każdą Wartość <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> na głównym celu (maks 50%)<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnStartCoin] Ta Moneta zadaje +1% obrażeń za każde (suma Siły [Vibration] i Ilości [Vibration] na głównym celu) (max 100%)<style=\"highlight\"></style>"
+                  "desc": "[OnStartCoin] Ta Moneta zadaje +1% obrażeń za każde (suma Siły i Ilości <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> na głównym celu) (maks 100%)<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion]; następnie zmniejsz Ilość [Vibration] celu o 1<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion]; następnie zmniejsz Ilość <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> celu o 1<style=\"highlight\"></style>"
                 },
                 {
                   "desc": "<style=\"highlight\">[OnSucceedAttack] Jeśli efekty tej Monety zwiększyły obrażenia o  +50% lub wiecej, aktywuj [VibrationExplosion] jeden raz.</style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Jeśli efekty tej Monety zwiększyły obrażenia o +100% lub wiecej, aktywuj [VibrationExplosion] 2 razy; następnie zmniejsz Ilość [Vibration] celu o 2<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Jeśli efekty tej Monety zwiększyły obrażenia o +100% lub wiecej, aktywuj [VibrationExplosion] 2 razy; następnie zmniejsz Ilość <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> celu o 2<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -699,27 +699,27 @@
           "level": 1,
           "name": "Miażdżąca Przeszłość",
           "abName": "Parowa Machina Transportowa",
-          "desc": "[CantIdentify]\nPrzypadkowe cele\nZadaj +10% obrażeń za każdą wartość najwyższego Rezonansu (max 100%)\n- Jeśli najwyższy Rezon. był Rezonansem Lenistwa, zamiast tego zadaj +20% obrażeń za każdą wartość najwyższego Rezonansu (max 100%)\n[BeforeAttack] Jeśli aktywujesz (Rezon. Lenistwa) o parzystej wartości w nieparzystych turach, lub jeśli aktywujesz (Rezon. Lenistwa) o nieparzystej wartości w parzystych turach, zadaj +12% obrażeń<style=\"highlight\"></style>",
+          "desc": "[CantIdentify]\nPrzypadkowe cele\nZadaj +10% obrażeń za każdą wartość najwyższego Rezonansu (maks 100%)\n- Jeśli najwyższy Rezon. był Rezonansem Lenistwa, zamiast tego zadaj +20% obrażeń za każdą wartość najwyższego Rezonansu (maks 100%)\n[BeforeAttack] Jeśli aktywujesz (Rezon. Lenistwa) o parzystej wartości w nieparzystych turach, lub jeśli aktywujesz (Rezon. Lenistwa) o nieparzystej wartości w parzystych turach, zadaj +12% obrażeń<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnStartCoin] Ta Moneta zadaje +1% obrażeń za każde (suma Siły [Vibration] i Ilości [Vibration] na głównym celu) (max 100%)<style=\"highlight\"></style>"
+                  "desc": "[OnStartCoin] Ta Moneta zadaje +1% obrażeń za każde (suma Siły i Ilości <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> na głównym celu) (maks 100%)<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Nałóż 5 [Vibration] i +2 Ilości [Vibration] <style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż 5 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> i +2 Ilości <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> <style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Nałóż +(Rezon. Lenistwa) Ilości [Vibration] (max 6)<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż +(Rezon. Lenistwa) Ilości <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> (maks 6)<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Na głównym celu, aktywuj [FusionVibration] w jego obecny typ [Vibration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Na głównym celu, [FusionVibration] w jego obecny typ <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion] 2 razy; następnie zmniejsz Ilość [Vibration] celu o 2<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion] 2 razy; następnie zmniejsz Ilość <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> celu o 2<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Jeśli efekty tej Monety zwiększyły obrażenia o +100% lub wiecej, aktywuj [VibrationExplosion] 2 razy; następnie zmniejsz Ilość [Vibration] celu o 2<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Jeśli efekty tej Monety zwiększyły obrażenia o +100% lub wiecej, aktywuj [VibrationExplosion] 2 razy; następnie zmniejsz Ilość <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> celu o 2<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -729,27 +729,27 @@
           "level": 3,
           "name": "Miażdżąca Przeszłość",
           "abName": "Parowa Machina Transportowa",
-          "desc": "[CantIdentify]\nPrzypadkowe cele\nZadaj +10% obrażeń za każdą wartość najwyższego Rezonansu (max 100%)\n- Jeśli najwyższy Rezon. był Rezonansem Lenistwa, zamiast tego zadaj +20% obrażeń za każdą wartość najwyższego Rezonansu (max 100%)\n<style=\"highlight\">[BeforeAttack] Jeśli główny cel ma 30+ (suma Siły [Vibration] i Ilości [Vibration]), zyskaj +2 Wagi Ataku</style>\n[BeforeAttack] Jeśli aktywujesz (Rezon. Lenistwa) o parzystej wartości w nieparzystych turach, lub jeśli aktywujesz (Rezon. Lenistwa) o nieparzystej wartości w parzystych turach, zadaj +12% obrażeń",
+          "desc": "[CantIdentify]\nPrzypadkowe cele\nZadaj +10% obrażeń za każdą wartość najwyższego Rezonansu (maks 100%)\n- Jeśli najwyższy Rezon. był Rezonansem Lenistwa, zamiast tego zadaj +20% obrażeń za każdą wartość najwyższego Rezonansu (maks 100%)\n<style=\"highlight\">[BeforeAttack] Jeśli główny cel ma 30+ (suma Siły i Ilości <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style>), zyskaj +2 Wagi Ataku</style>\n[BeforeAttack] Jeśli aktywujesz (Rezon. Lenistwa) o parzystej wartości w nieparzystych turach, lub jeśli aktywujesz (Rezon. Lenistwa) o nieparzystej wartości w parzystych turach, zadaj +12% obrażeń",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnStartCoin] Ta Moneta zadaje +1% obrażeń za każde (suma Siły [Vibration] i Ilości [Vibration] na głównym celu) (max 100%)<style=\"highlight\"></style>"
+                  "desc": "[OnStartCoin] Ta Moneta zadaje +1% obrażeń za każde (suma Siły i Ilości <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> na głównym celu) (maks 100%)<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Nałóż 5 [Vibration] i +2 Ilości [Vibration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż 5 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> i +2 Ilości <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Nałóż +(Rezon. Lenistwa) Ilości [Vibration] (max 6)<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż +(Rezon. Lenistwa) Ilości <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> (maks 6)<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Na głównym celu, aktywuj [FusionVibration] w jego obecny typ [Vibration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Na głównym celu, [FusionVibration] w jego obecny typ <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion] 2 razy; następnie zmniejsz Ilość [Vibration] celu o 2<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion] 2 razy; następnie zmniejsz Ilość <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> celu o 2<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Jeśli efekty tej Monety zwiększyły obrażenia o +100% lub wiecej, aktywuj [VibrationExplosion] 2 razy; następnie zmniejsz Ilość [Vibration] celu o 2<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Jeśli efekty tej Monety zwiększyły obrażenia o +100% lub wiecej, aktywuj [VibrationExplosion] 2 razy; następnie zmniejsz Ilość <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> celu o 2<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -759,27 +759,650 @@
           "level": 4,
           "name": "Miażdżąca Przeszłość",
           "abName": "Parowa Machina Transportowa",
-          "desc": "[CantIdentify]\nPrzypadkowe cele\nZadaj +10% obrażeń za każdą wartość najwyższego Rezonansu (max 100%)\n- Jeśli najwyższy Rezon. był Rezonansem Lenistwa, zamiast tego zadaj +20% obrażeń za każdą wartość najwyższego Rezonansu (max 100%)\n[BeforeAttack] Jeśli główny cel ma 30+ (suma Siły [Vibration] i Ilości [Vibration]), zyskaj +2 Wagi Ataku\n[BeforeAttack] Jeśli aktywujesz (Rezon. Lenistwa) o parzystej wartości w nieparzystych turach, lub jeśli aktywujesz (Rezon. Lenistwa) o nieparzystej wartości w parzystych turach, zadaj +12% obrażeń\n<style=\"highlight\">[EndSkill] Ulecz ([AccumulatedPastSinner] x 3)% HP</style>",
+          "desc": "[CantIdentify]\nPrzypadkowe cele\nZadaj +10% obrażeń za każdą wartość najwyższego Rezonansu (maks 100%)\n- Jeśli najwyższy Rezon. był Rezonansem Lenistwa, zamiast tego zadaj +20% obrażeń za każdą wartość najwyższego Rezonansu (maks 100%)\n[BeforeAttack] Jeśli główny cel ma 30+ (suma Siły i Ilości <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style>), zyskaj +2 Wagi Ataku\n[BeforeAttack] Jeśli aktywujesz (Rezon. Lenistwa) o parzystej wartości w nieparzystych turach, lub jeśli aktywujesz (Rezon. Lenistwa) o nieparzystej wartości w parzystych turach, zadaj +12% obrażeń\n<style=\"highlight\">[EndSkill] Ulecz ([AccumulatedPastSinner] x 3)% PŻ</style>",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnStartCoin] Ta Moneta zadaje <style=\"highlight\">+2%</style> obrażeń za każde (suma Siły [Vibration] i Ilości [Vibration] na głównym celu) (max 100%)"
+                  "desc": "[OnStartCoin] Ta Moneta zadaje <style=\"highlight\">+2%</style> obrażeń za każde (suma Siły i Ilości <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> na głównym celu) (maks 100%)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Nałóż 5 [Vibration] i +2 Ilości [Vibration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż 5 <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> i +2 Ilości <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Nałóż +(Rezon. Lenistwa) Ilości [Vibration] (max 6)<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nałóż +(Rezon. Lenistwa) Ilości <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> (maks 6)<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Na głównym celu, aktywuj [FusionVibration] w jego obecny typ [Vibration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Na głównym celu, [FusionVibration] w jego obecny typ <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion] 2 razy; następnie zmniejsz Ilość [Vibration] celu o 2<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Aktywuj [VibrationExplosion] 2 razy; następnie zmniejsz Ilość <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> celu o 2<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Jeśli efekty tej Monety zwiększyły obrażenia o +100% lub wiecej, aktywuj [VibrationExplosion] 2 razy; następnie zmniejsz Ilość [Vibration] celu o 2<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Jeśli efekty tej Monety zwiększyły obrażenia o +100% lub wiecej, aktywuj [VibrationExplosion] 2 razy; następnie zmniejsz Ilość <sprite name=\"Vibration\"><color=#e30000><u><link=\"Vibration\">Drżenia</link></u></color><style=\"highlight\"></style> celu o 2<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2050911,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Skąpany w Cieniach Tancerz Ostrzy [着影揮刀]",
+          "abName": "Geseundae",
+          "desc": "Kiedy ta Zdolność zostaje użyta po raz pierwszy w Potyczce, zużywa o 15 mniej PP\n- Jeśli tej Zdolności użył Mentor Rodowodu Ostrza Meursault, zużyj też o 1 mniej zasobów E.G.O Gniewu, Pychy i Zazdrości\n\n+1 Mocy Starcia i +6% zadanych obrażeń za każde 4 <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color> na sobie (maks 4, maks 12% odpowiednio)\n\nJeśli ta jednostka wzniosła w tej Potyczce [AlcoholKimPersonal], +60% obrażeń zadanych głównemu celowi\n- Mentor Rodowodu Ostrza Meursault zadaje zamiast tego +120% więcej obrażeń\n\n[BeforeAttack] Zyskaj +(najwyższy Rezon. / 2) Wagi Ataku (maks 2, zaokrąglone w dół)\n[BeforeAttack] (3 + najwyższy Rezon.) sojuszników znajdujących się najwcześniej w Kolejności Wdrożenia zyskują +4 Ilości <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color>\n[EndSkill] 4 inne Tożsamości z Rodowodu Ostrza z najniższym PP leczą się o 10 PP\n[EndSkill] Wznieś [AlcoholKimPersonal] (Zyskaj 4 Wartości) na początku następnej tury<style=\"highlight\"></style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 4 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +2 Ilości <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "name": "Skąpany w Cieniach Tancerz Ostrzy [着影揮刀]",
+          "abName": "Geseundae",
+          "desc": "Kiedy ta Zdolność zostaje użyta po raz pierwszy w Potyczce, zużywa o 15 mniej PP\n- Jeśli tej Zdolności użył Mentor Rodowodu Ostrza Meursault, zużyj też o 1 mniej zasobów E.G.O Gniewu, Pychy i Zazdrości\n\n+1 Mocy Starcia i +6% zadanych obrażeń za każde 4 <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color> na sobie (maks <style=\"highlight\">6</style>, odpowiednio maks <style=\"highlight\">24</style>%)\n\nJeśli ta jednostka wzniosła w tej Potyczce [AlcoholKimPersonal], +<style=\"highlight\">80</style>% obrażeń zadanych głównemu celowi\n- Mentor Rodowodu Ostrza Meursault zadaje +<style=\"highlight\">160</style>% obrażeń głównemu celowi\n\n[BeforeAttack] Zyskaj +(najwyższy Rezon. / 2) Wagi Ataku (maks 2, zaokrąglone w dół)\n[BeforeAttack] (3 + najwyższy Rezon.) sojuszników znajdujących się najwcześniej w Kolejności Wdrożenia zyskują +4 Ilości <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color>\n[EndSkill] 4 inne Tożsamości z Rodowodu Ostrza z najniższym PP leczą się o 10 PP\n[EndSkill] Wznieś [AlcoholKimPersonal] (Zyskaj 4 Wartości) na początku następnej tury",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 4 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +2 Ilości <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Skąpany w Cieniach Tancerz Ostrzy [着影揮刀]",
+          "abName": "Geseundae",
+          "desc": "Kiedy ta Zdolność zostaje użyta po raz pierwszy w Potyczce, zużywa o 15 mniej PP\n- Jeśli tej Zdolności użył Mentor Rodowodu Ostrza Meursault, zużyj też o 1 mniej zasobów E.G.O Gniewu, Pychy i Zazdrości\n\n+1 Mocy Starcia i +6% zadanych obrażeń za każde 4 <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color> na sobie (maks <style=\"highlight\">8</style>, maks <style=\"highlight\">30</style>% odpowiednio)\n\nJeśli ta jednostka wzniosła w tej Potyczce [AlcoholKimPersonal], +<style=\"highlight\">100</style>% obrażeń zadanych głównemu celowi\n- Mentor Rodowodu Ostrza Meursault zadaje +<style=\"highlight\">200</style>% obrażeń głównemu celowi\n\n[BeforeAttack] Zyskaj +(najwyższy Rezon. / 2) Wagi Ataku (maks 2, zaokrąglone w dół)\n[BeforeAttack] (3 + najwyższy Rezon.) sojuszników znajdujących się najwcześniej w Kolejności Wdrożenia zyskują +4 Ilości <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color>\n[EndSkill] 4 inne Tożsamości z Rodowodu Ostrza z najniższym PP leczą się o 10 PP\n[EndSkill] Wznieś [AlcoholKimPersonal] (Zyskaj 4 Wartości) na początku następnej tury",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 4 <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +2 Ilości <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2050921,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Skąpany w Cieniach Tancerz Ostrzy [着影揮刀]",
+          "abName": "Geseundae",
+          "desc": "[CantIdentify]\nLosowe cele\n\n+2 Mocy Starcia i +6% zadanych obrażeń za każde 4 <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color> na sobie (maks 8, maks 12% odpowiednio)\n\nJeśli ta jednostka wzniosła w tej Potyczce [AlcoholKimPersonal], +60% obrażeń zadanych głównemu celowi\n- Mentor Rodowodu Ostrza Meursault zadaje +120% obrażeń zadanych głównemu celowi\n\n[BeforeAttack] -2 Bazowej Mocy za każdą Pękniętą Monetę (maks -8)\n[BeforeAttack] Wszyscy przeciwnicy i sojusznicy zyskują +4 Ilości <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color>, 1 [SlashDamageUp] i 1 [SlashTakeDamageUp]\n\n[EndSkill] 4 inne Tożsamości z Rodowodu Ostrza z najniższym PP leczą się o 10 PP\n[EndSkill] Wznieś [AlcoholKimPersonal] (Zyskaj 4 Wartości) na początku następnej tury<style=\"highlight\"></style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Ostatnia Moneta zyskuje +2 Ostatecznej Mocy (raz na Monetę)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [Laceration]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Ostatnia Moneta zyskuje +2 Ostatecznej Mocy (raz na Monetę)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [Laceration]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Ostatnia Moneta zyskuje +2 Ostatecznej Mocy (raz na Monetę)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [Laceration]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +2 Ilości <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "name": "Skąpany w Cieniach Tancerz Ostrzy [着影揮刀]",
+          "abName": "Geseundae",
+          "desc": "[CantIdentify]\nLosowe cele\n\n+2 Mocy Starcia i +6% zadanych obrażeń za każde 4 <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color> na sobie (maks <style=\"highlight\">12</style>, maks <style=\"highlight\">24</style>% odpowiednio)\n\nJeśli ta jednostka wzniosła w tej Potyczce [AlcoholKimPersonal], +<style=\"highlight\">80</style>% obrażeń zadanych głównemu celowi\n- Mentor Rodowodu Ostrza Meursault zadaje +<style=\"highlight\">160</style>% obrażeń zadanych głównemu celowi\n\n[BeforeAttack] -2 Bazowej Mocy za każdą Pękniętą Monetę (maks -8)\n[BeforeAttack] Wszyscy przeciwnicy i sojusznicy zyskują +4 Ilości <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color>, 1 [SlashDamageUp] i 1 [SlashTakeDamageUp]\n\n[EndSkill] 4 inne Tożsamości z Rodowodu Ostrza z najniższym PP leczą się o 10 PP\n[EndSkill] Wznieś [AlcoholKimPersonal] (Zyskaj 4 Wartości) na początku następnej tury",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Ostatnia Moneta zyskuje +2 Ostatecznej Mocy (raz na Monetę)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [Laceration]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Ostatnia Moneta zyskuje +2 Ostatecznej Mocy (raz na Monetę)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [Laceration]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Ostatnia Moneta zyskuje +2 Ostatecznej Mocy (raz na Monetę)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [Laceration]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +2 Ilości <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Skąpany w Cieniach Tancerz Ostrzy [着影揮刀]",
+          "abName": "Geseundae",
+          "desc": "[CantIdentify]\nLosowe cele\n\n+2 Mocy Starcia i +6% zadanych obrażeń za każde 4 <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color> na sobie (maks <style=\"highlight\">16</style>, maks <style=\"highlight\">30</style>% odpowiednio)\n\nJeśli ta jednostka wzniosła w tej Potyczce [AlcoholKimPersonal], +<style=\"highlight\">100</style>% obrażeń zadanych głównemu celowi\n- Mentor Rodowodu Ostrza Meursault zadaje +<style=\"highlight\">200</style>% obrażeń zadanych głównemu celowi\n\n[BeforeAttack] -2 Bazowej Mocy za każdą Pękniętą Monetę (maks -8)\n[BeforeAttack] Wszyscy przeciwnicy i sojusznicy zyskują +4 Ilości <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color>, 1 [SlashDamageUp] i 1 [SlashTakeDamageUp]\n\n[EndSkill] 4 inne Tożsamości z Rodowodu Ostrza z najniższym PP leczą się o 10 PP\n[EndSkill] Wznieś [AlcoholKimPersonal] (Zyskaj 4 Wartości) na początku następnej tury",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Ostatnia Moneta zyskuje +2 Ostatecznej Mocy (raz na Monetę)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [Laceration]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Ostatnia Moneta zyskuje +2 Ostatecznej Mocy (raz na Monetę)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [Laceration]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Ostatnia Moneta zyskuje +2 Ostatecznej Mocy (raz na Monetę)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [Laceration]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +2 Ilości <sprite name=\"Laceration\"><color=#e30000><u><link=\"Laceration\">Krwawienia</link></u></color><style=\"highlight\"></style><style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2051011,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Dziura",
+          "abName": "Dziura W Całym",
+          "desc": "Jeśli cel zostanie pokonany przed zakończeniem tej Zdolności, strzelaj w cel z najniższym PŻ (w Skupionych Potyczkach, Część)\n\n+1 Mocy Starcia za każde 4 (Siła <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color> + Ilość <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color>) na sobie (maks 5)\n+2 Mocy Starcia za każdy posiadany [BulletHole]\n\n[BeforeAttack] Zyskaj +3 Ilości <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color> i +5 Ilość <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color>\n[BeforeAttack] Zużyj 3(5 - [BulletHole] na sobie) PP by zyskać maks Wartość <sprite name=\"BulletHole\"><color=#9f6a3a><u><link=\"BulletHole\">Popielatych Naboi</link></u></color>\n\n[EndSkill] Zyskaj 2 [BlackWingHole]<style=\"highlight\"></style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "Ta Moneta trafia tylko w główny cel<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "Wystrzel 1 [BulletHole]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "+10% obrażeń zadanych Trafieniem Krytycznym<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "Jeśli to jest pierwsza Moneta:\n- +(Ilość <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color> x 5)% zadanych obrażeń (maks 100%)\n- +(Siła x Ilość <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color>)% obrażeń zadanych Trafieniem Krytycznym (maks 100%)\n- Dla tej Monety, zmień Odporność na Dźganie celu na Śmiertelne<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [Sinking]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[EndCoin] Mając 1+ [BulletHole], użyj tą Monetę ponownie (4 razy na Zdolność)<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "+30% obrażeń zadanych Trafieniem Krytycznym<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +3 Ilości <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Zrozpaczenia</link></u></color><style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "name": "Dziura",
+          "abName": "Dziura W Całym",
+          "desc": "Jeśli cel zostanie pokonany przed zakończeniem tej Zdolności, strzelaj w cel z najniższym PŻ (w Skupionych Potyczkach, Część)\n\n+1 Mocy Starcia za każde 4 (Siła <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color> + Ilość <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color>) na sobie (maks <style=\"highlight\">7</style>)\n+2 Mocy Starcia za każdy posiadany [BulletHole]\n\n[BeforeAttack] Zyskaj +3 Ilości <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color> i +5 Ilość <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color>\n[BeforeAttack] Zużyj 3(5 - [BulletHole] na sobie) PP by zyskać maks Wartość <sprite name=\"BulletHole\"><color=#9f6a3a><u><link=\"BulletHole\">Popielatych Naboi</link></u></color>\n\n[EndSkill] Zyskaj 2 [BlackWingHole]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "Ta Moneta trafia tylko w główny cel<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "Wystrzel 1 [BulletHole]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">+15%</style> obrażeń zadanych Trafieniem Krytycznym"
+                },
+                {
+                  "desc": "Jeśli to jest pierwsza Moneta:\n- +(Ilość <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color> x 5)% zadanych obrażeń (maks 100%)\n- +(Siła x Ilość <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color>)% obrażeń zadanych Trafieniem Krytycznym (maks 100%)\n- Dla tej Monety, zmień Odporność na Dźganie celu na Śmiertelne<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [Sinking]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] +1 Mocy Ostatniej Monety</style>"
+                },
+                {
+                  "desc": "[EndCoin] Mając 1+ [BulletHole], użyj tą Monetę ponownie (4 razy na Zdolność)<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">+50%</style> obrażeń zadanych Trafieniem Krytycznym"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnStartCoin] Atakując tylko 1 cel, +50% zadanych obrażeń (w Skupionych Potyczkach, Rdzeń)</style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +3 Ilości <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Zrozpaczenia</link></u></color><style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Dziura",
+          "abName": "Dziura W Całym",
+          "desc": "Jeśli cel zostanie pokonany przed zakończeniem tej Zdolności, strzelaj w cel z najniższym PŻ (w Skupionych Potyczkach, Część)\n\n+1 Mocy Starcia za każde 4 (Siła <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color> + Ilość <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color>) na sobie (maks <style=\"highlight\">10</style>)\n+2 Mocy Starcia za każdy posiadany [BulletHole]\n\n[BeforeAttack] Zyskaj +3 Ilości <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color> i +5 Ilość <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color>\n[BeforeAttack] Zużyj 3(5 - [BulletHole] na sobie) PP by zyskać maks Wartość <sprite name=\"BulletHole\"><color=#9f6a3a><u><link=\"BulletHole\">Popielatych Naboi</link></u></color>\n\n[EndSkill] Zyskaj 2 [BlackWingHole]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "Ta Moneta trafia tylko w główny cel<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "Wystrzel 1 [BulletHole]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">+20%</style> obrażeń zadanych Trafieniem Krytycznym"
+                },
+                {
+                  "desc": "Jeśli to jest pierwsza Moneta:\n- +(Ilość <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color> x 5)% zadanych obrażeń (maks 100%)\n- +(Siła x Ilość <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color>)% obrażeń zadanych Trafieniem Krytycznym (maks 100%)\n- Dla tej Monety, zmień Odporność na Dźganie celu na Śmiertelne<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Nałóż 1 [PenetrateTakeDamageUp] (once per Skill)</style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [Sinking]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] +1 Mocy Ostatniej Monety<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[EndCoin] Mając 1+ [BulletHole], użyj tą Monetę ponownie (4 razy na Zdolność)<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "+50% obrażeń zadanych Trafieniem Krytycznym<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnStartCoin] Atakując tylko 1 cel, +<style=\"highlight\">100</style>% zadanych obrażeń (w Skupionych Potyczkach, Rdzeń)"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnStartCoin] +1 Mocy Monet za każde 4 Ilość <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color> (maks 5)</style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +3 Ilości <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Zrozpaczenia</link></u></color><style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2051021,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Dziura",
+          "abName": "Dziura W Całym",
+          "desc": "[CantIdentify]\nLosowe cele\nTa Zdolność nie aktywuje Zdolności Obronnych (w tym Ścierających Się Kontr)\n+1 Mocy Starcia za każde 4 (Siła <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color> + Ilość <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color>) na sobie (maks 5)\n[BeforeAttack] Jeśli ta jednostka nie ma <sprite name=\"BulletHole\"><color=#9f6a3a><u><link=\"BulletHole\">Popielatych Naboi</link></u></color>, zyskaj 1 [BulletHole]\n[BeforeAttack] -2 Bazowej Mocy za każdą Pękniętą Monetę (maks -4)<style=\"highlight\"></style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnStartCoin] Zyskaj 5 <sprite name=\"BlackWingHole\"><color=#ffc700><u><link=\"BlackWingHole\">Czarnych Skrzydeł</link></u></color><style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnStartCoin] Zyskaj +5 Ilość <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color><style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnStartCoin] Zyskaj 5 <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color><style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "Ta Moneta ma ([BulletHole] na sobie x 20)% szansy wyrzucić Reszkę bez względu na PP tej jednostki<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CoinHead]\n- Ta Moneta nie trafia<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "- [EndCoin] Zyskaj 5 <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color><style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "- [EndCoin] Zyskaj +3 Ilości <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color><style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "- [EndCoin] Zyskaj 2 <sprite name=\"BulletHole\"><color=#9f6a3a><u><link=\"BulletHole\">Popielate Naboje</link></u></color><style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "- [EndCoin] Zwróć połowę zasobów E.G.O zużytych przez tą Zdolność (zaokrąglone w dół)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CoinTail]\n- +(Ilość <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color> x 3)% zadanych obrażeń (maks 60%)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "- +70% obrażeń zadanych Trafieniem Krytycznym<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "- [OnSucceedAttack] Zadaj obrażenia od Dźgania równe 10% ostatecznych obrażeń tej Monety<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "- [EndCoin] Wystrzel wszystkie <sprite name=\"BulletHole\"><color=#9f6a3a><u><link=\"BulletHole\">Popielate Naboje</link></u></color><style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 5 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Zrozpaczenia</link></u></color><style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +3 Ilości <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Zrozpaczenia</link></u></color><style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "name": "Dziura",
+          "abName": "Dziura W Całym",
+          "desc": "[CantIdentify]\nLosowe cele\nTa Zdolność nie aktywuje Zdolności Obronnych (w tym Ścierających Się Kontr)\n+1 Mocy Starcia za każde 4 (Siła <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color> + Ilość <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color>) na sobie (maks <style=\"highlight\">7</style>)\n\n<style=\"highlight\">[BeforeAttack] Atakując tylko 1 cel, +100% zadanych obrażeń (w Skupionych Potyczkach, Rdzeń)</style>\n[BeforeAttack] Jeśli ta jednostka nie ma <sprite name=\"BulletHole\"><color=#9f6a3a><u><link=\"BulletHole\">Popielatych Naboi</link></u></color>, zyskaj 1 [BulletHole]\n[BeforeAttack] -2 Bazowej Mocy za każdą Pękniętą Monetę (maks -4)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnStartCoin] Zyskaj 5 <sprite name=\"BlackWingHole\"><color=#ffc700><u><link=\"BlackWingHole\">Czarnych Skrzydeł</link></u></color><style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnStartCoin] Zyskaj +5 Ilość <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color><style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnStartCoin] Zyskaj 5 <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color><style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "Ta Moneta ma ([BulletHole] na sobie x 20)% szansy wyrzucić Reszkę bez względu na PP tej jednostki<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CoinHead]\n- Ta Moneta nie trafia<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "- [EndCoin] Zyskaj 5 <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color><style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "- [EndCoin] Zyskaj +3 Ilości <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color><style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "- [EndCoin] Zyskaj 2 <sprite name=\"BulletHole\"><color=#9f6a3a><u><link=\"BulletHole\">Popielate Naboje</link></u></color><style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "- [EndCoin] Zwróć połowę zasobów E.G.O zużytych przez tą Zdolność (zaokrąglone w dół)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CoinTail]\n- +(Ilość <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color> x <style=\"highlight\">4)% zadanych obrażeń (maks 80%)</style>"
+                },
+                {
+                  "desc": "- <style=\"highlight\">+100%</style> obrażeń zadanych Trafieniem Krytycznym"
+                },
+                {
+                  "desc": "- [OnSucceedAttack] Zadaj obrażenia od Dźgania równe <style=\"highlight\">15</style>% ostatecznych obrażeń tej Monety"
+                },
+                {
+                  "desc": "- [EndCoin] Wystrzel wszystkie <sprite name=\"BulletHole\"><color=#9f6a3a><u><link=\"BulletHole\">Popielate Naboje</link></u></color><style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 5 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Zrozpaczenia</link></u></color><style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +3 Ilości <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Zrozpaczenia</link></u></color><style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Dziura",
+          "abName": "Dziura W Całym",
+          "desc": "[CantIdentify]\nLosowe cele\nTa Zdolność nie aktywuje Zdolności Obronnych (w tym Ścierających Się Kontr)\n+1 Mocy Starcia za każde 4 (Siła <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color> + Ilość <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color>) na sobie (maks <style=\"highlight\">10</style>)\n\n[BeforeAttack] Atakując tylko 1 cel, +<style=\"highlight\">200</style>% zadanych obrażeń (w Skupionych Potyczkach, Rdzeń)\n<style=\"highlight\">[BeforeAttack] Zyskaj +([BulletHole] na sobie) Ostatecznej Mocy</style>\n[BeforeAttack] Jeśli ta jednostka nie ma <sprite name=\"BulletHole\"><color=#9f6a3a><u><link=\"BulletHole\">Popielatych Naboi</link></u></color>, zyskaj 1 [BulletHole]\n[BeforeAttack] -2 Bazowej Mocy za każdą Pękniętą Monetę (maks -4)\n<style=\"highlight\">[EnemyKill] Ulecz się o 5 PP</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnStartCoin] Zyskaj 5 <sprite name=\"BlackWingHole\"><color=#ffc700><u><link=\"BlackWingHole\">Czarnych Skrzydeł</link></u></color><style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnStartCoin] Zyskaj +5 Ilość <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color><style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnStartCoin] Zyskaj 5 <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color><style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Nałóż 1 [Binding] na początku następnej tury</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "Ta Moneta ma ([BulletHole] na sobie x 20)% szansy wyrzucić Reszkę bez względu na PP tej jednostki<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CoinHead]\n- Ta Moneta nie trafia<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "- [EndCoin] Zyskaj 5 <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color><style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "- [EndCoin] Zyskaj +3 Ilości <sprite name=\"Breath\"><color=#ffc700><u><link=\"Breath\">Tchnienia</link></u></color><style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">- [EndCoin] Usuń 1 losowy możliwy do usunięcia negatywny efekt na sobie</style>"
+                },
+                {
+                  "desc": "- [EndCoin] Zyskaj 2 <sprite name=\"BulletHole\"><color=#9f6a3a><u><link=\"BulletHole\">Popielate Naboje</link></u></color><style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "- [EndCoin] Zwróć połowę zasobów E.G.O zużytych przez tą Zdolność (zaokrąglone w dół)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CoinTail]\n- +(Ilość <sprite name=\"Charge\"><color=#ffc700><u><link=\"Charge\">Naładowania</link></u></color> x <style=\"highlight\">5)% zadanych obrażeń (maks 100%)</style>"
+                },
+                {
+                  "desc": "- +<style=\"highlight\">130</style>% obrażeń zadanych Trafieniem Krytycznym"
+                },
+                {
+                  "desc": "- [OnSucceedAttack] Zadaj obrażenia od Dźgania równe <style=\"highlight\">20</style>% ostatecznych obrażeń tej Monety"
+                },
+                {
+                  "desc": "<style=\"highlight\">- [EnemyKill] Ulecz się o 5% PŻ</style>"
+                },
+                {
+                  "desc": "- [EndCoin] Wystrzel wszystkie <sprite name=\"BulletHole\"><color=#9f6a3a><u><link=\"BulletHole\">Popielate Naboje</link></u></color><style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 5 <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Zrozpaczenia</link></u></color><style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż +3 Ilości <sprite name=\"Sinking\"><color=#e30000><u><link=\"Sinking\">Zrozpaczenia</link></u></color><style=\"highlight\"></style>"
                 }
               ]
             }
