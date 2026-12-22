@@ -1145,7 +1145,7 @@
         {
           "level": 1,
           "name": "Kurierski System Wsparcia W Sytuacjach Kryzysowoych",
-          "desc": "[StartBattle] Przy 15+ Wartości <sprite name=\"DevyatDimensionalSackSinclair\"><color=#9f6a3a><u><link=\"DevyatDimensionalSackSinclair\">Kufra Kurierskiego</link></u></color>, Aktywuj zamiast tej Umiejętności '<color=9dfe00>D-dajcie Mi Chwilkę, Muszę Coś Uregulować...!</color>' (raz na turę)\n[StartBattle] Jeżeli ta umiejętność będzie aktywowana, Zyskaj Tarczę równą (Wartość <sprite name=\"DevyatDimensionalSackSinclair\"><color=#9f6a3a><u><link=\"DevyatDimensionalSackSinclair\">Kufra Kurierskiego</link></u></color> / 2)% Maks PŻ tej Jednostki (Maks 15%, raz na turę)<style=\"highlight\"></style>",
+          "desc": "[StartBattle] Przy 15+ Wartości <sprite name=\"DevyatDimensionalSackSinclair\"><color=#9f6a3a><u><link=\"DevyatDimensionalSackSinclair\">Kufra Kurierskiego</link></u></color>, Aktywuj zamiast tej Umiejętności '<color=#9dfe00>D-dajcie Mi Chwilkę, Muszę Coś Uregulować...!</color>' (raz na turę)\n[StartBattle] Jeżeli ta umiejętność będzie aktywowana, Zyskaj Tarczę równą (Wartość <sprite name=\"DevyatDimensionalSackSinclair\"><color=#9f6a3a><u><link=\"DevyatDimensionalSackSinclair\">Kufra Kurierskiego</link></u></color> / 2)% Maks PŻ tej Jednostki (Maks 15%, raz na turę)<style=\"highlight\"></style>",
           "coinlist": [
             {
               "coindescs": [
@@ -1159,7 +1159,7 @@
         {
           "level": 4,
           "name": "Kurierski System Wsparcia W Sytuacjach Kryzysowoych",
-          "desc": "[StartBattle] Przy 15+ Wartości <sprite name=\"DevyatDimensionalSackSinclair\"><color=#9f6a3a><u><link=\"DevyatDimensionalSackSinclair\">Kufra Kurierskiego</link></u></color>, Aktywuj zamiast tej Umiejętności '<color=9dfe00>D-dajcie Mi Chwilkę, Muszę Coś Uregulować...!</color>' (raz na turę)\n[StartBattle] Jeżeli ta umiejętność będzie aktywowana, Zyskaj Tarczę równą <style=\"highlight\">(Wartość <sprite name=\"DevyatDimensionalSackSinclair\"><color=#9f6a3a><u><link=\"DevyatDimensionalSackSinclair\">Kufra Kurierskiego</link></u></color>)%</style> Maks PŻ tej Jednostki (Maks <style=\"highlight\">25%</style>, raz na turę)",
+          "desc": "[StartBattle] Przy 15+ Wartości <sprite name=\"DevyatDimensionalSackSinclair\"><color=#9f6a3a><u><link=\"DevyatDimensionalSackSinclair\">Kufra Kurierskiego</link></u></color>, Aktywuj zamiast tej Umiejętności '<color=#9dfe00>D-dajcie Mi Chwilkę, Muszę Coś Uregulować...!</color>' (raz na turę)\n[StartBattle] Jeżeli ta umiejętność będzie aktywowana, Zyskaj Tarczę równą <style=\"highlight\">(Wartość <sprite name=\"DevyatDimensionalSackSinclair\"><color=#9f6a3a><u><link=\"DevyatDimensionalSackSinclair\">Kufra Kurierskiego</link></u></color>)%</style> Maks PŻ tej Jednostki (Maks <style=\"highlight\">25%</style>, raz na turę)",
           "coinlist": [
             {
               "coindescs": [
