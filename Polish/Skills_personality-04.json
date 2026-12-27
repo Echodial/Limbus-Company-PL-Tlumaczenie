@@ -3218,7 +3218,7 @@
           "level": 3,
           "name": "Prucie Przestrzeni [空間斬]",
           "desc": "[WhenUse] +1 Mocy Finalnej za każde 4 [Breath] na sobie (maks 5)\n[WhenUse] Zadaj +5% obrażeń za każde [SojiRyoshuEchoPast] na sobie\n[WhenUse] Zyskaj 5 [Breath]\n[WhenUse] Zyskaj +1 Wagi Ataku za każde 2 [SojiRyoshuEchoPast] na sobie (maks 2)\n[WhenUse] Zadaj +15% obrażeń za każdą nie użytą Wagę Ataku\n[EndSkill] Losowo rozdziel ([SojiRyoshuEchoPast] na sobie + 10) [PhantomIncisionID] pomiędzy celami tej Umiejętności",
-          "flavor": "\"The Way of the Blade, huh? Yeah, sticking to a single path like a one-track-minded dumbass'll eventually get ya to cut stuff like space too. Oh, but don't flatter yourself—it just makes the split space shimmer for a bit like in the heat haze. Give it some time, and the cut closes like it was never even there in the first place.\"",
+          "flavor": "\"The Way of the Blade, huh? Yeah, sticking to a single path like a one-track-minded dumbass'll eventually get ya to cut stuff like space too. Oh, but don't flatter yourself—it just makes the split space shimmer for a bit like in the heat haze. Give it some time, oraz the cut closes like it was never even there in the first place.\"",
           "coinlist": [
             {
               "coindescs": [
@@ -3248,7 +3248,7 @@
           "level": 4,
           "name": "Prucie Przestrzeni [空間斬]",
           "desc": "[WhenUse] +1 Mocy Finalnej za każde 4 [Breath] na sobie (maks 5)\n<style=\"highlight\">[WhenUse] Base Power +1 za każde 6 ([Combustion] + [Laceration]) na głównym celu (maks 5)</style>\n[WhenUse] Zadaj +5% obrażeń za każde [SojiRyoshuEchoPast] na sobie\n[WhenUse] Zyskaj 5 [Breath]\n[WhenUse] Zyskaj +1 Wagi Ataku za każde 2 [SojiRyoshuEchoPast] na sobie (maks 2)\n[WhenUse] Zadaj <style=\"highlight\">+30%</style> obrażeń za każdą nie użytą Wagę Ataku\n[EndSkill] Losowo rozdziel ([SojiRyoshuEchoPast] na sobie + 10) [PhantomIncisionID] pomiędzy celami tej Umiejętności",
-          "flavor": "\"The Way of the Blade, huh? Yeah, sticking to a single path like a one-track-minded dumbass'll eventually get ya to cut stuff like space too. Oh, but don't flatter yourself—it just makes the split space shimmer for a bit like in the heat haze. Give it some time, and the cut closes like it was never even there in the first place.\"",
+          "flavor": "\"The Way of the Blade, huh? Yeah, sticking to a single path like a one-track-minded dumbass'll eventually get ya to cut stuff like space too. Oh, but don't flatter yourself—it just makes the split space shimmer for a bit like in the heat haze. Give it some time, oraz the cut closes like it was never even there in the first place.\"",
           "coinlist": [
             {
               "coindescs": [
@@ -3346,7 +3346,7 @@
                   "desc": "[OnSucceedAttack] Aktywuj [Combustion] na celu. Traci on 1 Ilość [Combustion]"
                 },
                 {
-                  "desc": "[CriticalOnSucceedAttack] Nałóż 1 [SlashTakeDamageUp]"
+                  "desc": "[CriticalOnSucceedAttack] Nałóż 1 [SlashTakeobrażeńUp]"
                 }
               ]
             }
@@ -3361,7 +3361,7 @@
           "level": 3,
           "name": "Prucie Przestrzeni - Pogłos [空間斬 - 殘]",
           "desc": "[WhenUse] Za każde [SojiRyoshuEntangle] na sobie, Umiejętność ta traci 1 Moc Bazową i zyskuje dodatkową Kopie Pierwszej Monety która zostaje użyta przed Drugą Monetą\n[WhenUse] Ostatnia Moneta tej Umiejętności zyskuje +1 Mocy Monety za każde [SojiRyoshuEchoPast] na sobie\n[WhenUse] Zadaj +50% obrażeń za każdą nie użytą Wagę Ataku\n[EndSkill] Podnieś min oraz maks Ilość [SojiRyoshuEchoPast] o jeden, po czym zresetuj [SojiRyoshuEchoPast] na sobie do jego minimalnej ilości (maks 2 razy na Potyczkę)\n[EndSkill] Zużyj 50 [PhantomIncisionTotalID]",
-          "flavor": "\"This indeed paves a new avenue in the field of space-rending techniques.\"\n\"Have you heard? One might think that rending the very fabric of space is the culmination of the Way of the Blade, but the path extends beyond that. Continue training, and one develops their own unique style of doing so. It adds another layer of artistry by leaving an unconventional touch to the universal technique, allowing for the rent to linger or, sometimes, even be reduced into the flash of an instant.\"\n\"It is somewhat of a point of pride for those who walk the Way of the Blade, meaning that it is also a frequent point of contention in the field. Fuhu, it is reminiscent of the days I used to engage in discourse of comparable belligerence with the other Maestros.\"",
+          "flavor": "\"This indeed paves a new avenue in the field of space-rending techniques.\"\n\"Have you heard? One might think that rending the very fabric of space is the culmination of the Way of the Blade, but the path extends beyond that. Continue training, oraz one develops their own unique style of doing so. It adds another layer of artistry by leaving an unconventional touch to the universal technique, allowing for the rent to linger or, sometimes, even be reduced into the flash of an instant.\"\n\"It is somewhat of a point of pride for those who walk the Way of the Blade, meaning that it is also a frequent point of contention in the field. Fuhu, it is reminiscent of the days I used to engage in discourse of comparable belligerence with the other Maestros.\"",
           "coinlist": [
             {
               "coindescs": [
@@ -3406,7 +3406,7 @@
           "level": 3,
           "name": "Prucie Przestrzeni - Czerwona Nić / Więzy [空間斬 - 緣]",
           "desc": "[CantDuel]\nTa Umiejętność nie aktywuje wrogich Umiejętności Defensywnych\n[WhenUse] Zyskaj 5 [Breath]\n[WhenUse] Zyskaj [SojiRyoshuShin]\n[EndSkill] Usuń pierwszy Próg Zachwiania tej jednostki (raz na Potyczkę)",
-          "flavor": "\"Taxidermied and immobilized does the foe lie in the trace the blade has rent in space.\"\n\"Such bladework is oft of utter keenness that its victims know not that they have been hewn; or even if they are somehow cognizant of the fact, they are affixed by a bladetrail that has seized the space they inhabit, only to bleed when the moment passes.\"\n\"Yet... the difference lies in how it cuts.\"\n\"The blade has indeed hewn but a singular trace, yet in sheathing it the wielder has conjured in their mind the multitude of slashes that have followed the same path—a most precise technique.\"\n\"Hm. Oft have I come across techniques such as that slash in the days following the incident, techniques that seem to contradict the very nature of causality.\"",
+          "flavor": "\"Taxidermied oraz immobilized does the foe lie in the trace the blade has rent in space.\"\n\"Such bladework is oft of utter keenness that its victims know not that they have been hewn; or even if they are somehow cognizant of the fact, they are affixed by a bladetrail that has seized the space they inhabit, only to bleed when the moment passes.\"\n\"Yet... the difference lies in how it cuts.\"\n\"The blade has indeed hewn but a singular trace, yet in sheathing it the wielder has conjured in their mind the multitude of slashes that have followed the same path—a most precise technique.\"\n\"Hm. Oft have I come across techniques such as that slash in the days following the incident, techniques that seem to contradict the very nature of causality.\"",
           "coinlist": [
             {
               "coindescs": [
@@ -3422,6 +3422,379 @@
               "coindescs": [
                 {
                   "desc": "[OnSucceedAttack] Aktywuj [Combustion] na celu. Traci on 1 Ilość [Combustion]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1041601,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Ty Obleśne Stworzenie.",
+          "desc": "[StartBattle] Posiadając 3+ Nasilenia [ChargeNoirAlly] i 12+ Ilości [ChargeNoirAlly], zużyj 6 Ilości [ChargeNoirAlly] aby zyskać wartość Tarczy równą 5% maks PŻ tej jednostki (2 razy na turę)\n[WhenUse] Posiadając mniej niż 10 Ilości [ChargeNoirAlly], zyskaj +1 Ilości [ChargeNoirAlly]\n[WhenUse] Zużyj maks 15 [RealisationAlly] aby zyskać następujące efekty:\n- +1 Mocy Starcia\n- Zadaj +(zużyte [RealisationAlly] x 3)% obrażeń (maks 45%)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 2 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Zyskaj +3 Ilości [ChargeNoirAlly]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Ty Obleśne Stworzenie.",
+          "desc": "[StartBattle] Posiadając 3+ Nasilenia [ChargeNoirAlly] i 12+ Ilości [ChargeNoirAlly], zużyj 6 Ilości [ChargeNoirAlly] aby zyskać wartość Tarczy równą 5% maks PŻ tej jednostki (2 razy na turę)\n[WhenUse] Posiadając mniej niż 10 Ilości [ChargeNoirAlly], zyskaj +<style=\"highlight\">2</style> Ilości [ChargeNoirAlly]\n[WhenUse] Zużyj maks 15 [RealisationAlly] aby zyskać następujące efekty:\n- +1 Mocy Starcia\n- Zadaj +(zużyte [RealisationAlly] x 3)% obrażeń (maks 45%)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 2 [Vibration]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Zyskaj +<style=\"highlight\">4</style> Ilości [ChargeNoirAlly]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Ty Obleśne Stworzenie.",
+          "desc": "[StartBattle] Posiadając 3+ Nasilenia [ChargeNoirAlly] i 12+ Ilości [ChargeNoirAlly], zużyj 6 Ilości [ChargeNoirAlly] aby zyskać wartość Tarczy równą 5% maks PŻ tej jednostki (2 razy na turę)\n[WhenUse] Posiadając mniej niż <style=\"highlight\">12</style> Ilości [ChargeNoirAlly], zyskaj +2 Ilości [ChargeNoirAlly]\n<style=\"highlight\">[WhenUse] Posiadając 50+ [NoirSuitAlly], +1 Mocy Starcia oraz Zadaj +30% obrażeń</style>\n[WhenUse] Zużyj maks 15 [RealisationAlly] aby zyskać następujące efekty:\n<style=\"highlight\">- +1 Mocy Finalnej</style>\n- Zadaj +(zużyte [RealisationAlly] x 3)% obrażeń (maks 45%)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 2 [Vibration]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Zyskaj +<style=\"highlight\">5</style> Ilości [ChargeNoirAlly]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1041602,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Chodź Tu i Je Nałóż",
+          "desc": "[WhenUse]\n- Posiadając 12+ Ilości [ChargeNoirAlly], zużyj 6 Ilości [ChargeNoirAlly] to zyskaj +1 Mocy Starcia oraz Zadaj +10% obrażeń\n- Zyskaj +2 Ilości [ChargeNoirAlly]\n[WhenUse] Zużyj maks 20 [RealisationAlly] aby zyskać następujące efekty:\n- +1 Mocy Starcia\n- Zadaj +(zużyte [RealisationAlly])% obrażeń (maks 20%)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Zyskaj +(Nasilenie [ChargeNoirAlly] + 1) Ilości [ChargeNoirAlly] (maks 4)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 2 [Vibration] oraz +1 Ilości [Vibratrion]"
+                }
+              ]
+            },
+            {}
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Chodź Tu i Je Nałóż",
+          "desc": "[WhenUse]\n- Posiadając 12+ Ilości [ChargeNoirAlly], zużyj 6 Ilości [ChargeNoirAlly] to zyskaj +1 Mocy Starcia oraz Zadaj +10% obrażeń\n- Zyskaj +2 Ilości [ChargeNoirAlly]\n[WhenUse] Zużyj maks 20 [RealisationAlly] aby zyskać następujące efekty:\n- +1 Mocy Starcia\n- Zadaj +(zużyte [RealisationAlly])% obrażeń (maks 20%)<style=\"highlight\"></style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Zyskaj +(Nasilenie [ChargeNoirAlly] + 1) Ilości [ChargeNoirAlly] (maks <style=\"highlight\">6</style>)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 2 [Vibration] oraz +1 Ilości [Vibratrion]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Posiadając 3+ Nasilenia [ChargeNoirAlly], aktywuj [VibrationExplosion]; następnie, Zmniejsz ilość [Vibration] na Przeciwniku o 1</style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Chodź Tu i Je Nałóż",
+          "desc": "[WhenUse]\n- Posiadając 12+ Ilości [ChargeNoirAlly], zużyj 6 Ilości [ChargeNoirAlly] to zyskaj <style=\"highlight\">+1 Mocy Finalnej</style> oraz Zadaj <style=\"highlight\">+20%</style> obrażeń\n- Zyskaj +<style=\"highlight\">4</style> Ilości [ChargeNoirAlly]\n<style=\"highlight\">[WhenUse] Posiadając 50+ [NoirSuitAlly], Zadaj +15% obrażeń</style>\n[WhenUse] Zużyj maks 20 [RealisationAlly] aby zyskać następujące efekty:\n- <style=\"highlight\">+1 Mocy Finalnej</style>\n- Zadaj +(zużyte [RealisationAlly])% obrażeń (maks 20%)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Zyskaj +(Nasilenie [ChargeNoirAlly] + <style=\"highlight\">3</style>) Ilości [ChargeNoirAlly] (maks 6)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 2 [Vibration] oraz +<style=\"highlight\">2</style> Ilości [Vibratrion]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Posiadając 3+ Nasilenia [ChargeNoirAlly], aktywuj [VibrationExplosion]; następnie, Zmniejsz ilość [Vibration] na Przeciwniku o 1<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1041603,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Szycie z Potrójnym Przytupem",
+          "desc": "[WhenUse]\n- Posiadając 10+ Ilości [ChargeNoirAlly], zużyj maks 20 Ilości [ChargeNoirAlly] aby zadać +(Ilość zużytej [ChargeNoirAlly])% obrażeń (maks 20%)\n- Zyskaj +3 Ilości [ChargeNoirAlly]\n[WhenUse] Za każde 40 [NoirSuitAlly], +1 Mocy Starcia oraz Zadaj +10% obrażeń",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Zyskaj +3 Ilości [ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 2 [Vibration] oraz +2 Ilości [Vibratrion]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Deal +([NoirSuitAlly] Stack / 2)% obrażeń (maks 50%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's Ilości [Vibratrion] by 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Posiadając 3+ Nasilenia [ChargeNoirAlly], aktywuj [VibrationExplosion]; następnie, Zmniejsz ilość [Vibration] na Przeciwniku o 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Szycie z Potrójnym Przytupem",
+          "desc": "<style=\"highlight\">[StartBattle] Zyskaj 20 [NoirSuitAlly] (raz na turę)</style>\n[WhenUse]\n- Posiadając 10+ Ilości [ChargeNoirAlly], zużyj maks 20 Ilości [ChargeNoirAlly] aby zadać +(Ilość zużytej [ChargeNoirAlly])% obrażeń (maks 20%)\n- Zyskaj +<style=\"highlight\">5</style> Ilości [ChargeNoirAlly]\n[WhenUse] Za każde <style=\"highlight\">30</style> [NoirSuitAlly], +1 Mocy Starcia oraz Zadaj +<style=\"highlight\">20%</style> obrażeń<style=\"highlight\"></style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Zyskaj +<style=\"highlight\">5</style> Ilości [ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż <style=\"highlight\">3</style> [Vibration] oraz <style=\"highlight\">+3</style> Ilości [Vibratrion]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Deal +(<style=\"highlight\">[NoirSuitAlly] Stack</style>)% obrażeń (maks <style=\"highlight\">100%</style>)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's Ilości [Vibratrion] by 1<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Posiadając 3+ Nasilenia [ChargeNoirAlly], trigger [VibrationExplosion] <style=\"highlight\">2 times</style>; then, reduce target's Ilości [Vibratrion] by <style=\"highlight\">2</style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1041604,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Tch. Głupi Klient.\"Hej, marszczysz mi produkt!\"",
+          "desc": "[DuelCounter]\n[StartBattle]\n- Posiadając 60+ [NoirSuitAlly], zamień ją na [RealisationAlly] na początku następnej tury\n- Posiadając mniej niż 60 [RealisationAlly], zamień ją na [NoirSuitAlly] na początku następnej tury\n[WhenUse] Zyskaj +2 Ilości [ChargeNoirAlly] (2 razy na turę)",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [Vibration] (2 razy na turę)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "name": "Tch. Głupi Klient.\"Hej, marszczysz mi produkt!\"",
+          "desc": "[DuelCounter]\n[StartBattle]\n- Posiadając 60+ [NoirSuitAlly], zamień ją na [RealisationAlly] na początku następnej tury\n- Posiadając mniej niż 60 [RealisationAlly], zamień ją na [NoirSuitAlly] na początku następnej tury\n<style=\"highlight\">[BeforeUse] Posiadając 60+ [RealisationAlly], zamień tą Umiejętność na \"Pojedyńczy Kopniak - Couture Multiple\" (raz na turę)\n- Jeśli powyższy efekt został aktywowany, zużyj całą [RealisationAlly] na sobie na końcu tego ataku</style>\n[WhenUse] Zyskaj +2 Ilości [ChargeNoirAlly] (2 razy na turę)",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 1 [Vibration] (2 razy na turę)<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Tch. Głupi Klient.\"Hej, marszczysz mi produkt!\"",
+          "desc": "[DuelCounter]\n[StartBattle]\n- Posiadając 60+ [NoirSuitAlly], zamień ją na [RealisationAlly] na początku następnej tury\n- Posiadając mniej niż 60 [RealisationAlly], zamień ją na [NoirSuitAlly] na początku następnej tury\n[BeforeUse] Posiadając 60+ [RealisationAlly], zamień tą Umiejętność na \"Pojedyńczy Kopniak - Couture Multiple\" (raz na turę)\n- Jeśli powyższy efekt został aktywowany, zużyj całą [RealisationAlly] na sobie na końcu tego ataku\n<style=\"highlight\">[WhenUse] Posiadając 3+/5+ Nasilenia [ChargeNoirAlly], +1/+2 Mocy Monet</style> \n[WhenUse] Zyskaj +2 Ilości [ChargeNoirAlly] (2 razy na turę)",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nałóż <style=\"highlight\">2</style> [Vibration] (2 razy na turę)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1041605,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Pojedyńczy Kopniak - Couture Multiple",
+          "desc": "[WhenUse]\n- zużyj maks 20 Ilości [ChargeNoirAlly] aby zadać +(Ilość zużytej [ChargeNoirAlly])% obrażeń (maks 20%)\n- Zyskaj +3 Ilości [ChargeNoirAlly]\n[WhenUse] Zużyj maks 60 [RealisationAlly] aby zyskać następujące efekty:\n-Jeśli zostało zużyte 60+ [RealisationAlly], +1 Mocy Finalnej\n- Zadaj +(zużyte [RealisationAlly] / 3)% obrażeń (maks 20%)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Zyskaj +3 Ilości [ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 3 [Vibration] oraz +3 Ilości [Vibratrion]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Posiadając 3+ Nasilenia [ChargeNoirAlly], aktywuj [VibrationExplosion]; następnie, Zmniejsz ilość [Vibration] na Przeciwniku o 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Posiadając 2+ Nasilenie [ChargeNoirAlly], aktywuj [VibrationExplosion]; następnie, Zmniejsz ilość [Vibration] na Przeciwniku o 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's Ilości [Vibratrion] by 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Zadaj Pierce obrażeń equal to 10% of this Coin's final obrażeń"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Pojedyńczy Kopniak - Couture Multiple",
+          "desc": "[WhenUse]\n- zużyj maks 20 Ilości [ChargeNoirAlly] aby zadać +(Ilość zużytej [ChargeNoirAlly])% obrażeń (maks 20%)\n- Zyskaj +<style=\"highlight\">5</style> Ilości [ChargeNoirAlly]\n[WhenUse] Zużyj maks 60 [RealisationAlly] aby zyskać następujące efekty:\n- +1 Mocy Finalnej <style=\"highlight\">for every 30</style> zużyte [RealisationAlly] <style=\"highlight\">(maks 2)</style>\n- Zadaj +(zużyte [RealisationAlly] / 3)% obrażeń (maks 20%)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Zyskaj +<style=\"highlight\">5</style> Ilości [ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nałóż 3 [Vibration] oraz +3 Ilości [Vibratrion]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Posiadając 3+ Nasilenia [ChargeNoirAlly], aktywuj [VibrationExplosion]; następnie, Zmniejsz ilość [Vibration] na Przeciwniku o 1<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Posiadając 2+ Nasilenie [ChargeNoirAlly], aktywuj [VibrationExplosion]; następnie, Zmniejsz ilość [Vibration] na Przeciwniku o 1<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Zadaj Pierce obrażeń equal to 10% of this Coin's final obrażeń</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's Ilości [Vibratrion] by 1<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Zadaj Pierce obrażeń equal to <style=\"highlight\">15</style>% of this Coin's final obrażeń"
                 }
               ]
             }
